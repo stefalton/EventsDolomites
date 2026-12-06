@@ -39,25 +39,25 @@
   ],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 34,
-   "trovate": 280,
-   "conCodice": 254,
+   "pagine": 14,
+   "trovate": 138,
+   "conCodice": 123,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 6
+   "errori": 1
   },
   "storico": [
    {
     "d": "2026-12-06",
     "collegatiOggi": 1,
-    "pagine": 34,
-    "trovate": 280,
-    "conCodice": 254,
+    "pagine": 14,
+    "trovate": 138,
+    "conCodice": 123,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 6
+    "errori": 1
    },
    {
     "d": "2026-12-05",
@@ -253,7 +253,7 @@
   ],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 28,
+   "pagine": 29,
    "trovate": 766,
    "conCodice": 745,
    "perTitolo": 0,
@@ -265,7 +265,7 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 1,
-    "pagine": 28,
+    "pagine": 29,
     "trovate": 766,
     "conCodice": 745,
     "perTitolo": 0,
@@ -309,9 +309,9 @@
   ],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 35,
-   "trovate": 150,
-   "conCodice": 150,
+   "pagine": 17,
+   "trovate": 82,
+   "conCodice": 82,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -321,9 +321,9 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 150,
-    "conCodice": 150,
+    "pagine": 17,
+    "trovate": 82,
+    "conCodice": 82,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -618,8 +618,8 @@
   ],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 22,
-   "trovate": 74,
+   "pagine": 15,
+   "trovate": 48,
    "conCodice": 26,
    "perTitolo": 0,
    "incerti": 0,
@@ -630,8 +630,8 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 0,
-    "pagine": 22,
-    "trovate": 74,
+    "pagine": 15,
+    "trovate": 48,
     "conCodice": 26,
     "perTitolo": 0,
     "incerti": 0,
@@ -674,7 +674,7 @@
   ],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 32,
+   "pagine": 19,
    "trovate": 48,
    "conCodice": 37,
    "perTitolo": 0,
@@ -686,7 +686,7 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 0,
-    "pagine": 32,
+    "pagine": 19,
     "trovate": 48,
     "conCodice": 37,
     "perTitolo": 0,
@@ -744,9 +744,9 @@
   ],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 31,
-   "trovate": 21,
-   "conCodice": 20,
+   "pagine": 16,
+   "trovate": 18,
+   "conCodice": 18,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -756,9 +756,9 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 1,
-    "pagine": 31,
-    "trovate": 21,
-    "conCodice": 20,
+    "pagine": 16,
+    "trovate": 18,
+    "conCodice": 18,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -792,7 +792,7 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 29,
+   "pagine": 23,
    "trovate": 0,
    "conCodice": 0,
    "perTitolo": 0,
@@ -804,7 +804,7 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 0,
-    "pagine": 29,
+    "pagine": 23,
     "trovate": 0,
     "conCodice": 0,
     "perTitolo": 0,
@@ -1368,7 +1368,7 @@
   ],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 29,
+   "pagine": 28,
    "trovate": 125,
    "conCodice": 125,
    "perTitolo": 0,
@@ -1380,7 +1380,7 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 20,
-    "pagine": 29,
+    "pagine": 28,
     "trovate": 125,
     "conCodice": 125,
     "perTitolo": 0,
@@ -1835,8 +1835,8 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 35,
-   "trovate": 23,
+   "pagine": 27,
+   "trovate": 20,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -1847,8 +1847,8 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 23,
+    "pagine": 27,
+    "trovate": 20,
     "conCodice": 0,
     "perTitolo": 0,
     "incerti": 0,
