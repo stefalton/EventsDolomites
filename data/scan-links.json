@@ -614,7 +614,9 @@
   },
   "5E40C2E44DAC4B5CA86DC76C39E3A27E": {
    "loc": {
-    "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/5E40C2E44DAC4B5CA86DC76C39E3A27E-ciaspolata-nel-meraviglioso-paesaggio-invernale-in-val-di-vizze.html?date=2027-01-05"
+    "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/5E40C2E44DAC4B5CA86DC76C39E3A27E-ciaspolata-nel-meraviglioso-paesaggio-invernale-in-val-di-vizze.html?date=2027-01-05",
+    "de": "https://www.vipiteno.com/de/events/alle-veranstaltungen/veranstaltungskalender.html",
+    "en": "https://www.vipiteno.com/en/events/all-events/event-calendar.html"
    },
    "site": "sterzing.com"
   },
@@ -2345,6 +2347,510 @@
     "it": "https://www.dreizinnen.com/it/eventi/ticket-sci-di-fondo-dolomiti-nordic-ski-2026-2027_82158"
    },
    "site": "dreizinnen.com"
+  },
+  "03D65877FC0140B89AFFD8683E827F89": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/events/rid-03D65877FC0140B89AFFD8683E827F89-e-christmas-market-merano-st-nicholas-and-the-krampus-at-the-christmas-market.html",
+    "it": "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/eventi/rid-03D65877FC0140B89AFFD8683E827F89-e-christmas-market-merano-st-nicholas-and-the-krampus-at-the-christmas-market.html",
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/events/rid-03D65877FC0140B89AFFD8683E827F89-e-christmas-market-merano-st-nicholas-and-the-krampus-at-the-christmas-market.html"
+   },
+   "site": "schenna.com"
+  },
+  "B72608768DDB4CF3BB5FD83D22DFEF8F": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/music-concerts/rid-B72608768DDB4CF3BB5FD83D22DFEF8F-e-ice-skating-course-with-sara-furlan-at-the-schenna-ice-rink.html",
+    "it": "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/musica-concerti/rid-B72608768DDB4CF3BB5FD83D22DFEF8F-e-ice-skating-course-with-sara-furlan-at-the-schenna-ice-rink.html",
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/musik-konzerte/rid-B72608768DDB4CF3BB5FD83D22DFEF8F-e-ice-skating-course-with-sara-furlan-at-the-schenna-ice-rink.html"
+   },
+   "site": "schenna.com"
+  },
+  "C74E0908904945719FF3956C9FEA3564": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/day-trips/rid-C74E0908904945719FF3956C9FEA3564-e-magical-lights-in-hafling-a-walk-in-search-of-hidden-viewpoints.html",
+    "it": "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/gite-giornaliere/rid-C74E0908904945719FF3956C9FEA3564-e-magical-lights-in-hafling-a-walk-in-search-of-hidden-viewpoints.html",
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/tagesausfluege/rid-C74E0908904945719FF3956C9FEA3564-e-magical-lights-in-hafling-a-walk-in-search-of-hidden-viewpoints.html"
+   },
+   "site": "schenna.com"
+  },
+  "870226DA58D54408A4CA732AF3177F2D": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/gin-festival/rid-870226DA58D54408A4CA732AF3177F2D-e-cause-i-m-g-t-2027.html"
+   },
+   "site": "schenna.com"
+  },
+  "E8F38082739040C58BE55638641DBC84": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/events/rid-E8F38082739040C58BE55638641DBC84-e-pub-quiz-at-cafe-bistro-emmi.html",
+    "it": "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/eventi/rid-E8F38082739040C58BE55638641DBC84-e-pub-quiz-at-cafe-bistro-emmi.html",
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/events/rid-E8F38082739040C58BE55638641DBC84-e-pub-quiz-at-cafe-bistro-emmi.html"
+   },
+   "site": "schenna.com"
+  },
+  "AB7842C42B6E4F67AFCD269A3CB61FB7": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/events/rid-AB7842C42B6E4F67AFCD269A3CB61FB7-e-emmi-s-game-night.html",
+    "it": "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/eventi/rid-AB7842C42B6E4F67AFCD269A3CB61FB7-e-emmi-s-game-night.html",
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/events/rid-AB7842C42B6E4F67AFCD269A3CB61FB7-e-emmi-s-game-night.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7BCEC8E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/aktiv-erholen/ski-wintersport/silvester/rid-32E7BCEC8E7B11D181AB006097B896BA-g-mountain-village-hasenegg.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7BEE78E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/aktiv-erholen/ski-wintersport/silvester/rid-32E7BEE78E7B11D181AB006097B896BA-g-tannerhof-restaurant.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7BB378E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/aktiv-erholen/ski-wintersport/silvester/rid-32E7BB378E7B11D181AB006097B896BA-g-greitererhof-gasthof-cafe.html"
+   },
+   "site": "schenna.com"
+  },
+  "15CF9101C58544BE8C92D4281256E091": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/events/rid-15CF9101C58544BE8C92D4281256E091-e-wild-wein-gesang.html"
+   },
+   "site": "schenna.com"
+  },
+  "1133DC0ADFCA8F689472AA2BE01366C5": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/aktiv-erholen/wandern-bergsteigen/seilbahnen-lifte/rid-1133DC0ADFCA8F689472AA2BE01366C5-l-seilbahn-taser.html"
+   },
+   "site": "schenna.com"
+  },
+  "016C32A0D2E54931958E95BB47174E20": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/events/rid-016c32a0d2e54931958e95bb47174e20-e-family-days-at-the-taser-alm-hut-with-children-s-programme.html"
+   },
+   "site": "schenna.com"
+  },
+  "902FD0348E8111D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/rid-902FD0348E8111D181AB006097B896BA-g-hiaslbauer-berggasthaus.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7C4C08E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/suedtiroler-kueche/restaurants/rid-32E7C4C08E7B11D181AB006097B896BA-g-marlene-s-fashion-cafe.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7C5788E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/suedtiroler-kueche/huetten/rid-32E7C5788E7B11D181AB006097B896BA-g-untermeinlechner-buschenschank.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7B93C8E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/suedtiroler-kueche/restaurants/rid-32E7B93C8E7B11D181AB006097B896BA-g-luminis-food-wine.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7BBAD8E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/rid-32E7BBAD8E7B11D181AB006097B896BA-g-hotel-cafe-alpenrose.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7BB888E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/suedtiroler-kueche/huetten/rid-32E7BB888E7B11D181AB006097B896BA-g-die-taser-alm.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7BEAC8E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/rid-32E7BEAC8E7B11D181AB006097B896BA-g-pichler-restaurant-cafe.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7C5A88E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/suedtiroler-kueche/toerggelen/rid-32E7C5A88E7B11D181AB006097B896BA-g-sterneck-berggasthof.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7C5248E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/suedtiroler-kueche/restaurants/rid-32E7C5248E7B11D181AB006097B896BA-g-st-urban-wirtshaus-restaurant.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7B9548E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/suedtiroler-kueche/restaurants/rid-32E7B9548E7B11D181AB006097B896BA-g-das-sonnenparadies.html"
+   },
+   "site": "schenna.com"
+  },
+  "33BA073514B590348148EBD1F8B13105": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/suedtiroler-kueche/huetten/rid-33BA073514B590348148EBD1F8B13105-g-florerhof.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7BE928E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/rid-32E7BE928E7B11D181AB006097B896BA-g-hochwies-gasthof.html"
+   },
+   "site": "schenna.com"
+  },
+  "033CA49A803AE6468F29C558941756D6": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/suedtiroler-kueche/restaurants/rid-033CA49A803AE6468F29C558941756D6-g-marlene-s-salotto.html"
+   },
+   "site": "schenna.com"
+  },
+  "968893378B1FC0B93AF0567D8BAFE938": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/suedtiroler-kueche/restaurants/rid-968893378B1FC0B93AF0567D8BAFE938-g-hoefler-cafe-restaurant.html"
+   },
+   "site": "schenna.com"
+  },
+  "B2F37C75756211D1B01D00805A12E56D": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/suedtiroler-kueche/restaurants/rid-B2F37C75756211D1B01D00805A12E56D-g-hohenwart-restaurant-cafe.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7C5988E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/suedtiroler-kueche/toerggelen/rid-32E7C5988E7B11D181AB006097B896BA-g-zmailerhof-hofschank.html"
+   },
+   "site": "schenna.com"
+  },
+  "D63AF7630069A77A8ACC1A3D2B3788F1": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/schenna-entschleunigt/rid-D63AF7630069A77A8ACC1A3D2B3788F1-l-seilbahn-aschbach-rabland-partschins.html"
+   },
+   "site": "schenna.com"
+  },
+  "64A35D14F7583698D92C398D507C64A0": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/schenna-entschleunigt/rid-64A35D14F7583698D92C398D507C64A0-l-seilbahn-burgstall-voeran.html"
+   },
+   "site": "schenna.com"
+  },
+  "DA2F5DE5530A0D9B8F1ACF03AB294634": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/schenna-entschleunigt/rid-DA2F5DE5530A0D9B8F1ACF03AB294634-l-seilbahn-hochmuth.html"
+   },
+   "site": "schenna.com"
+  },
+  "7E86302DF10211D4AF170040CA16DFB1": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/suedtiroler-kueche/restaurants/rid-7E86302DF10211D4AF170040CA16DFB1-g-georgenhof-restaurant.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7BEB88E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/suedtiroler-kueche/toerggelen/rid-32E7BEB88E7B11D181AB006097B896BA-g-rastlhof-cafe-gasthof.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7BB9C8E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/rid-32E7BB9C8E7B11D181AB006097B896BA-g-tiefenbrunn-gasthof-cafe.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7BE648E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/rid-32E7BE648E7B11D181AB006097B896BA-g-alpenblick-gasthaus.html"
+   },
+   "site": "schenna.com"
+  },
+  "902FCEAC8E8111D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/rid-902FCEAC8E8111D181AB006097B896BA-g-vinothek-mairhofer-weinklaus.html"
+   },
+   "site": "schenna.com"
+  },
+  "32E7BE6D8E7B11D181AB006097B896BA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/essen-trinken/rid-32E7BE6D8E7B11D181AB006097B896BA-g-grube-gasthof.html"
+   },
+   "site": "schenna.com"
+  },
+  "EFCB84C041D249C69AA0FC269EBCAF4F": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/schenna-leuchtet/rid-EFCB84C041D249C69AA0FC269EBCAF4F-e-eistanzshow-mit-as-merano-eislaufen-auf-dem-eislaufplatz-in-schenna.html",
+    "it": "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/scena-si-illumina/rid-EFCB84C041D249C69AA0FC269EBCAF4F-e-eistanzshow-mit-as-merano-eislaufen-auf-dem-eislaufplatz-in-schenna.html",
+    "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/schenna-lights-up/rid-EFCB84C041D249C69AA0FC269EBCAF4F-e-eistanzshow-mit-as-merano-eislaufen-auf-dem-eislaufplatz-in-schenna.html"
+   },
+   "site": "schenna.com"
+  },
+  "3D8809A59F3D4858866579EA3B5B3DCB": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/schenna-leuchtet/rid-3D8809A59F3D4858866579EA3B5B3DCB-e-silvester-aperitivo.html",
+    "it": "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/scena-si-illumina/rid-3D8809A59F3D4858866579EA3B5B3DCB-e-silvester-aperitivo.html",
+    "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/schenna-lights-up/rid-3D8809A59F3D4858866579EA3B5B3DCB-e-silvester-aperitivo.html"
+   },
+   "site": "schenna.com"
+  },
+  "8563420D24AD4A56BBBEB24C81C284E2": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/schenna-leuchtet/rid-8563420D24AD4A56BBBEB24C81C284E2-e-silvester-platzkonzert-der-musikkapelle-schenna-auf-dem-raiffeisenplatz.html",
+    "it": "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/scena-si-illumina/rid-8563420D24AD4A56BBBEB24C81C284E2-e-silvester-platzkonzert-der-musikkapelle-schenna-auf-dem-raiffeisenplatz.html",
+    "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/schenna-lights-up/rid-8563420D24AD4A56BBBEB24C81C284E2-e-silvester-platzkonzert-der-musikkapelle-schenna-auf-dem-raiffeisenplatz.html"
+   },
+   "site": "schenna.com"
+  },
+  "96D40B3E0006B33DBF12C4112E694232": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/schenna-leuchtet/rid-96D40B3E0006B33DBF12C4112E694232-l-seilbahn-verdins-tall.html"
+   },
+   "site": "schenna.com"
+  },
+  "8F01570A77E0A780505169AE3559D0B0": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/schenna-leuchtet/rid-8F01570A77E0A780505169AE3559D0B0-l-bergbahn-meran-2000.html"
+   },
+   "site": "schenna.com"
+  },
+  "54EE3F5469AC491BAFA9032A93B75EEC": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-54EE3F5469AC491BAFA9032A93B75EEC-e-krampusumzug-in-naturns.html",
+    "it": "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/manifestazioni-a-naturno/rid-54EE3F5469AC491BAFA9032A93B75EEC-e-krampusumzug-in-naturns.html",
+    "en": "https://www.merano-suedtirol.it/en/naturns/info-events/events/events-in-naturno/rid-54EE3F5469AC491BAFA9032A93B75EEC-e-krampusumzug-in-naturns.html"
+   },
+   "site": "naturns.it"
+  },
+  "FF4CBE87F6924B75917692D9AAC079C0": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-FF4CBE87F6924B75917692D9AAC079C0-e-von-der-rebe-in-den-weinkeller-wanderung-und-weinverkostung-am-weingut-rebhof.html",
+    "it": "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/manifestazioni-a-naturno/rid-FF4CBE87F6924B75917692D9AAC079C0-e-von-der-rebe-in-den-weinkeller-wanderung-und-weinverkostung-am-weingut-rebhof.html",
+    "en": "https://www.merano-suedtirol.it/en/naturns/info-events/events/events-in-naturno/rid-FF4CBE87F6924B75917692D9AAC079C0-e-von-der-rebe-in-den-weinkeller-wanderung-und-weinverkostung-am-weingut-rebhof.html"
+   },
+   "site": "naturns.it"
+  },
+  "3CD3660583994586B73CD87EE50FBB8E": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-3CD3660583994586B73CD87EE50FBB8E-e-apfel-aroma-eine-kulinarische-entdeckungsreise.html",
+    "it": "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/manifestazioni-a-naturno/rid-3CD3660583994586B73CD87EE50FBB8E-e-apfel-aroma-eine-kulinarische-entdeckungsreise.html",
+    "en": "https://www.merano-suedtirol.it/en/naturns/info-events/events/events-in-naturno/rid-3CD3660583994586B73CD87EE50FBB8E-e-apfel-aroma-eine-kulinarische-entdeckungsreise.html"
+   },
+   "site": "naturns.it"
+  },
+  "29D88EC67A9D4ABEB46335C3892CC872": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/naturns/info-events/events/events-in-naturno/rid-29D88EC67A9D4ABEB46335C3892CC872-e-candlelight-mulled-wine.html",
+    "it": "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/manifestazioni-a-naturno/rid-29D88EC67A9D4ABEB46335C3892CC872-e-candlelight-mulled-wine.html",
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-29D88EC67A9D4ABEB46335C3892CC872-e-candlelight-mulled-wine.html"
+   },
+   "site": "naturns.it"
+  },
+  "FBA621D8ECF94B21C7939880823D279C": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/informationen/kontakt-oeffnungszeiten/rid-FBA621D8ECF94B21C7939880823D279C-p-tourismusbuero-naturns.html"
+   },
+   "site": "naturns.it"
+  },
+  "3C2A9785FFD2C3C17D5D3D05A9A49030": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/informationen/kontakt-oeffnungszeiten/rid-3C2A9785FFD2C3C17D5D3D05A9A49030-p-tourismusbuero-plaus.html"
+   },
+   "site": "naturns.it"
+  },
+  "AA314663FC12CFECADBC4C9398B44C4D": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/einkaufen-in-naturns/aerzte-apotheken/rid-AA314663FC12CFECADBC4C9398B44C4D-p-dr-guenther-bauer.html"
+   },
+   "site": "naturns.it"
+  },
+  "8F356D472A3A5FB291857FA9D4666C8A": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/einkaufen-in-naturns/aerzte-apotheken/rid-8F356D472A3A5FB291857FA9D4666C8A-p-dr-alexander-angerer-komplementaermediziner.html"
+   },
+   "site": "naturns.it"
+  },
+  "7D4B2A47810317C008D7CDB81C1F2D87": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/einkaufen-in-naturns/aerzte-apotheken/rid-7D4B2A47810317C008D7CDB81C1F2D87-p-apotheke-dr-mastromatteo-vito-c-kg.html"
+   },
+   "site": "naturns.it"
+  },
+  "6B799E548E442DBB1A8F47AA53218C8E": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/einkaufen-in-naturns/aerzte-apotheken/rid-6B799E548E442DBB1A8F47AA53218C8E-p-tierarztpraxis.html"
+   },
+   "site": "naturns.it"
+  },
+  "20C8239BDCE62477A4743F4A00500800": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/einkaufen-in-naturns/aerzte-apotheken/rid-20C8239BDCE62477A4743F4A00500800-p-dr-johanna-willeboer.html"
+   },
+   "site": "naturns.it"
+  },
+  "00E460E71D30E5C031E0413E4243C91A": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/einkaufen-in-naturns/aerzte-apotheken/rid-00E460E71D30E5C031E0413E4243C91A-p-schmerztherapiezentrum-dr-christanell.html"
+   },
+   "site": "naturns.it"
+  },
+  "6C96842E669B527AA9D62192AD659312": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/einkaufen-in-naturns/aerzte-apotheken/rid-6C96842E669B527AA9D62192AD659312-p-dr-sebastian-torggler.html"
+   },
+   "site": "naturns.it"
+  },
+  "8E4E6F76D2D1ED133D579FD63BF0E928": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/einkaufen-in-naturns/aerzte-apotheken/rid-8E4E6F76D2D1ED133D579FD63BF0E928-p-dr-richard-wolfsgruber-kinderarzt.html"
+   },
+   "site": "naturns.it"
+  },
+  "1A2CD49A84AC4D7D93C31C1B868A5836": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/events/suedtiroler-weihnachtsmaerkte/rid-1A2CD49A84AC4D7D93C31C1B868A5836-e-winterzauber-lamas-herzensmomente.html",
+    "it": "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/mercatini-di-natale-in-alto-adige/rid-1A2CD49A84AC4D7D93C31C1B868A5836-e-winterzauber-lamas-herzensmomente.html",
+    "en": "https://www.merano-suedtirol.it/en/naturns/info-events/events/christmas-markets-in-south-tyrol/rid-1A2CD49A84AC4D7D93C31C1B868A5836-e-winterzauber-lamas-herzensmomente.html"
+   },
+   "site": "naturns.it"
+  },
+  "2CB2000B4D4C4C3687D6571F0F705743": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/events/suedtiroler-weihnachtsmaerkte/rid-2CB2000B4D4C4C3687D6571F0F705743-e-naturnser-winterwanderung.html",
+    "it": "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/mercatini-di-natale-in-alto-adige/rid-2CB2000B4D4C4C3687D6571F0F705743-e-naturnser-winterwanderung.html",
+    "en": "https://www.merano-suedtirol.it/en/naturns/info-events/events/christmas-markets-in-south-tyrol/rid-2CB2000B4D4C4C3687D6571F0F705743-e-naturnser-winterwanderung.html"
+   },
+   "site": "naturns.it"
+  },
+  "10AB9FCA3FDA47699BCF52680B1C3C7D": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/events/suedtiroler-weihnachtsmaerkte/rid-10AB9FCA3FDA47699BCF52680B1C3C7D-e-weihnachtszauber-auf-dem-apfelhof.html",
+    "it": "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/mercatini-di-natale-in-alto-adige/rid-10AB9FCA3FDA47699BCF52680B1C3C7D-e-weihnachtszauber-auf-dem-apfelhof.html",
+    "en": "https://www.merano-suedtirol.it/en/naturns/info-events/events/christmas-markets-in-south-tyrol/rid-10AB9FCA3FDA47699BCF52680B1C3C7D-e-weihnachtszauber-auf-dem-apfelhof.html"
+   },
+   "site": "naturns.it"
+  },
+  "0D58AA5BD2D346889589D9A561BF4785": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/events/suedtiroler-weihnachtsmaerkte/rid-0D58AA5BD2D346889589D9A561BF4785-e-kulturfuehrung-in-plaus.html",
+    "it": "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/mercatini-di-natale-in-alto-adige/rid-0D58AA5BD2D346889589D9A561BF4785-e-kulturfuehrung-in-plaus.html",
+    "en": "https://www.merano-suedtirol.it/en/naturns/info-events/events/christmas-markets-in-south-tyrol/rid-0D58AA5BD2D346889589D9A561BF4785-e-kulturfuehrung-in-plaus.html"
+   },
+   "site": "naturns.it"
+  },
+  "722CD6CEBDA846DDAB1BB2861C557439": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/veranstaltungen-events-in-partschins/rid-722CD6CEBDA846DDAB1BB2861C557439-e-advent-im-schloss-kastelbell..html",
+    "it": "https://www.merano-suedtirol.it/it/parcines-rabla-e-tel/informazioni/eventi/eventi-e-manifestazioni-a-parcines/rid-722CD6CEBDA846DDAB1BB2861C557439-e-advent-im-schloss-kastelbell..html",
+    "en": "https://www.merano-suedtirol.it/en/partschins-rabland-und-toell/info/events/events-in-parcines/rid-722CD6CEBDA846DDAB1BB2861C557439-e-advent-im-schloss-kastelbell..html"
+   },
+   "site": "naturns.it"
+  },
+  "979D64F270934A9F9BA4329697013B27": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-979D64F270934A9F9BA4329697013B27-e-symphoniekonzert.html",
+    "it": "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/manifestazioni-a-naturno/rid-979D64F270934A9F9BA4329697013B27-e-symphoniekonzert.html",
+    "en": "https://www.merano-suedtirol.it/en/naturns/info-events/events/events-in-naturno/rid-979D64F270934A9F9BA4329697013B27-e-symphoniekonzert.html"
+   },
+   "site": "naturns.it"
+  },
+  "8B61B51C6D574E57BEC93F269221EF0F": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/veranstaltungen-events-in-partschins/rid-8B61B51C6D574E57BEC93F269221EF0F-e-homo-tiroler-eine-eigenartige-spezies.html"
+   },
+   "site": "partschins.com"
+  },
+  "50776E32E24941C280F01A0ACAE59EDB": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/veranstaltungen-events-in-partschins/rid-50776E32E24941C280F01A0ACAE59EDB-e-kirchenkonzert-der-musikkapelle-partschins.html",
+    "it": "https://www.merano-suedtirol.it/it/parcines-rabla-e-tel/informazioni/eventi/eventi-e-manifestazioni-a-parcines/rid-50776E32E24941C280F01A0ACAE59EDB-e-kirchenkonzert-der-musikkapelle-partschins.html",
+    "en": "https://www.merano-suedtirol.it/en/partschins-rabland-und-toell/info/events/events-in-parcines/rid-50776E32E24941C280F01A0ACAE59EDB-e-kirchenkonzert-der-musikkapelle-partschins.html"
+   },
+   "site": "partschins.com"
+  },
+  "2A8B713CFF3C4F3D8B7D61E681C499AC": {
+   "loc": {
+    "it": "https://www.merano-suedtirol.it/it/parcines-rabla-e-tel/informazioni/eventi/eventi-e-manifestazioni-a-parcines/rid-2A8B713CFF3C4F3D8B7D61E681C499AC-e-festa-in-piazza-della-chiesa-a-parcines.html",
+    "de": "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/veranstaltungen-events-in-partschins/rid-2A8B713CFF3C4F3D8B7D61E681C499AC-e-festa-in-piazza-della-chiesa-a-parcines.html",
+    "en": "https://www.merano-suedtirol.it/en/partschins-rabland-und-toell/info/events/events-in-parcines/rid-2A8B713CFF3C4F3D8B7D61E681C499AC-e-festa-in-piazza-della-chiesa-a-parcines.html"
+   },
+   "site": "partschins.com"
+  },
+  "5B0C28A135B0429EDEE0F4B9DD153716": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/natur-kultur/land-leute/partschinser-advent/rid-5B0C28A135B0429EDEE0F4B9DD153716-p-eislaufen-in-partschins.html"
+   },
+   "site": "partschins.com"
+  },
+  "5CD02CE075AE43C0A2BB1B65103AF0EE": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/castle-beats/rid-5CD02CE075AE43C0A2BB1B65103AF0EE-e-castle-beats-the-flatmates-in-concert.html"
+   },
+   "site": "partschins.com"
+  },
+  "33E65CD19EFD4DCE99853930CD6F9616": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/castle-beats/rid-33E65CD19EFD4DCE99853930CD6F9616-e-castle-beats-simple-men-in-concert.html"
+   },
+   "site": "partschins.com"
+  },
+  "12DE952F0BF84F48A884DB9DB0CF808D": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/garden-beats/rid-12DE952F0BF84F48A884DB9DB0CF808D-p-gaudenz-hofbrennerei-weingut.html"
+   },
+   "site": "partschins.com"
+  },
+  "A170E15BAF5F5C58EA152426C98EE6D5": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/garden-beats/rid-A170E15BAF5F5C58EA152426C98EE6D5-p-oberbrunnhof.html"
+   },
+   "site": "partschins.com"
+  },
+  "1884616D9F7E52A4AB369A38113D4952": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/garden-beats/rid-1884616D9F7E52A4AB369A38113D4952-p-hofladen-ansitz-mairhof.html"
+   },
+   "site": "partschins.com"
+  },
+  "558C45C96B614F35862C9BD470413BC9": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/partschins-rabland-und-toell/food-wine/south-tyrolean-products/direct-sales-from-the-farms/rid-558C45C96B614F35862C9BD470413BC9-p-bio-schlossweingut-stachlburg.html"
+   },
+   "site": "partschins.com"
+  },
+  "4D906554C06F60AA9BFEAE046C9AB01F": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/haeuschen/handel/rid-4D906554C06F60AA9BFEAE046C9AB01F-p-infopoint..html"
+   },
+   "site": "partschins.com"
+  },
+  "2A580162529630219D2BCE8CE55B59FD": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/haeuschen/handel/rid-2A580162529630219D2BCE8CE55B59FD-p-haeuschen-1-das-solidaritaetshaeuschen..html"
+   },
+   "site": "partschins.com"
+  },
+  "B82A381D3D6403C166AAAA165173C78B": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/haeuschen/handel/rid-B82A381D3D6403C166AAAA165173C78B-p-haeuschen-b-die-stube-des-handwerks..html"
+   },
+   "site": "partschins.com"
+  },
+  "64E6BA9CA98248C78127879024BBA246": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-64E6BA9CA98248C78127879024BBA246-e-goldy-s-haeuschen-christbaumschmuck-engelchen.html",
+    "it": "https://www.merano-suedtirol.it/it/merano/informazioni-servizi/eventi/mercatini-di-natale-merano/rid-64E6BA9CA98248C78127879024BBA246-e-goldy-s-haeuschen-christbaumschmuck-engelchen.html",
+    "en": "https://www.merano-suedtirol.it/en/merano/info-service/events/merano-christmas-market/rid-64E6BA9CA98248C78127879024BBA246-e-goldy-s-haeuschen-christbaumschmuck-engelchen.html"
+   },
+   "site": "partschins.com"
+  },
+  "0F70977DE86111D3803700A024D2AF1D": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/essen-trinken/partschinser-kueche/gastronomiebetriebe/rid-0F70977DE86111D3803700A024D2AF1D-g-restaurant-bad-egart-onkel-taa.html"
+   },
+   "site": "partschins.com"
   }
  },
  "odh-EC82D387": {
@@ -2356,10 +2862,10 @@
   "d": "2026-12-04"
  },
  "_ultimaScansione": {
-  "natalealana.it": "2026-12-05",
-  "dreizinnen.com": "2026-12-05",
-  "klausen.it": "2026-12-05",
-  "sterzing.com": "2026-12-05",
+  "natalealana.it": "2026-12-06",
+  "dreizinnen.com": "2026-12-06",
+  "klausen.it": "2026-12-06",
+  "sterzing.com": "2026-12-06",
   "ratschings.info": "2026-12-05",
   "gossensass.org": "2026-12-05",
   "caldaro.info": "2026-12-05",
@@ -2381,7 +2887,42 @@
   "kloster-neustift.it": "2026-12-05",
   "hcpustertal.com": "2026-12-05",
   "christbahnl.it": "2026-12-05",
-  "sanvigilio.com": "2026-12-05"
+  "sanvigilio.com": "2026-12-05",
+  "hofburg.it": "2026-12-06",
+  "filmclub.it": "2026-12-06",
+  "reschensee.com": "2026-12-06",
+  "waltherpark.com": "2026-12-06",
+  "waaghaus.eu": "2026-12-06",
+  "schenna.com": "2026-12-06",
+  "valsenales.cc": "2026-12-06",
+  "vinschgau.net": "2026-12-06",
+  "prad.info": "2026-12-06",
+  "roterhahn.it": "2026-12-06",
+  "carambolage.org": "2026-12-06",
+  "feverup.com": "2026-12-06",
+  "naturns.it": "2026-12-06",
+  "bolzano-bozen.it": "2026-12-06",
+  "schoeneben.it": "2026-12-06",
+  "cusanus.bz.it": "2026-12-06",
+  "sarntal.com": "2026-12-06",
+  "natura.museum": "2026-12-06",
+  "skiworldahrntal.it": "2026-12-06",
+  "steineggerhof.com": "2026-12-06",
+  "kulturzentrum-toblach.eu": "2026-12-06",
+  "kellereimeran.it": "2026-12-06",
+  "museion.it": "2026-12-06",
+  "parchi-naturali.provincia.bz.it": "2026-12-06",
+  "naturparks.provinz.bz.it": "2026-12-06",
+  "rittnerbuam.com": "2026-12-06",
+  "rittenarena.com": "2026-12-06",
+  "tramin.com": "2026-12-06",
+  "fondazioneantoniodallenogare.com": "2026-12-06",
+  "jukas.net": "2026-12-06",
+  "partschins.com": "2026-12-06",
+  "kronplatzevents.com": "2026-12-06",
+  "natz-schabs.info": "2026-12-06",
+  "meran2000.com": "2026-12-06",
+  "fassa.com": "2026-12-06"
  },
  "odh-377152C8": {
   "loc": {
@@ -2494,5 +3035,118 @@
   "site": "caldaro.info",
   "s": 1,
   "d": "2026-12-05"
+ },
+ "odh-BCE00279": {
+  "loc": {
+   "it": "https://www.hofburg.it/event-details/125-jahre-diozesanmuseum-brixen-2026-12-06-10-00",
+   "de": "https://www.hofburg.it/event-details/125-jahre-diozesanmuseum-brixen-2026-12-06-10-00",
+   "en": "https://www.hofburg.it/event-details/125-jahre-diozesanmuseum-brixen-2026-12-06-10-00?lang=en"
+  },
+  "site": "hofburg.it",
+  "s": 1,
+  "d": "2026-12-06"
+ },
+ "odh-05580B5F": {
+  "loc": {
+   "it": "https://www.hofburg.it/event-details/125-jahre-diozesanmuseum-brixen-ein-festtag-in-der-hofburg",
+   "de": "https://www.hofburg.it/event-details/125-jahre-diozesanmuseum-brixen-ein-festtag-in-der-hofburg",
+   "en": "https://www.hofburg.it/event-details/125-jahre-diozesanmuseum-brixen-ein-festtag-in-der-hofburg?lang=en"
+  },
+  "site": "hofburg.it",
+  "s": 1,
+  "d": "2026-12-06"
+ },
+ "odh-F1DBC312": {
+  "loc": {
+   "it": "https://www.hofburg.it/event-details/einblicke-in-die-geschichte-des-diozesanmuseums-brixen",
+   "de": "https://www.hofburg.it/event-details/einblicke-in-die-geschichte-des-diozesanmuseums-brixen",
+   "en": "https://www.hofburg.it/event-details/einblicke-in-die-geschichte-des-diozesanmuseums-brixen?lang=en"
+  },
+  "site": "hofburg.it",
+  "s": 1,
+  "d": "2026-12-06"
+ },
+ "odh-537BE019": {
+  "loc": {
+   "it": "https://www.filmclub.it/it/programma/film/schone-seelen/82b70217-a810-45af-ad2d-c24b5b781dc4",
+   "de": "https://www.filmclub.it/de/programm/filme"
+  },
+  "site": "filmclub.it",
+  "s": 0.5,
+  "d": "2026-12-06"
+ },
+ "odh-DC836C23": {
+  "loc": {
+   "it": "https://waaghaus.eu/it/eventi/swing-night-swing-dance-class-by-swing-on-sudtirol-3/",
+   "de": "https://waaghaus.eu/de/events/swing-night-swing-dance-class-by-swing-on-suedtirol-3/",
+   "en": "https://waaghaus.eu/events/swing-night-swing-dance-class-by-swing-on-sudtirol-3/"
+  },
+  "site": "waaghaus.eu",
+  "s": 0.9,
+  "d": "2026-12-06"
+ },
+ "odh-18CC4332": {
+  "loc": {
+   "it": "https://waaghaus.eu/it/eventi/xroads-whether-you-sing-or-pull-a-pint/",
+   "de": "https://waaghaus.eu/de/events/xroads-whether-you-sing-or-pull-a-pint/",
+   "en": "https://waaghaus.eu/events/xroads-whether-you-sing-or-pull-a-pint/"
+  },
+  "site": "waaghaus.eu",
+  "s": 0.9,
+  "d": "2026-12-06"
+ },
+ "odh-275F484B": {
+  "loc": {
+   "it": "https://www.cusanus.bz.it/bildungsprogramm/frauen-rollenbilder-und-beruf-1001441/",
+   "de": "https://www.cusanus.bz.it/bildungsprogramm/frauen-rollenbilder-und-beruf-1001441/",
+   "en": "https://www.cusanus.bz.it/en/kurs/frauen-rollenbilder-und-beruf-1001441/"
+  },
+  "site": "cusanus.bz.it",
+  "s": 1,
+  "d": "2026-12-06"
+ },
+ "odh-27466E08": {
+  "loc": {
+   "it": "https://www.cusanus.bz.it/bildungsprogramm/kim-amol-oa-vom-autopiloten-zum-bewussten-ankommen-1001647/",
+   "de": "https://www.cusanus.bz.it/bildungsprogramm/kim-amol-oa-vom-autopiloten-zum-bewussten-ankommen-1001647/",
+   "en": "https://www.cusanus.bz.it/en/kurs/kim-amol-oa-vom-autopiloten-zum-bewussten-ankommen-1001647/"
+  },
+  "site": "cusanus.bz.it",
+  "s": 1,
+  "d": "2026-12-06"
+ },
+ "odh-035060A1": {
+  "loc": {
+   "it": "https://www.cusanus.bz.it/bildungsprogramm/loslassen-wuerdigen-neu-ausrichten-1001652/",
+   "de": "https://www.cusanus.bz.it/bildungsprogramm/loslassen-wuerdigen-neu-ausrichten-1001652/",
+   "en": "https://www.cusanus.bz.it/en/kurs/loslassen-wuerdigen-neu-ausrichten-1001652/"
+  },
+  "site": "cusanus.bz.it",
+  "s": 1,
+  "d": "2026-12-06"
+ },
+ "odh-C254F33F": {
+  "loc": {
+   "en": "https://www.museion.it/en/events/12478-memory-in-motion"
+  },
+  "site": "museion.it",
+  "s": 0.9,
+  "d": "2026-12-06"
+ },
+ "odh-3690E537": {
+  "loc": {
+   "en": "https://fondazioneantoniodallenogare.com/en/events/family-workshops-a-self-in-many-forms"
+  },
+  "site": "fondazioneantoniodallenogare.com",
+  "s": 0.54,
+  "d": "2026-12-06"
+ },
+ "odh-7412FAC6": {
+  "loc": {
+   "it": "https://www.jukas.net/veranstaltungen/detail/schreibtreff-1839/?back=16"
+  },
+  "site": "jukas.net",
+  "s": 1,
+  "d": "2026-12-06"
  }
 }
