@@ -544,8 +544,9 @@ async function main() {
       for (const f of fonti) {
         const main = mainOf.get(f.h) || f.h; if (valutato(f.h) || valutato(main) || f.spec) continue;
         let u; try { u = new URL(f.u); } catch { continue; }
-        if (u.pathname.split("/").filter(Boolean).length < 2) continue; // solo pagine interne (es. /it/eventi), non la home
-        if (!pagesBy.has(main)) pagesBy.set(main, new Set()); const S = pagesBy.get(main); if (S.size < 2) S.add(u.href.split("#")[0]);
+        if (!pagesBy.has(main)) pagesBy.set(main, new Set()); const S = pagesBy.get(main);
+        if (u.pathname.split("/").filter(Boolean).length >= 2 && S.size < 3) S.add(u.href.split("#")[0]); // pagina interna indicata dall'ufficio turistico
+        S.add("HOME:" + u.origin + "/"); // dalla home cerchiamo il link alla pagina eventi
       }
       const autoEnd = Date.now() + 4 * 60 * 1000, mains = [...pagesBy.keys()];
       const checkOne = async u => {
@@ -559,10 +560,32 @@ async function main() {
         } catch { c = wcache[u] = { f: T, w: false, alt: {} }; }
         return c;
       };
+      // home del sito → link alle pagine eventi (max 3)
+      const EVW = /(eventi|events?|veranstaltung|manifestazion|kalender|calendario|programm|termine)/i;
+      const fromHome = async home => {
+        const key = "HOME:" + home; let c = wcache[key];
+        if (c && c.f >= addDays(T, -7)) return c.links || [];
+        if (Date.now() > autoEnd) return c?.links || [];
+        let links = [];
+        try {
+          const r = await fetch(home, { headers: { "User-Agent": "Mozilla/5.0 (compatible; DolomitesEventsBot/1.0)" }, signal: AbortSignal.timeout(15000) });
+          const h = r.ok ? await r.text() : "", base = r.url || home, host = new URL(base).hostname;
+          if (/eventfinder|ltseventsdetail/i.test(h)) links.push(base);
+          for (const m of h.matchAll(/<a\b[^>]*href=["']([^"'#]+)["']/gi)) {
+            let x; try { x = new URL(m[1].replace(/&amp;/g, "&"), base); } catch { continue; }
+            if (x.hostname !== host || !EVW.test(x.pathname)) continue;
+            if (x.pathname.split("/").filter(Boolean).length > 5) continue; // singolo evento, non elenco
+            if (!links.includes(x.href)) links.push(x.href); if (links.length >= 3) break;
+          }
+        } catch {}
+        wcache[key] = { f: T, links }; return links;
+      };
       const autoSites = {};
       for (let i = 0; i < mains.length; i += 6) {
         await Promise.all(mains.slice(i, i + 6).map(async main => {
-          for (const u of pagesBy.get(main)) {
+          const list = [];
+          for (const u of pagesBy.get(main)) if (u.startsWith("HOME:")) list.push(...await fromHome(u.slice(5))); else list.push(u);
+          for (const u of [...new Set(list)].slice(0, 5)) {
             const c = await checkOne(u); if (!c?.w) continue;
             const lang = (u.match(/\/(it|de|en)\//) || [])[1]; const w = { ...c.alt }; if (lang && !w[lang]) w[lang] = (c.url || u).split("#")[0]; if (!Object.keys(w).length) w.it = (c.url || u).split("#")[0];
             let n = 0;
