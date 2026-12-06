@@ -1373,7 +1373,7 @@
  },
  "https://www.meran2000.com/it/eventi/ski-kids-merano-2000/64-1183.html": {
   "s": 404,
-  "d": "2026-12-04"
+  "d": "2026-12-06"
  },
  "https://www.vinschgau.net/de/prad-am-stilfserjoch.html": {
   "s": 200,
@@ -1409,7 +1409,7 @@
  },
  "https://www.meran2000.com/de/veranstaltungen/ski-kids-meran-2000/64-1183.html": {
   "s": 404,
-  "d": "2026-12-04"
+  "d": "2026-12-06"
  },
  "https://www.valgardena.it/it/dettaglio/base/events/evento/E4995038DD4E42029521D139423F9A39/": {
   "s": 200,
@@ -10876,6 +10876,354 @@
   "d": "2026-12-06"
  },
  "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-AEFE902D33004A03BC16DED16CC98377-e-weekly-market-at-naturno.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.cusanus.bz.it/bildungsprogramm/frauen-rollenbilder-und-beruf-1001441/": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.jukas.net/veranstaltungen/detail/schreibtreff-1839/?back=16": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://waaghaus.eu/it/eventi/swing-night-swing-dance-class-by-swing-on-sudtirol-3/": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://fondazioneantoniodallenogare.com/en/events/family-workshops-a-self-in-many-forms": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.hofburg.it/event-details/125-jahre-diozesanmuseum-brixen-2026-12-06-10-00": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.museion.it/en/events/12478-memory-in-motion": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.cusanus.bz.it/en/kurs/frauen-rollenbilder-und-beruf-1001441/": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/5E40C2E44DAC4B5CA86DC76C39E3A27E-ciaspolata-nel-meraviglioso-paesaggio-invernale-in-val-di-vizze.html?date=2027-01-05": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://waaghaus.eu/de/events/swing-night-swing-dance-class-by-swing-on-suedtirol-3/": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.cusanus.bz.it/bildungsprogramm/kim-amol-oa-vom-autopiloten-zum-bewussten-ankommen-1001647/": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.hofburg.it/event-details/125-jahre-diozesanmuseum-brixen-2026-12-06-10-00?lang=en": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/scena/info-service/events/day-trips/rid-C74E0908904945719FF3956C9FEA3564-e-magical-lights-in-hafling-a-walk-in-search-of-hidden-viewpoints.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.filmclub.it/it/programma/film/schone-seelen/82b70217-a810-45af-ad2d-c24b5b781dc4": {
+  "s": 404,
+  "d": "2026-12-06"
+ },
+ "https://waaghaus.eu/events/swing-night-swing-dance-class-by-swing-on-sudtirol-3/": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.cusanus.bz.it/en/kurs/kim-amol-oa-vom-autopiloten-zum-bewussten-ankommen-1001647/": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/gite-giornaliere/rid-C74E0908904945719FF3956C9FEA3564-e-magical-lights-in-hafling-a-walk-in-search-of-hidden-viewpoints.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.hofburg.it/event-details/125-jahre-diozesanmuseum-brixen-ein-festtag-in-der-hofburg": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.cusanus.bz.it/bildungsprogramm/loslassen-wuerdigen-neu-ausrichten-1001652/": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://waaghaus.eu/it/eventi/xroads-whether-you-sing-or-pull-a-pint/": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.filmclub.it/de/programm/filme": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.cusanus.bz.it/en/kurs/loslassen-wuerdigen-neu-ausrichten-1001652/": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/tagesausfluege/rid-C74E0908904945719FF3956C9FEA3564-e-magical-lights-in-hafling-a-walk-in-search-of-hidden-viewpoints.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.hofburg.it/event-details/125-jahre-diozesanmuseum-brixen-ein-festtag-in-der-hofburg?lang=en": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://waaghaus.eu/de/events/xroads-whether-you-sing-or-pull-a-pint/": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/scena/info-service/events/events/rid-AB7842C42B6E4F67AFCD269A3CB61FB7-e-emmi-s-game-night.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://waaghaus.eu/events/xroads-whether-you-sing-or-pull-a-pint/": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.hofburg.it/event-details/einblicke-in-die-geschichte-des-diozesanmuseums-brixen": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/eventi/rid-AB7842C42B6E4F67AFCD269A3CB61FB7-e-emmi-s-game-night.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/events/rid-AB7842C42B6E4F67AFCD269A3CB61FB7-e-emmi-s-game-night.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.hofburg.it/event-details/einblicke-in-die-geschichte-des-diozesanmuseums-brixen?lang=en": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/scena/info-service/events/events/rid-E8F38082739040C58BE55638641DBC84-e-pub-quiz-at-cafe-bistro-emmi.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/eventi/rid-E8F38082739040C58BE55638641DBC84-e-pub-quiz-at-cafe-bistro-emmi.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/events/rid-E8F38082739040C58BE55638641DBC84-e-pub-quiz-at-cafe-bistro-emmi.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/schenna-leuchtet/rid-8563420D24AD4A56BBBEB24C81C284E2-e-silvester-platzkonzert-der-musikkapelle-schenna-auf-dem-raiffeisenplatz.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/scena-si-illumina/rid-8563420D24AD4A56BBBEB24C81C284E2-e-silvester-platzkonzert-der-musikkapelle-schenna-auf-dem-raiffeisenplatz.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/scena/info-service/events/schenna-lights-up/rid-8563420D24AD4A56BBBEB24C81C284E2-e-silvester-platzkonzert-der-musikkapelle-schenna-auf-dem-raiffeisenplatz.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/scena/info-service/events/music-concerts/rid-B72608768DDB4CF3BB5FD83D22DFEF8F-e-ice-skating-course-with-sara-furlan-at-the-schenna-ice-rink.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/musica-concerti/rid-B72608768DDB4CF3BB5FD83D22DFEF8F-e-ice-skating-course-with-sara-furlan-at-the-schenna-ice-rink.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/musik-konzerte/rid-B72608768DDB4CF3BB5FD83D22DFEF8F-e-ice-skating-course-with-sara-furlan-at-the-schenna-ice-rink.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/schenna-leuchtet/rid-EFCB84C041D249C69AA0FC269EBCAF4F-e-eistanzshow-mit-as-merano-eislaufen-auf-dem-eislaufplatz-in-schenna.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/scena-si-illumina/rid-EFCB84C041D249C69AA0FC269EBCAF4F-e-eistanzshow-mit-as-merano-eislaufen-auf-dem-eislaufplatz-in-schenna.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/scena/info-service/events/schenna-lights-up/rid-EFCB84C041D249C69AA0FC269EBCAF4F-e-eistanzshow-mit-as-merano-eislaufen-auf-dem-eislaufplatz-in-schenna.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/schenna-leuchtet/rid-3D8809A59F3D4858866579EA3B5B3DCB-e-silvester-aperitivo.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/scena-si-illumina/rid-3D8809A59F3D4858866579EA3B5B3DCB-e-silvester-aperitivo.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/scena/info-service/events/schenna-lights-up/rid-3D8809A59F3D4858866579EA3B5B3DCB-e-silvester-aperitivo.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-64E6BA9CA98248C78127879024BBA246-e-goldy-s-haeuschen-christbaumschmuck-engelchen.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/merano/informazioni-servizi/eventi/mercatini-di-natale-merano/rid-64E6BA9CA98248C78127879024BBA246-e-goldy-s-haeuschen-christbaumschmuck-engelchen.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/merano/info-service/events/merano-christmas-market/rid-64E6BA9CA98248C78127879024BBA246-e-goldy-s-haeuschen-christbaumschmuck-engelchen.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/scena/info-service/events/events/rid-03D65877FC0140B89AFFD8683E827F89-e-christmas-market-merano-st-nicholas-and-the-krampus-at-the-christmas-market.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/eventi/rid-03D65877FC0140B89AFFD8683E827F89-e-christmas-market-merano-st-nicholas-and-the-krampus-at-the-christmas-market.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/events/rid-03D65877FC0140B89AFFD8683E827F89-e-christmas-market-merano-st-nicholas-and-the-krampus-at-the-christmas-market.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/veranstaltungen-events-in-partschins/rid-50776E32E24941C280F01A0ACAE59EDB-e-kirchenkonzert-der-musikkapelle-partschins.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/parcines-rabla-e-tel/informazioni/eventi/eventi-e-manifestazioni-a-parcines/rid-50776E32E24941C280F01A0ACAE59EDB-e-kirchenkonzert-der-musikkapelle-partschins.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/partschins-rabland-und-toell/info/events/events-in-parcines/rid-50776E32E24941C280F01A0ACAE59EDB-e-kirchenkonzert-der-musikkapelle-partschins.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/parcines-rabla-e-tel/informazioni/eventi/eventi-e-manifestazioni-a-parcines/rid-2A8B713CFF3C4F3D8B7D61E681C499AC-e-festa-in-piazza-della-chiesa-a-parcines.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/veranstaltungen-events-in-partschins/rid-2A8B713CFF3C4F3D8B7D61E681C499AC-e-festa-in-piazza-della-chiesa-a-parcines.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/partschins-rabland-und-toell/info/events/events-in-parcines/rid-2A8B713CFF3C4F3D8B7D61E681C499AC-e-festa-in-piazza-della-chiesa-a-parcines.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/naturns/info-events/events/suedtiroler-weihnachtsmaerkte/rid-1A2CD49A84AC4D7D93C31C1B868A5836-e-winterzauber-lamas-herzensmomente.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/mercatini-di-natale-in-alto-adige/rid-1A2CD49A84AC4D7D93C31C1B868A5836-e-winterzauber-lamas-herzensmomente.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/naturns/info-events/events/christmas-markets-in-south-tyrol/rid-1A2CD49A84AC4D7D93C31C1B868A5836-e-winterzauber-lamas-herzensmomente.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/naturns/info-events/events/suedtiroler-weihnachtsmaerkte/rid-10AB9FCA3FDA47699BCF52680B1C3C7D-e-weihnachtszauber-auf-dem-apfelhof.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/mercatini-di-natale-in-alto-adige/rid-10AB9FCA3FDA47699BCF52680B1C3C7D-e-weihnachtszauber-auf-dem-apfelhof.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/naturns/info-events/events/christmas-markets-in-south-tyrol/rid-10AB9FCA3FDA47699BCF52680B1C3C7D-e-weihnachtszauber-auf-dem-apfelhof.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/naturns/info-events/events/suedtiroler-weihnachtsmaerkte/rid-0D58AA5BD2D346889589D9A561BF4785-e-kulturfuehrung-in-plaus.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/mercatini-di-natale-in-alto-adige/rid-0D58AA5BD2D346889589D9A561BF4785-e-kulturfuehrung-in-plaus.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/naturns/info-events/events/christmas-markets-in-south-tyrol/rid-0D58AA5BD2D346889589D9A561BF4785-e-kulturfuehrung-in-plaus.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/naturns/info-events/events/suedtiroler-weihnachtsmaerkte/rid-2CB2000B4D4C4C3687D6571F0F705743-e-naturnser-winterwanderung.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/mercatini-di-natale-in-alto-adige/rid-2CB2000B4D4C4C3687D6571F0F705743-e-naturnser-winterwanderung.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/naturns/info-events/events/christmas-markets-in-south-tyrol/rid-2CB2000B4D4C4C3687D6571F0F705743-e-naturnser-winterwanderung.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/naturns/info-events/events/events-in-naturno/rid-29D88EC67A9D4ABEB46335C3892CC872-e-candlelight-mulled-wine.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/manifestazioni-a-naturno/rid-29D88EC67A9D4ABEB46335C3892CC872-e-candlelight-mulled-wine.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-29D88EC67A9D4ABEB46335C3892CC872-e-candlelight-mulled-wine.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-979D64F270934A9F9BA4329697013B27-e-symphoniekonzert.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/manifestazioni-a-naturno/rid-979D64F270934A9F9BA4329697013B27-e-symphoniekonzert.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/naturns/info-events/events/events-in-naturno/rid-979D64F270934A9F9BA4329697013B27-e-symphoniekonzert.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-54EE3F5469AC491BAFA9032A93B75EEC-e-krampusumzug-in-naturns.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/manifestazioni-a-naturno/rid-54EE3F5469AC491BAFA9032A93B75EEC-e-krampusumzug-in-naturns.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/naturns/info-events/events/events-in-naturno/rid-54EE3F5469AC491BAFA9032A93B75EEC-e-krampusumzug-in-naturns.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-FF4CBE87F6924B75917692D9AAC079C0-e-von-der-rebe-in-den-weinkeller-wanderung-und-weinverkostung-am-weingut-rebhof.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/manifestazioni-a-naturno/rid-FF4CBE87F6924B75917692D9AAC079C0-e-von-der-rebe-in-den-weinkeller-wanderung-und-weinverkostung-am-weingut-rebhof.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/naturns/info-events/events/events-in-naturno/rid-FF4CBE87F6924B75917692D9AAC079C0-e-von-der-rebe-in-den-weinkeller-wanderung-und-weinverkostung-am-weingut-rebhof.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-3CD3660583994586B73CD87EE50FBB8E-e-apfel-aroma-eine-kulinarische-entdeckungsreise.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/manifestazioni-a-naturno/rid-3CD3660583994586B73CD87EE50FBB8E-e-apfel-aroma-eine-kulinarische-entdeckungsreise.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/naturns/info-events/events/events-in-naturno/rid-3CD3660583994586B73CD87EE50FBB8E-e-apfel-aroma-eine-kulinarische-entdeckungsreise.html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/veranstaltungen-events-in-partschins/rid-722CD6CEBDA846DDAB1BB2861C557439-e-advent-im-schloss-kastelbell..html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/it/parcines-rabla-e-tel/informazioni/eventi/eventi-e-manifestazioni-a-parcines/rid-722CD6CEBDA846DDAB1BB2861C557439-e-advent-im-schloss-kastelbell..html": {
+  "s": 200,
+  "d": "2026-12-06"
+ },
+ "https://www.merano-suedtirol.it/en/partschins-rabland-und-toell/info/events/events-in-parcines/rid-722CD6CEBDA846DDAB1BB2861C557439-e-advent-im-schloss-kastelbell..html": {
   "s": 200,
   "d": "2026-12-06"
  }
