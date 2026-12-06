@@ -17,7 +17,7 @@ import path from "node:path";
 import { scanSites } from "./scan-sites.mjs";
 import { fetchTrentino } from "./trentino.mjs";
 import { linkFromSitemaps } from "./apt-sitemap.mjs";
-import { completeLanguages } from "./lang-links.mjs";
+import { completeLanguages, alternates } from "./lang-links.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const P = f => path.join(ROOT, f);
@@ -509,6 +509,37 @@ async function main() {
       if (!st.nuovi.some(x => x.id === e.id)) st.nuovi.unshift({ d: T, id: e.id, t: e.t?.it || "", u: e.src.u, quando: e.dates?.[0]?.d || e.per?.from || "" });
     }
     stats.scanApplicati = applied;
+    // siti con il calendario ufficiale dell'Alto Adige incorporato (widget "eventfinder", es. ritten.com):
+    // l'evento si apre direttamente nella pagina del sito con #ltseventsdetail=CODICE
+    try {
+      const wcache = await readJson("data/lts-widget.json", {}), byId = new Map(final.map(e => [e.id, e]));
+      let nW = 0; const wEnd = Date.now() + 3 * 60 * 1000;
+      for (const x of sites) {
+        let w = null;
+        for (const u of x.start) {
+          let c = wcache[u];
+          if (!c || c.f < addDays(T, -7)) {
+            if (Date.now() > wEnd) break;
+            try {
+              const r = await fetch(u, { headers: { "User-Agent": "Mozilla/5.0 (compatible; DolomitesEventsBot/1.0)" }, signal: AbortSignal.timeout(20000) });
+              const h = r.ok ? await r.text() : "";
+              c = wcache[u] = { f: T, w: /eventfinder|ltseventsdetail/i.test(h), alt: h ? alternates(h, r.url || u) : {} };
+            } catch { c = wcache[u] = { f: T, w: false, alt: {} }; }
+          }
+          if (c.w) { const lang = (u.match(/\/(it|de|en)\//) || [])[1]; w = { ...c.alt }; if (lang && !w[lang]) w[lang] = u.split("#")[0]; if (!Object.keys(w).length) w.it = u.split("#")[0]; break; }
+        }
+        if (!w) continue;
+        let n = 0;
+        for (const h of x.hosts) for (const c of candidates.get(h) || []) {
+          const e = byId.get(c.id); if (!e || !c.lts || e.src?.loc) continue;
+          const loc = {}; for (const [l, u] of Object.entries(w)) loc[l] = u.split("#")[0] + "#ltseventsdetail=" + c.lts;
+          e.src = { ...(e.src || {}), loc, n: x.main, u: loc.it || Object.values(loc)[0], sc: 1, wd: 1 }; delete e.src.lt; n++;
+        }
+        if (n) { nW += n; if (siteStats[x.main]) siteStats[x.main].widget = n; }
+      }
+      await writeFile(P("data/lts-widget.json"), JSON.stringify(wcache, null, 1)).catch(() => {});
+      stats.widget = nW; log(`Calendario ufficiale incorporato: ${nW} eventi collegati`);
+    } catch (err) { log("Widget: errore " + (err?.message || err)); }
     // link nella lingua dell'utente: se conosciamo la pagina dell'evento in una sola lingua, cerchiamo le altre
     try {
       const langCache = await readJson("data/lang-links.json", {});

@@ -34,7 +34,7 @@ export async function completeLanguages({ events, cache, log, endAt, today }) {
   const st = { daCompletare: 0, letti: 0, completati: 0, errori: 0 };
   const todo = [];
   for (const e of events) {
-    const loc = e.src?.loc; if (!loc) continue;
+    const loc = e.src?.loc; if (!loc || e.src?.wd) continue;
     const have = LANGS.filter(l => loc[l]); if (have.length === 3) continue;
     st.daCompletare++;
     const url = loc[have[0]];
