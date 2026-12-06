@@ -127,6 +127,7 @@ const FONTI=()=>PROV==="tutte"?DATA.fonti:DATA.fonti.filter(f=>provOf(f).has(PRO
 const STATI={verif:["Da verificare","#2f6fdb"],attesa:["In attesa","#d99100"],conn:["Connessi","#1d8a4a"],rived:["Da rivedere","#d23b3b"],scart:["Scartati","#7d838c"]};
 function cat(f){const v=valOf(f.dominio).v||"";
  if(v==="no"||v==="ign")return["scart",v==="no"?"Segnato da te: non funziona":"Segnato da te: da ignorare"];
+ if(!v&&f.auto&&f.auto.n)return["conn",`Collegato in automatico dall'AI: ${f.auto.n} eventi aprono la loro scheda nel calendario del sito (controllalo quando vuoi)`];
  if(!v)return["verif","Ancora da controllare da te"];
  if(v==="lts")return["conn","Usa suedtirol.info (scelto da te)"];
  const sc=f.scan,u=sc&&sc.ultima;

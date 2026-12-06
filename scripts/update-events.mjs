@@ -537,6 +537,48 @@ async function main() {
         }
         if (n) { nW += n; if (siteStats[x.main]) siteStats[x.main].widget = n; }
       }
+      // siti non ancora controllati a mano: se la pagina eventi indicata dall'ufficio turistico ha il calendario ufficiale
+      // incorporato, l'AI collega da sola i loro eventi (stato "Connessi – automatico" nella lista fonti)
+      const valutato = h => valut[h] || [...mainOf].some(([hh, m]) => m === (mainOf.get(h) || h) && valut[hh]);
+      const pagesBy = new Map();
+      for (const f of fonti) {
+        const main = mainOf.get(f.h) || f.h; if (valutato(f.h) || valutato(main) || f.spec) continue;
+        let u; try { u = new URL(f.u); } catch { continue; }
+        if (u.pathname.split("/").filter(Boolean).length < 2) continue; // solo pagine interne (es. /it/eventi), non la home
+        if (!pagesBy.has(main)) pagesBy.set(main, new Set()); const S = pagesBy.get(main); if (S.size < 2) S.add(u.href.split("#")[0]);
+      }
+      const autoEnd = Date.now() + 4 * 60 * 1000, mains = [...pagesBy.keys()];
+      const checkOne = async u => {
+        let c = wcache[u];
+        if (c && c.f >= addDays(T, -7)) return c;
+        if (Date.now() > autoEnd) return c || null;
+        try {
+          const r = await fetch(u, { headers: { "User-Agent": "Mozilla/5.0 (compatible; DolomitesEventsBot/1.0)" }, signal: AbortSignal.timeout(15000) });
+          const h = r.ok ? await r.text() : "";
+          c = wcache[u] = { f: T, w: /eventfinder|ltseventsdetail/i.test(h), alt: h ? alternates(h, r.url || u) : {}, url: r.url || u };
+        } catch { c = wcache[u] = { f: T, w: false, alt: {} }; }
+        return c;
+      };
+      const autoSites = {};
+      for (let i = 0; i < mains.length; i += 6) {
+        await Promise.all(mains.slice(i, i + 6).map(async main => {
+          for (const u of pagesBy.get(main)) {
+            const c = await checkOne(u); if (!c?.w) continue;
+            const lang = (u.match(/\/(it|de|en)\//) || [])[1]; const w = { ...c.alt }; if (lang && !w[lang]) w[lang] = (c.url || u).split("#")[0]; if (!Object.keys(w).length) w.it = (c.url || u).split("#")[0];
+            let n = 0;
+            for (const f of fonti) {
+              if ((mainOf.get(f.h) || f.h) !== main) continue;
+              const e = f.ev, lts = (e.src?.lts || "").replace(/-/g, "").toUpperCase(); if (!lts || e.src?.loc) continue;
+              const loc = {}; for (const [l, uu] of Object.entries(w)) loc[l] = uu.split("#")[0] + "#ltseventsdetail=" + lts;
+              e.src = { ...(e.src || {}), loc, n: main, u: loc.it || Object.values(loc)[0], sc: 1, wd: 1 }; delete e.src.lt; n++;
+            }
+            if (n) autoSites[main] = { d: T, n, pagina: (c.url || u).split("#")[0] };
+            nW += n; return;
+          }
+        }));
+      }
+      stats.autoSiti = autoSites; globalThis.__autoSiti = autoSites;
+      log(`Collegati in automatico (siti non ancora controllati): ${Object.keys(autoSites).length} siti, ${Object.values(autoSites).reduce((a, x) => a + x.n, 0)} eventi`);
       await writeFile(P("data/lts-widget.json"), JSON.stringify(wcache, null, 1)).catch(() => {});
       stats.widget = nW; log(`Calendario ufficiale incorporato: ${nW} eventi collegati`);
     } catch (err) { log("Widget: errore " + (err?.message || err)); }
@@ -601,7 +643,7 @@ async function main() {
       home: d.home, homeStato: checks[d.home]?.s ?? null,
       linkOk: linkSt.filter(x => x >= 200 && x < 400).length, linkRotti: linkSt.filter(isBroken).length,
       dal: storia[d.dominio], nuovo: storia[d.dominio] !== "inizio" && storia[d.dominio] >= addDays(T, -7), altra: !!d.altra,
-      esempi: d.esempi, eraConnesso: connessi[d.dominio] || null,
+      esempi: d.esempi, eraConnesso: connessi[d.dominio] || null, auto: (globalThis.__autoSiti || {})[d.dominio] || null,
       ...(scanSitesList.has(d.dominio) || scanStoria[d.dominio] ? { scan: {
         ultima: scanStoria[d.dominio]?.ultima || null,
         collegati: final.filter(e => e.src?.n === d.dominio).length,
