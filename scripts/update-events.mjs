@@ -17,6 +17,7 @@ import path from "node:path";
 import { scanSites } from "./scan-sites.mjs";
 import { fetchTrentino } from "./trentino.mjs";
 import { linkFromSitemaps } from "./apt-sitemap.mjs";
+import { fetchBellunese } from "./bellunese.mjs";
 import { completeLanguages, alternates } from "./lang-links.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -402,6 +403,14 @@ async function main() {
     final.push(e);
   }
   final.sort((a, b) => km(CORVARA[0], CORVARA[1], a.lat, a.lon) - km(CORVARA[0], CORVARA[1], b.lat, b.lon));
+
+  // 5c) Bellunese: eventi dal portale ufficiale della Fondazione DMO Dolomiti Bellunesi
+  try {
+    const blCache = await readJson("data/bellunese.json", {});
+    const r = await fetchBellunese({ existing: final, cache: blCache, log, endAt: Date.now() + 6 * 60 * 1000, today: T, cats });
+    stats.bellunese = r.stats;
+    await writeFile(P("data/bellunese.json"), JSON.stringify(blCache)).catch(() => {});
+  } catch (err) { log("Bellunese: errore " + (err?.message || err)); }
 
   // 6a) link alla pagina dell'evento sul sito dell'APT (es. fassa.com), trovata tramite la sitemap pubblica
   try {
