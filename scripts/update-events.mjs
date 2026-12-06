@@ -587,6 +587,7 @@ async function main() {
           for (const u of pagesBy.get(main)) if (u.startsWith("HOME:")) list.push(...await fromHome(u.slice(5))); else list.push(u);
           for (const u of [...new Set(list)].slice(0, 5)) {
             const c = await checkOne(u); if (!c?.w) continue;
+            try { const pu = new URL(c.url || u); if (!EVW.test(pu.pathname) || pu.pathname.split("/").filter(Boolean).length < 1) continue; } catch { continue; } // solo vere pagine eventi, non la home
             const lang = (u.match(/\/(it|de|en)\//) || [])[1]; const w = { ...c.alt }; if (lang && !w[lang]) w[lang] = (c.url || u).split("#")[0]; if (!Object.keys(w).length) w.it = (c.url || u).split("#")[0];
             let n = 0;
             for (const f of fonti) {
