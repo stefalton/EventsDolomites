@@ -646,5 +646,2499 @@
    "en": "https://www.loacker.bio/en/weingut-loacker/skywine-pavillon/wine-tasting/"
   },
   "url": "https://www.loacker.bio/it/weingut-loacker/skywine-pavillon/degustazione/"
+ },
+ "HOME:https://www.riarco.eu/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.suedtirol-sueden.info/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.bergtoifl.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.planetarium.bz.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.ff-stmartin.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.tiefenbrunner.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.tiefenbrunner.com/event-location"
+  ]
+ },
+ "https://www.tiefenbrunner.com/event-location": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.tiefenbrunner.com/event-location",
+   "en": "https://www.tiefenbrunner.com/en/eventlocation",
+   "it": "https://www.tiefenbrunner.com/it/eventlocation"
+  },
+  "url": "https://www.tiefenbrunner.com/event-location"
+ },
+ "HOME:https://www.musicaviva-vinschgau.org/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.bodenkleid.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.unikatops.art/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.runa-alm.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.jenesier-joechl.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.musikbrixen.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.peterzemmer.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.lama-2go.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.hofmannanger.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.kellerei-kurtatsch.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.alpenadvent.sarntal.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.sarntal.com/de/urlauben/events-highlights/alpenadvent-sarntal.html",
+   "https://www.sarntal.com/de/urlauben/events-highlights/de.html",
+   "https://www.sarntal.com/de/urlauben/events-highlights/de/ski-und-wandergebiet-reinswald.html"
+  ]
+ },
+ "HOME:https://www.lago-di-resia.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.reschensee.com/it/pianifica-e-prenota/manifestazioni-ed-eventi/",
+   "https://www.reschensee.com/it/pianifica-e-prenota/manifestazioni-ed-eventi/manifestazioni/",
+   "https://www.reschensee.com/it/pianifica-e-prenota/manifestazioni-ed-eventi/eventi-principali/"
+  ]
+ },
+ "https://www.reschensee.com/it/pianifica-e-prenota/manifestazioni-ed-eventi/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.reschensee.com/planen-buchen/veranstaltungen-events/",
+   "it": "https://www.reschensee.com/it/pianifica-e-prenota/manifestazioni-ed-eventi/",
+   "en": "https://www.reschensee.com/en/plan-book/entertainment-events/"
+  },
+  "url": "https://www.reschensee.com/it/pianifica-e-prenota/manifestazioni-ed-eventi/"
+ },
+ "https://www.reschensee.com/it/pianifica-e-prenota/manifestazioni-ed-eventi/manifestazioni/": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {
+   "de": "https://www.reschensee.com/planen-buchen/veranstaltungen-events/veranstaltungen/",
+   "it": "https://www.reschensee.com/it/pianifica-e-prenota/manifestazioni-ed-eventi/manifestazioni/",
+   "en": "https://www.reschensee.com/en/plan-book/entertainment-events/events/"
+  },
+  "url": "https://www.reschensee.com/it/pianifica-e-prenota/manifestazioni-ed-eventi/manifestazioni/"
+ },
+ "https://www.sarntal.com/de/urlauben/events-highlights/alpenadvent-sarntal.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.sarntal.com/it/vacanze/events-highlights/avvento-alpino-val-sarentino.html",
+   "en": "https://www.sarntal.com/en/holidays/events-highlights/alpine-advent-in-sarntal-valley.html"
+  },
+  "url": "https://www.sarntal.com/de/urlauben/events-highlights/alpenadvent-sarntal.html"
+ },
+ "https://www.sarntal.com/de/urlauben/events-highlights/de.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.sarntal.com/de/urlauben/events-highlights/de.html"
+ },
+ "https://www.sarntal.com/de/urlauben/events-highlights/de/ski-und-wandergebiet-reinswald.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.sarntal.com/de/urlauben/events-highlights/de/ski-und-wandergebiet-reinswald.html"
+ },
+ "HOME:https://teatrocristallo.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://teatrocristallo.it/eventi",
+   "https://teatrocristallo.it/centro-giovani/eventi-centro-giovani",
+   "https://teatrocristallo.it/cal/dettaglievento/1600/18/il-giorno-in-cui-mio-padre-mi-ha-insegnato-ad-andare-in-bicicletta"
+  ]
+ },
+ "HOME:https://www.skiworldcup.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://teatrocristallo.it/eventi": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://teatrocristallo.it/eventi"
+ },
+ "HOME:https://www.schlanders.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.schlanders.it/de/Verwaltung/Muellkalender",
+   "https://www.schlanders.it/de/Verwaltung/Termine",
+   "https://www.schlanders.it/de/Dorfleben/Veranstaltungen"
+  ]
+ },
+ "https://teatrocristallo.it/centro-giovani/eventi-centro-giovani": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://teatrocristallo.it/centro-giovani/eventi-centro-giovani"
+ },
+ "HOME:https://www.eck.museum/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.eck.museum/de/exhibitions-events/permanent-exhibition/",
+   "https://www.eck.museum/de/exhibitions-events/current-exhibitions/",
+   "https://www.eck.museum/de/exhibitions-events/events/"
+  ]
+ },
+ "HOME:https://www.lajen.info/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.lajen.info/de/dolomitendorf-lajen/lajen-erleben/veranstaltungskalender",
+   "https://www.lajen.info/de/dolomitendorf-lajen/lajen-erleben/veranstaltungshighlights"
+  ]
+ },
+ "https://www.eck.museum/de/exhibitions-events/permanent-exhibition/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.eck.museum/de/exhibitions-events/permanent-exhibition/",
+   "it": "https://www.eck.museum/it/exhibitions-events/permanent-exhibition/",
+   "en": "https://www.eck.museum/en/exhibitions-events/permanent-exhibition/"
+  },
+  "url": "https://www.eck.museum/de/exhibitions-events/permanent-exhibition/"
+ },
+ "https://teatrocristallo.it/cal/dettaglievento/1600/18/il-giorno-in-cui-mio-padre-mi-ha-insegnato-ad-andare-in-bicicletta": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://teatrocristallo.it/cal/dettaglievento/1600/18/il-giorno-in-cui-mio-padre-mi-ha-insegnato-ad-andare-in-bicicletta"
+ },
+ "https://www.eck.museum/de/exhibitions-events/current-exhibitions/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.eck.museum/de/exhibitions-events/current-exhibitions/",
+   "it": "https://www.eck.museum/it/exhibitions-events/current-exhibitions/",
+   "en": "https://www.eck.museum/en/exhibitions-events/current-exhibitions/"
+  },
+  "url": "https://www.eck.museum/de/exhibitions-events/current-exhibitions/"
+ },
+ "https://www.schlanders.it/de/Verwaltung/Muellkalender": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.schlanders.it/de/Verwaltung/Muellkalender/Muellkalender"
+ },
+ "https://www.lajen.info/de/dolomitendorf-lajen/lajen-erleben/veranstaltungskalender": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {
+   "de": "https://www.lajen.info/de/dolomitendorf-lajen/lajen-erleben/veranstaltungskalender",
+   "en": "https://www.lajen.info/en/dolomite-village-of-laion/experience-laion/event-calendar",
+   "it": "https://www.lajen.info/it/villaggio-dolomitico-laion/vivere-laion/calendario-degli-eventi"
+  },
+  "url": "https://www.lajen.info/de/dolomitendorf-lajen/lajen-erleben/veranstaltungskalender"
+ },
+ "https://www.eck.museum/de/exhibitions-events/events/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.eck.museum/de/exhibitions-events/events/",
+   "it": "https://www.eck.museum/it/exhibitions-events/events/",
+   "en": "https://www.eck.museum/en/exhibitions-events/events/"
+  },
+  "url": "https://www.eck.museum/de/exhibitions-events/events/"
+ },
+ "HOME:https://www.arundavivaldi.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://www.schlanders.it/de/Verwaltung/Termine": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.schlanders.it/de/Verwaltung/Termine"
+ },
+ "https://www.schlanders.it/de/Dorfleben/Veranstaltungen": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.schlanders.it/de/Dorfleben/Veranstaltungen"
+ },
+ "HOME:https://www.tvn.bz/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.tvn.bz/events/"
+  ]
+ },
+ "https://www.tvn.bz/events/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.tvn.bz/events/",
+   "it": "https://www.tvn.bz/it/eventi/"
+  },
+  "url": "https://www.tvn.bz/events/"
+ },
+ "HOME:https://www.scuola-sci.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.scuola-sci.com/it/eventi.asp"
+  ]
+ },
+ "HOME:https://www.biathlon-martell.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.biathlon-martell.com/de",
+   "https://www.biathlon-martell.com/de/events",
+   "https://www.biathlon-martell.com/de/events/alpencup-2026"
+  ]
+ },
+ "https://www.scuola-sci.com/it/eventi.asp": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.scuola-sci.com/it/eventi.asp",
+   "de": "https://www.scuola-sci.com/de/veranstaltungen.asp",
+   "en": "https://www.scuola-sci.com/en/events.asp"
+  },
+  "url": "https://www.scuola-sci.com/it/eventi.asp"
+ },
+ "https://www.biathlon-martell.com/de": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {},
+  "url": "https://www.biathlon-martell.com/de"
+ },
+ "HOME:https://voels.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.seiseralm.it/de/aktiv/familienurlaub/familienprogramm.html",
+   "https://www.seiseralm.it/de/geniessen-erleben/erleben/veranstaltungen-highlights.html",
+   "https://www.seiseralm.it/de/geniessen-erleben/erleben/schlechtwetterprogramm.html"
+  ]
+ },
+ "HOME:https://schwemmalm.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.merano-suedtirol.it/de/schwemmalm/winter/events.html",
+   "https://www.merano-suedtirol.it/de/schwemmalm/sommer/events.html"
+  ]
+ },
+ "https://www.seiseralm.it/de/aktiv/familienurlaub/familienprogramm.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.seiseralm.it/de/aktiv/familienurlaub/familienprogramm.html",
+   "it": "https://www.seiseralm.it/it/attivita/vacanza-in-famiglia/programma-famiglie.html",
+   "en": "https://www.seiseralm.it/en/active/family-holiday/family-programme.html"
+  },
+  "url": "https://www.seiseralm.it/de/aktiv/familienurlaub/familienprogramm.html"
+ },
+ "https://www.merano-suedtirol.it/de/schwemmalm/winter/events.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/schwemmalm/winter/events.html",
+   "it": "https://www.merano-suedtirol.it/it/schwemmalm/inverno/eventi.html"
+  },
+  "url": "https://www.merano-suedtirol.it/de/schwemmalm/winter/events.html"
+ },
+ "HOME:https://www.nals.info/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.merano-suedtirol.it/de/nals/info-service/veranstaltungen.html",
+   "https://www.merano-suedtirol.it/de/nals/info-service/veranstaltungen/events-in-nals.html",
+   "https://www.merano-suedtirol.it/de/nals/info-service/veranstaltungen/nalser-radwochen.html"
+  ]
+ },
+ "https://www.merano-suedtirol.it/de/schwemmalm/sommer/events.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/schwemmalm/sommer/events.html",
+   "it": "https://www.merano-suedtirol.it/it/schwemmalm/estate/eventi.html"
+  },
+  "url": "https://www.merano-suedtirol.it/de/schwemmalm/sommer/events.html"
+ },
+ "https://www.seiseralm.it/de/geniessen-erleben/erleben/veranstaltungen-highlights.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.seiseralm.it/de/geniessen-erleben/erleben/veranstaltungen-highlights.html",
+   "it": "https://www.seiseralm.it/it/gusto-ed-esperienze/esperienze/eventi-e-appuntamenti.html",
+   "en": "https://www.seiseralm.it/en/enjoyment-experience/experience/events-highlights.html"
+  },
+  "url": "https://www.seiseralm.it/de/geniessen-erleben/erleben/veranstaltungen-highlights.html"
+ },
+ "https://www.seiseralm.it/de/geniessen-erleben/erleben/schlechtwetterprogramm.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.seiseralm.it/de/geniessen-erleben/erleben/schlechtwetterprogramm.html",
+   "it": "https://www.seiseralm.it/it/gusto-ed-esperienze/esperienze/programma-maltempo.html",
+   "en": "https://www.seiseralm.it/en/enjoyment-experience/experience/bad-weather-programme.html"
+  },
+  "url": "https://www.seiseralm.it/de/geniessen-erleben/erleben/schlechtwetterprogramm.html"
+ },
+ "https://www.merano-suedtirol.it/de/nals/info-service/veranstaltungen.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/nals/info-service/veranstaltungen.html",
+   "it": "https://www.merano-suedtirol.it/it/nalles/informazioni-servizi/eventi.html",
+   "en": "https://www.merano-suedtirol.it/en/nalles/info-service/events.html"
+  },
+  "url": "https://www.merano-suedtirol.it/de/nals/info-service/veranstaltungen.html"
+ },
+ "https://www.merano-suedtirol.it/de/nals/info-service/veranstaltungen/events-in-nals.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/nals/info-service/veranstaltungen/events-in-nals.html",
+   "it": "https://www.merano-suedtirol.it/it/nalles/informazioni-servizi/eventi/eventi-a-nalles.html",
+   "en": "https://www.merano-suedtirol.it/en/nalles/info-service/events/events-in-nalles.html"
+  },
+  "url": "https://www.merano-suedtirol.it/de/nals/info-service/veranstaltungen/events-in-nals.html"
+ },
+ "https://www.merano-suedtirol.it/de/nals/info-service/veranstaltungen/nalser-radwochen.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/nals/info-service/veranstaltungen/nalser-radwochen.html",
+   "it": "https://www.merano-suedtirol.it/it/nalles/informazioni-servizi/eventi/settimane-ciclistiche-di-nalles.html",
+   "en": "https://www.merano-suedtirol.it/en/nalles/info-service/events/nalles-cycling-weeks.html"
+  },
+  "url": "https://www.merano-suedtirol.it/de/nals/info-service/veranstaltungen/nalser-radwochen.html"
+ },
+ "HOME:https://laurinslounge.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.boclassic.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.forst.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.carezza.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://carezza.it/en/lift-systems/lift-systems/events",
+   "https://carezza.it/en/lift-systems/ski-area/events"
+  ]
+ },
+ "HOME:https://www.cavasound.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://carezza.it/en/lift-systems/lift-systems/events": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://carezza.it/de/bergbahnen/bergbahnen/events",
+   "it": "https://carezza.it/it/impianti-di-risalita/impianti-di-risalita/eventi"
+  },
+  "url": "https://carezza.it/en/lift-systems/lift-systems/events"
+ },
+ "HOME:https://www.lieselehof.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://carezza.it/en/lift-systems/ski-area/events": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://carezza.it/de/bergbahnen/skigebiet/events",
+   "it": "https://carezza.it/it/impianti-di-risalita/sciare-a-carezza/eventi"
+  },
+  "url": "https://carezza.it/en/lift-systems/ski-area/events"
+ },
+ "HOME:https://www.pfarrei-seis.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.bibliolaives.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.scuolascilavilla.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.teatrofilolaives.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.teatrofilolaives.it/chi-e-dove-in-scena/calendario"
+  ]
+ },
+ "HOME:https://www.skidolomites.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.skidolomites.it/news-eventi-alta-badia"
+  ]
+ },
+ "https://www.skidolomites.it/news-eventi-alta-badia": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.skidolomites.it/de/news-events",
+   "it": "https://www.skidolomites.it/news-eventi-alta-badia",
+   "en": "https://www.skidolomites.it/en/events-news"
+  },
+  "url": "https://www.skidolomites.it/news-eventi-alta-badia"
+ },
+ "https://www.teatrofilolaives.it/chi-e-dove-in-scena/calendario": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.teatrofilolaives.it/chi-e-dove-in-scena/calendario"
+ },
+ "HOME:https://www.laivescultura.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.laivescultura.it/eventi/"
+  ]
+ },
+ "https://www.laivescultura.it/eventi/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.laivescultura.it/eventi/"
+ },
+ "HOME:https://www.komoediebrixen.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.theaterimhof.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.theaterimhof.it/spielprogramm"
+  ]
+ },
+ "https://www.theaterimhof.it/spielprogramm": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.theaterimhof.it/spielprogramm"
+ },
+ "HOME:https://www.scuolascisancassiano.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.scuolascicolfosco.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.scuolascibadia.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.scuolascibadia.it/en/winter-events-in-alta-badia-dolomiti-superski"
+  ]
+ },
+ "https://www.scuolascibadia.it/en/winter-events-in-alta-badia-dolomiti-superski": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.scuolascibadia.it/de/winter-veranstaltungen-in-alta-badia-dolomiti-superski",
+   "it": "https://www.scuolascibadia.it/it/manifestazioni-invernali-in-alta-badia-dolomiti-superski",
+   "en": "https://www.scuolascibadia.it/en/winter-events-in-alta-badia-dolomiti-superski"
+  },
+  "url": "https://www.scuolascibadia.it/en/winter-events-in-alta-badia-dolomiti-superski"
+ },
+ "HOME:https://biblio.bz.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://icebears.jimdosite.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.icebeaes.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.klauslentsch.eu/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.gemeinde.brixen.bz.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.gemeinde.brixen.bz.it/Stadtleben/Veranstaltungen"
+  ]
+ },
+ "HOME:https://wilmas.eu/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.wilmas.eu/programm",
+   "https://www.wilmas.eu/programm/christmas-felt-ornament",
+   "https://www.wilmas.eu/programm/ein-brief-fr-klausi"
+  ]
+ },
+ "https://www.gemeinde.brixen.bz.it/Stadtleben/Veranstaltungen": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.gemeinde.brixen.bz.it/Stadtleben/Veranstaltungen"
+ },
+ "https://www.wilmas.eu/programm": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.wilmas.eu/programm"
+ },
+ "https://www.wilmas.eu/programm/christmas-felt-ornament": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.wilmas.eu/programm/christmas-felt-ornament"
+ },
+ "https://www.wilmas.eu/programm/ein-brief-fr-klausi": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.wilmas.eu/programm/ein-brief-fr-klausi"
+ },
+ "HOME:https://www.hcgherdeina.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.hcgherdeina.com/it/news-events.asp"
+  ]
+ },
+ "https://www.hcgherdeina.com/it/news-events.asp": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.hcgherdeina.com/it/news-events.asp",
+   "de": "https://www.hcgherdeina.com/de/news-events.asp"
+  },
+  "url": "https://www.hcgherdeina.com/it/news-events.asp"
+ },
+ "HOME:https://www.langlaufnordic.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.bistroemmi.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.silandro.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.silandro.it/de/Verwaltung/Muellkalender",
+   "https://www.silandro.it/de/Verwaltung/Termine",
+   "https://www.silandro.it/de/Dorfleben/Veranstaltungen"
+  ]
+ },
+ "https://www.silandro.it/de/Verwaltung/Muellkalender": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.silandro.it/de/Verwaltung/Muellkalender/Muellkalender"
+ },
+ "https://www.silandro.it/de/Verwaltung/Termine": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.silandro.it/de/Verwaltung/Termine"
+ },
+ "https://www.silandro.it/de/Dorfleben/Veranstaltungen": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.silandro.it/de/Dorfleben/Veranstaltungen"
+ },
+ "HOME:https://www.ratschings-jaufen.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.ratschings-jaufen.it/de/events/14-eroeffnung-wintersaison-ratschings-jaufen.html",
+   "https://www.ratschings-jaufen.it/de/events/45-neujahrsshow.html",
+   "https://www.ratschings-jaufen.it/de/events/90-ski-und-huettengaudi.html"
+  ]
+ },
+ "HOME:https://www.racines-giovo.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.racines-giovo.it/it/events/14-apertura-stagione-invernale-impianti-di-risalita-racines.html",
+   "https://www.racines-giovo.it/it/events/45-spettacolo-di-capodanno.html",
+   "https://www.racines-giovo.it/it/events/90-sci-e-divertimento-nei-rifugi.html"
+  ]
+ },
+ "HOME:https://obereggen.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://obereggen.com/en/ropeways/summer/experiences_events"
+  ]
+ },
+ "https://obereggen.com/en/ropeways/summer/experiences_events": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://obereggen.com/de/bergbahnen/sommer/erlebnisse_events",
+   "it": "https://obereggen.com/it/funivie_impianti_risalita/estate/esperienze_eventi"
+  },
+  "url": "https://obereggen.com/en/ropeways/summer/experiences_events"
+ },
+ "https://www.ratschings-jaufen.it/de/events/14-eroeffnung-wintersaison-ratschings-jaufen.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.ratschings.info/de/events/14-eroeffnung-wintersaison-ratschings-jaufen.html",
+   "it": "https://www.ratschings.info/it/events/14-apertura-stagione-invernale-impianti-di-risalita-racines.html",
+   "en": "https://www.ratschings.info/en/events/14-opening-winter-season-ratschings-jaufen.html"
+  },
+  "url": "https://www.ratschings.info/de/events/14-eroeffnung-wintersaison-ratschings-jaufen.html"
+ },
+ "https://www.racines-giovo.it/it/events/14-apertura-stagione-invernale-impianti-di-risalita-racines.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.ratschings.info/de/events/14-eroeffnung-wintersaison-ratschings-jaufen.html",
+   "it": "https://www.ratschings.info/it/events/14-apertura-stagione-invernale-impianti-di-risalita-racines.html",
+   "en": "https://www.ratschings.info/en/events/14-opening-winter-season-ratschings-jaufen.html"
+  },
+  "url": "https://www.ratschings.info/it/events/14-apertura-stagione-invernale-impianti-di-risalita-racines.html"
+ },
+ "https://www.racines-giovo.it/it/events/45-spettacolo-di-capodanno.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.ratschings.info/de/events/45-neujahrsshow.html",
+   "it": "https://www.ratschings.info/it/events/45-spettacolo-di-capodanno.html",
+   "en": "https://www.ratschings.info/en/events/45-new-year-s-show.html"
+  },
+  "url": "https://www.ratschings.info/it/events/45-spettacolo-di-capodanno.html"
+ },
+ "https://www.racines-giovo.it/it/events/90-sci-e-divertimento-nei-rifugi.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.ratschings.info/de/events/90-ski-und-huettengaudi.html",
+   "it": "https://www.ratschings.info/it/events/90-sci-e-divertimento-nei-rifugi.html",
+   "en": "https://www.ratschings.info/en/events/90-skiing-and-hut-fun.html"
+  },
+  "url": "https://www.ratschings.info/it/events/90-sci-e-divertimento-nei-rifugi.html"
+ },
+ "https://www.ratschings-jaufen.it/de/events/45-neujahrsshow.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.ratschings.info/de/events/45-neujahrsshow.html",
+   "it": "https://www.ratschings.info/it/events/45-spettacolo-di-capodanno.html",
+   "en": "https://www.ratschings.info/en/events/45-new-year-s-show.html"
+  },
+  "url": "https://www.ratschings.info/de/events/45-neujahrsshow.html"
+ },
+ "https://www.ratschings-jaufen.it/de/events/90-ski-und-huettengaudi.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.ratschings.info/de/events/90-ski-und-huettengaudi.html",
+   "it": "https://www.ratschings.info/it/events/90-sci-e-divertimento-nei-rifugi.html",
+   "en": "https://www.ratschings.info/en/events/90-skiing-and-hut-fun.html"
+  },
+  "url": "https://www.ratschings.info/de/events/90-ski-und-huettengaudi.html"
+ },
+ "HOME:https://www.colterenzio.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.scuola-ski-schule.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://expea.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.bolzanodintorni.info/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.bolzanodintorni.info/it/eventi.html",
+   "https://www.bolzanodintorni.info/it/eventi/esperienze.html",
+   "https://www.bolzanodintorni.info/it/eventi/esperienze/esperienze-eventi.html"
+  ]
+ },
+ "HOME:https://www.scuolascisancandido.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.scuolascisancandido.com/it/eventi.asp"
+  ]
+ },
+ "https://www.scuolascisancandido.com/it/eventi.asp": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.scuolascisancandido.com/it/eventi.asp",
+   "de": "https://www.scuolascisancandido.com/de/veranstaltungen.asp",
+   "en": "https://www.scuolascisancandido.com/en/events.asp"
+  },
+  "url": "https://www.scuolascisancandido.com/it/eventi.asp"
+ },
+ "HOME:https://www.schreckbichl.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.bolzanosurroundings.info/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.bolzanosurroundings.info/en/events.html",
+   "https://www.bolzanosurroundings.info/en/events/experience.html",
+   "https://www.bolzanosurroundings.info/en/events/experience/experience-events.html"
+  ]
+ },
+ "https://www.bolzanodintorni.info/it/eventi.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.bolzanodintorni.info/it/eventi.html"
+  },
+  "url": "https://www.bolzanodintorni.info/it/eventi.html"
+ },
+ "https://www.bolzanodintorni.info/it/eventi/esperienze.html": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {
+   "it": "https://www.bolzanodintorni.info/it/eventi/esperienze.html"
+  },
+  "url": "https://www.bolzanodintorni.info/it/eventi/esperienze.html"
+ },
+ "HOME:https://www.conductus.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.brusahelene.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.ski-cross.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.ennemase.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.ennemase.it/eventi.html"
+  ]
+ },
+ "https://www.ennemase.it/eventi.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.ennemase.it/eventi.html"
+ },
+ "HOME:https://www.bzgcc.bz.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.bzgcc.bz.it/de/Verwaltung/Veranstaltungen_und_Termine"
+  ]
+ },
+ "https://www.bzgcc.bz.it/de/Verwaltung/Veranstaltungen_und_Termine": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.bzgcc.bz.it/de/Verwaltung/Veranstaltungen_und_Termine"
+ },
+ "HOME:https://www.das-sonnenparadies.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.das-sonnenparadies.it/de/restaurant-joselie/gourmetrestaurant-kulinarische-veranstaltungen-suedtirol-1"
+  ]
+ },
+ "https://www.das-sonnenparadies.it/de/restaurant-joselie/gourmetrestaurant-kulinarische-veranstaltungen-suedtirol-1": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.das-sonnenparadies.it/de/restaurant-joselie/gourmetrestaurant-kulinarische-veranstaltungen-suedtirol-1",
+   "it": "https://www.das-sonnenparadies.it/it/ristorante-joselie/ristorante-gourmet-scena-1",
+   "en": "https://www.das-sonnenparadies.it/en/restaurant-joselie/events"
+  },
+  "url": "https://www.das-sonnenparadies.it/de/restaurant-joselie/gourmetrestaurant-kulinarische-veranstaltungen-suedtirol-1"
+ },
+ "HOME:https://moelten.net/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.moelten.net/de/moelten/der-ferienort/moelten/wochenprogramm.html",
+   "https://www.moelten.net/de/moelten/der-ferienort/top-events-in-moelten.html",
+   "https://www.moelten.net/de/moelten/der-ferienort/top-events-in-moelten/gasslfest.html"
+  ]
+ },
+ "https://www.moelten.net/de/moelten/der-ferienort/moelten/wochenprogramm.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.moelten.net/de/moelten/der-ferienort/moelten/wochenprogramm.html",
+   "it": "https://www.moelten.net/it/meltina/la-localita-turistica/meltina/programma-settimanale.html",
+   "en": "https://www.moelten.net/en/meltina/the-holiday-village/meltina/weekly-programme.html"
+  },
+  "url": "https://www.moelten.net/de/moelten/der-ferienort/moelten/wochenprogramm.html"
+ },
+ "https://www.moelten.net/de/moelten/der-ferienort/top-events-in-moelten.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.moelten.net/de/moelten/der-ferienort/top-events-in-moelten.html",
+   "it": "https://www.moelten.net/it/meltina/la-localita-turistica/grandi-eventi-a-meltina.html",
+   "en": "https://www.moelten.net/en/meltina/the-holiday-village/top-events-in-meltina.html"
+  },
+  "url": "https://www.moelten.net/de/moelten/der-ferienort/top-events-in-moelten.html"
+ },
+ "https://www.moelten.net/de/moelten/der-ferienort/top-events-in-moelten/gasslfest.html": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {
+   "de": "https://www.moelten.net/de/moelten/der-ferienort/top-events-in-moelten/gasslfest.html",
+   "it": "https://www.moelten.net/it/meltina/la-localita-turistica/grandi-eventi-a-meltina/gasslfest.html",
+   "en": "https://www.moelten.net/en/meltina/the-holiday-village/top-events-in-meltina/gasslfest.html"
+  },
+  "url": "https://www.moelten.net/de/moelten/der-ferienort/top-events-in-moelten/gasslfest.html"
+ },
+ "HOME:https://www.mena-guesthouse.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://algund.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.maxthurnerweine.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.capriz.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.capriz.it/de/stories-events/"
+  ]
+ },
+ "HOME:https://www.acquarena.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.reichneggerhof.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://www.capriz.it/de/stories-events/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.capriz.it/de/stories-events/",
+   "it": "https://www.capriz.it/it/storie-ed-eventi/"
+  },
+  "url": "https://www.capriz.it/de/stories-events/"
+ },
+ "HOME:https://www.algund.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.kulturinstitut.org/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.kulturinstitut.org/de/alle-veranstaltungen/",
+   "https://www.kulturinstitut.org/de/jukibuz/veranstaltungen/",
+   "https://www.kulturinstitut.org/de/sprachstelle/veranstaltungen/"
+  ]
+ },
+ "https://www.kulturinstitut.org/de/alle-veranstaltungen/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.kulturinstitut.org/de/alle-veranstaltungen/"
+  },
+  "url": "https://www.kulturinstitut.org/de/alle-veranstaltungen/"
+ },
+ "HOME:https://www.symphonicwinds.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.felsenriss.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://www.kulturinstitut.org/de/jukibuz/veranstaltungen/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.kulturinstitut.org/de/jukibuz/veranstaltungen/"
+  },
+  "url": "https://www.kulturinstitut.org/de/jukibuz/veranstaltungen/"
+ },
+ "https://www.kulturinstitut.org/de/sprachstelle/veranstaltungen/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.kulturinstitut.org/de/sprachstelle/veranstaltungen/"
+  },
+  "url": "https://www.kulturinstitut.org/de/sprachstelle/veranstaltungen/"
+ },
+ "HOME:https://www.glurns.eu/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.glorenza.eu/aktuelle-veranstaltungen-2/"
+  ]
+ },
+ "https://www.glorenza.eu/aktuelle-veranstaltungen-2/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.glorenza.eu/aktuelle-veranstaltungen-2/",
+   "it": "https://www.glorenza.eu/it/manifestazioni-attuali-2/",
+   "en": "https://www.glorenza.eu/en/current-events-2/"
+  },
+  "url": "https://www.glorenza.eu/aktuelle-veranstaltungen-2/"
+ },
+ "HOME:https://www.laces-martello.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.vinschgau.net/de/latsch-martelltal.html",
+   "https://www.vinschgau.net/de/latsch-martelltal/service-info/aktuelles/alle-veranstaltungen.html",
+   "https://www.vinschgau.net/de/latsch-martelltal/service-info/aktuelles/top-events.html"
+  ]
+ },
+ "HOME:https://www.latsch-martell.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.vinschgau.net/de/latsch-martelltal.html",
+   "https://www.vinschgau.net/de/latsch-martelltal/service-info/aktuelles/alle-veranstaltungen.html",
+   "https://www.vinschgau.net/de/latsch-martelltal/service-info/aktuelles/top-events.html"
+  ]
+ },
+ "https://www.vinschgau.net/de/latsch-martelltal.html": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {
+   "de": "https://www.vinschgau.net/de/latsch-martelltal.html",
+   "en": "https://www.vinschgau.net/en/laces-val-martello.html"
+  },
+  "url": "https://www.vinschgau.net/de/latsch-martelltal.html"
+ },
+ "HOME:https://www.ahrnaspeck.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.hcb.net/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.hcb.net/it/team/calendario-icehl/"
+  ]
+ },
+ "https://www.hcb.net/it/team/calendario-icehl/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.hcb.net/it/team/calendario-icehl/",
+   "de": "https://www.hcb.net/de/team/calendario-icehl-deu/"
+  },
+  "url": "https://www.hcb.net/it/team/calendario-icehl/"
+ },
+ "HOME:https://www.sport-folie.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.tann.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.tann.it/de/hotel-ritten/news-events.html"
+  ]
+ },
+ "https://www.tann.it/de/hotel-ritten/news-events.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.tann.it/it/hotel-renon/news-eventi.html",
+   "en": "https://www.tann.it/en/hotel-renon-ritten/news-events.html"
+  },
+  "url": "https://www.tann.it/de/hotel-ritten/news-events.html"
+ },
+ "HOME:https://www.geo-garten.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://geo-garten.it/referenzen/dekoration-events/"
+  ]
+ },
+ "https://geo-garten.it/referenzen/dekoration-events/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://geo-garten.it/referenzen/dekoration-events/",
+   "it": "https://geo-garten.it/it/referenzen/decorazione-eventi/"
+  },
+  "url": "https://geo-garten.it/referenzen/dekoration-events/"
+ },
+ "HOME:https://www.nadelurtijei.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "http://www.christmasvalley.it/nadelurtijei/en/events.php"
+  ]
+ },
+ "http://www.christmasvalley.it/nadelurtijei/en/events.php": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "http://www.christmasvalley.it/nadelurtijei/en/events.php"
+ },
+ "HOME:https://lenkhof.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.watles.net/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.watles.net/winter/events-winter/",
+   "https://www.watles.net/sommer/events-sommer/"
+  ]
+ },
+ "https://www.watles.net/winter/events-winter/": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {
+   "de": "https://www.watles.net/winter/events-winter/",
+   "it": "https://www.watles.net/it/inverno/eventi-invernali/",
+   "en": "https://www.watles.net/en/winter/events-winter/"
+  },
+  "url": "https://www.watles.net/winter/events-winter/"
+ },
+ "HOME:https://www.rescheralm.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.ticket.bz.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.archeoparc.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.archeoparc.it/kalender/",
+   "https://www.archeoparc.it/veranstaltung-reservieren/",
+   "https://www.archeoparc.it/event/ogt-vorwinter/2026-12-08/"
+  ]
+ },
+ "HOME:https://www.tubladanives.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://www.archeoparc.it/kalender/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.archeoparc.it/kalender/",
+   "it": "https://www.archeoparc.it/it/calendario/",
+   "en": "https://www.archeoparc.it/en/calendar/"
+  },
+  "url": "https://www.archeoparc.it/kalender/"
+ },
+ "https://www.archeoparc.it/veranstaltung-reservieren/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.archeoparc.it/veranstaltung-reservieren/",
+   "it": "https://www.archeoparc.it/it/prenotare-un-evento/",
+   "en": "https://www.archeoparc.it/en/book-an-event/"
+  },
+  "url": "https://www.archeoparc.it/veranstaltung-reservieren/"
+ },
+ "https://www.archeoparc.it/event/ogt-vorwinter/2026-12-08/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.archeoparc.it/event/ogt-vorwinter/2026-12-08/",
+   "it": "https://www.archeoparc.it/it/event/ogt-vorwinter/2026-12-08/",
+   "en": "https://www.archeoparc.it/en/event/ogt-vorwinter/2026-12-08/"
+  },
+  "url": "https://www.archeoparc.it/event/ogt-vorwinter/2026-12-08/"
+ },
+ "HOME:https://www.mytix.bz/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.roner.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.wolfhof.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.hotel-miramonti.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.silandro-lasa.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.venosta.net/it/silandro-e-lasa/gustare-degustare/shopping/shopping-events.html",
+   "https://www.venosta.net/it/silandro-e-lasa/gustare-degustare/il-buono-della-val-venosta/manifestazioni.html",
+   "https://www.venosta.net/it/silandro-e-lasa/informazioni-servizi/attualita/tutti-gli-eventi.html"
+  ]
+ },
+ "HOME:https://www.schlanders-laas.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.vinschgau.net/de/schlanders-und-laas/essen-geniessen/einkaufen/shopping-events.html",
+   "https://www.vinschgau.net/de/schlanders-und-laas/essen-geniessen/gutes-aus-dem-vinschgau/veranstaltungen.html",
+   "https://www.vinschgau.net/de/schlanders-und-laas/service-info/aktuelles/alle-veranstaltungen.html"
+  ]
+ },
+ "https://www.venosta.net/it/silandro-e-lasa/gustare-degustare/shopping/shopping-events.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.venosta.net/it/silandro-e-lasa/gustare-degustare/shopping/shopping-events.html"
+  },
+  "url": "https://www.venosta.net/it/silandro-e-lasa/gustare-degustare/shopping/shopping-events.html"
+ },
+ "https://www.venosta.net/it/silandro-e-lasa/gustare-degustare/il-buono-della-val-venosta/manifestazioni.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.venosta.net/it/silandro-e-lasa/gustare-degustare/il-buono-della-val-venosta/manifestazioni.html"
+  },
+  "url": "https://www.venosta.net/it/silandro-e-lasa/gustare-degustare/il-buono-della-val-venosta/manifestazioni.html"
+ },
+ "HOME:https://www.bibliothek-naturns.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://www.venosta.net/it/silandro-e-lasa/informazioni-servizi/attualita/tutti-gli-eventi.html": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {
+   "it": "https://www.venosta.net/it/silandro-e-lasa/informazioni-servizi/attualita/tutti-gli-eventi.html"
+  },
+  "url": "https://www.venosta.net/it/silandro-e-lasa/informazioni-servizi/attualita/tutti-gli-eventi.html"
+ },
+ "HOME:https://www.mk-partschins.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.mk-partschins.com/termine",
+   "https://www.mk-partschins.com/termine-2025",
+   "https://www.mk-partschins.com/termine-2026"
+  ]
+ },
+ "https://www.mk-partschins.com/termine": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.mk-partschins.com/termine"
+ },
+ "https://www.mk-partschins.com/termine-2025": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.mk-partschins.com/termine-2025"
+ },
+ "HOME:https://www.neumarkt-egna.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.neumarkt-egna.it/events/",
+   "https://www.neumarkt-egna.it/neumarkt_events/laubenweihnacht/",
+   "https://www.neumarkt-egna.it/neumarkt_events/weihnachtszauber-am-fritzenhof-in-mazon/"
+  ]
+ },
+ "https://www.mk-partschins.com/termine-2026": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.mk-partschins.com/termine-2026"
+ },
+ "HOME:https://www.brassbandwinterthur.ch/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.brassbandwinterthur.ch/konzertkalender"
+  ]
+ },
+ "https://www.brassbandwinterthur.ch/konzertkalender": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.brassbandwinterthur.ch/konzertkalender"
+ },
+ "HOME:https://www.gassladvent.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.klausen.it/de/ferienregion-suedtirol/klausen/events/klausner-gassladvent.html",
+   "https://www.klausen.it/de/entdecken/events.html",
+   "https://www.klausen.it/de/genussurlaub-suedtirol/genussevents.html"
+  ]
+ },
+ "HOME:https://www.castelrotto.info/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.castelrotto.info/"
+  ]
+ },
+ "HOME:https://www.jenesien.net/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.jenesien.net/de/genuss-erlebnis/events.html",
+   "https://www.jenesien.net/de/gut-zu-wissen/wochenprogramm.html"
+  ]
+ },
+ "https://www.castelrotto.info/": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {},
+  "url": "https://www.castelrotto.info/"
+ },
+ "https://www.klausen.it/de/ferienregion-suedtirol/klausen/events/klausner-gassladvent.html": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {
+   "de": "https://www.klausen.it/de/ferienregion-suedtirol/klausen/events/klausner-gassladvent.html",
+   "it": "https://www.klausen.it/it/vacanze-in-alto-adige/chiusa/eventi/il-borgo-natalizio-di-chiusa.html",
+   "en": "https://www.klausen.it/en/enjoyment-region/klausen/events/christmas-village-klausen.html"
+  },
+  "url": "https://www.klausen.it/de/ferienregion-suedtirol/klausen/events/klausner-gassladvent.html"
+ },
+ "https://www.neumarkt-egna.it/events/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.neumarkt-egna.it/events/",
+   "it": "https://www.neumarkt-egna.it/it/eventi/"
+  },
+  "url": "https://www.neumarkt-egna.it/events/"
+ },
+ "https://www.jenesien.net/de/genuss-erlebnis/events.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.jenesien.net/de/genuss-erlebnis/events.html",
+   "en": "https://www.jenesien.net/en/enjoyment-experience/events.html"
+  },
+  "url": "https://www.jenesien.net/de/genuss-erlebnis/events.html"
+ },
+ "https://www.jenesien.net/de/gut-zu-wissen/wochenprogramm.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.jenesien.net/de/gut-zu-wissen/wochenprogramm.html",
+   "en": "https://www.jenesien.net/en/good-to-know/weekly-programme.html"
+  },
+  "url": "https://www.jenesien.net/de/gut-zu-wissen/wochenprogramm.html"
+ },
+ "https://www.neumarkt-egna.it/neumarkt_events/laubenweihnacht/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.neumarkt-egna.it/neumarkt_events/laubenweihnacht/",
+   "it": "https://www.neumarkt-egna.it/it/neumarkt_events/laubenweihnacht/"
+  },
+  "url": "https://www.neumarkt-egna.it/neumarkt_events/laubenweihnacht/"
+ },
+ "https://www.neumarkt-egna.it/neumarkt_events/weihnachtszauber-am-fritzenhof-in-mazon/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.neumarkt-egna.it/neumarkt_events/weihnachtszauber-am-fritzenhof-in-mazon/",
+   "it": "https://www.neumarkt-egna.it/it/neumarkt_events/weihnachtszauber-am-fritzenhof-in-mazon/"
+  },
+  "url": "https://www.neumarkt-egna.it/neumarkt_events/weihnachtszauber-am-fritzenhof-in-mazon/"
+ },
+ "HOME:https://www.il-telaio.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.flatcaps.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.hotelmondschein.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.haydn.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.haydn.it/eventi",
+   "https://www.haydn.it/eventi/area/concerti",
+   "https://www.haydn.it/eventi/genere/musica-sinfonica"
+  ]
+ },
+ "HOME:https://kraenzelhof.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.kraenzelhof.it/de/eventlocation",
+   "https://www.kraenzelhof.it/de/events"
+  ]
+ },
+ "HOME:https://www.kraenzelhof.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.kraenzelhof.it/de/eventlocation",
+   "https://www.kraenzelhof.it/de/events"
+  ]
+ },
+ "https://www.kraenzelhof.it/de/eventlocation": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.kraenzelhof.it/de/eventlocation",
+   "en": "https://www.kraenzelhof.it/en/eventlocation",
+   "it": "https://www.kraenzelhof.it/it/eventlocation"
+  },
+  "url": "https://www.kraenzelhof.it/de/eventlocation"
+ },
+ "https://www.haydn.it/eventi": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.haydn.it/eventi",
+   "de": "https://www.haydn.it/de/veranstaltungen",
+   "en": "https://www.haydn.it/en/events"
+  },
+  "url": "https://www.haydn.it/eventi"
+ },
+ "https://www.kraenzelhof.it/de/events": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.kraenzelhof.it/de/events",
+   "en": "https://www.kraenzelhof.it/en/events",
+   "it": "https://www.kraenzelhof.it/it/eventi"
+  },
+  "url": "https://www.kraenzelhof.it/de/events"
+ },
+ "HOME:https://www.jmgconcert.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://www.haydn.it/eventi/area/concerti": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.haydn.it/eventi/area/concerti",
+   "de": "https://www.haydn.it/de/veranstaltungen/bereich/konzerte",
+   "en": "https://www.haydn.it/en/events/area/concerts"
+  },
+  "url": "https://www.haydn.it/eventi/area/concerti"
+ },
+ "https://www.haydn.it/eventi/genere/musica-sinfonica": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.haydn.it/eventi/genere/musica-sinfonica",
+   "de": "https://www.haydn.it/de/veranstaltungen/genre/symphoniekonzert",
+   "en": "https://www.haydn.it/en/events/genre/symphony-concert"
+  },
+  "url": "https://www.haydn.it/eventi/genere/musica-sinfonica"
+ },
+ "HOME:https://www.bergfuchs.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.weingut-eberlehof.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.post-hotel.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.hdf.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.hdf.it/de/bildungsprogramm"
+  ]
+ },
+ "HOME:https://hafling.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.merano-suedtirol.it/de/hafling-voeran-meran-2000/aktivurlaub/familie/kinderprogramm.html",
+   "https://www.merano-suedtirol.it/de/hafling-voeran-meran-2000/natur-kultur/veranstaltungen.html",
+   "https://www.merano-suedtirol.it/de/hafling-voeran-meran-2000/natur-kultur/veranstaltungen/internationales-steyr-puch-haflingertreffen.html"
+  ]
+ },
+ "https://www.merano-suedtirol.it/de/hafling-voeran-meran-2000/aktivurlaub/familie/kinderprogramm.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/hafling-voeran-meran-2000/aktivurlaub/familie/kinderprogramm.html",
+   "it": "https://www.merano-suedtirol.it/it/avelengo-verano-merano-2000/vacanze-in-montagna/famiglia/programma-per-bambini.html",
+   "en": "https://www.merano-suedtirol.it/en/hafling-voeran-meran-2000/mountain-holidays/family/children-s-program.html"
+  },
+  "url": "https://www.merano-suedtirol.it/de/hafling-voeran-meran-2000/aktivurlaub/familie/kinderprogramm.html"
+ },
+ "https://www.merano-suedtirol.it/de/hafling-voeran-meran-2000/natur-kultur/veranstaltungen.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/hafling-voeran-meran-2000/natur-kultur/veranstaltungen.html",
+   "it": "https://www.merano-suedtirol.it/it/avelengo-verano-merano-2000/natura-cultura/eventi.html",
+   "en": "https://www.merano-suedtirol.it/en/hafling-voeran-meran-2000/nature-culture/events.html"
+  },
+  "url": "https://www.merano-suedtirol.it/de/hafling-voeran-meran-2000/natur-kultur/veranstaltungen.html"
+ },
+ "https://www.hdf.it/de/bildungsprogramm": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.hdf.it/de/bildungsprogramm",
+   "it": "https://www.hdf.it/it/corsi"
+  },
+  "url": "https://www.hdf.it/de/bildungsprogramm"
+ },
+ "HOME:https://www.eppan.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.eppan.com/de/events/feiern-in-eppan/alle-events-in-eppan",
+   "https://www.eppan.com/de/unterkuenfte-kulinarik/wein-genuss/eppan-wein-events",
+   "https://www.eppan.com/de/events/feiern-in-eppan/alle-events-in-eppan/highlight-events"
+  ]
+ },
+ "https://www.merano-suedtirol.it/de/hafling-voeran-meran-2000/natur-kultur/veranstaltungen/internationales-steyr-puch-haflingertreffen.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/hafling-voeran-meran-2000/natur-kultur/veranstaltungen/internationales-steyr-puch-haflingertreffen.html",
+   "it": "https://www.merano-suedtirol.it/it/avelengo-verano-merano-2000/natura-cultura/eventi/raduno-internazionale-haflinger.html",
+   "en": "https://www.merano-suedtirol.it/en/hafling-voeran-meran-2000/nature-culture/events/international-steyr-puch-haflinger-meeting.html"
+  },
+  "url": "https://www.merano-suedtirol.it/de/hafling-voeran-meran-2000/natur-kultur/veranstaltungen/internationales-steyr-puch-haflingertreffen.html"
+ },
+ "HOME:https://eppan.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.eppan.com/de/events/feiern-in-eppan/alle-events-in-eppan",
+   "https://www.eppan.com/de/unterkuenfte-kulinarik/wein-genuss/eppan-wein-events",
+   "https://www.eppan.com/de/events/feiern-in-eppan/alle-events-in-eppan/highlight-events"
+  ]
+ },
+ "https://www.eppan.com/de/events/feiern-in-eppan/alle-events-in-eppan": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {
+   "de": "https://www.eppan.com/de/events/feiern-in-eppan/alle-events-in-eppan",
+   "it": "https://www.eppan.com/it/eventi/feste-ad-appiano/tutti-gli-eventi-ad-appiano",
+   "en": "https://www.eppan.com/en/events/festivities-in-eppan/all-events-in-eppan"
+  },
+  "url": "https://www.eppan.com/de/events/feiern-in-eppan/alle-events-in-eppan"
+ },
+ "HOME:https://www.hotelpragserwildsee.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://hotel-tirler.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://lumagica.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.dutlbon.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.lagodibraies.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.lagodibraies.com/it/culinarium/events-business-p82.html"
+  ]
+ },
+ "https://www.lagodibraies.com/it/culinarium/events-business-p82.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.lagodibraies.com/it/culinarium/events-business-p82.html",
+   "de": "https://www.lagodibraies.com/de/kulinarik/events-business-p23.html",
+   "en": "https://www.lagodibraies.com/en/foods-and-drinks/events-business-p141.html"
+  },
+  "url": "https://www.lagodibraies.com/it/culinarium/events-business-p82.html"
+ },
+ "HOME:https://www.sciclubgardena.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.senn.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.mineralienmuseum.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.marling.info/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen/weinkultur-erlebnisse-2026.html",
+   "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen.html",
+   "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen/taller-tuba.html"
+  ]
+ },
+ "HOME:https://www.handelskammer.bz.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.handelskammer.bz.it/de/news/veranstaltungen",
+   "https://www.handelskammer.bz.it/de/meine-benutzerdaten/meine-veranstaltungen",
+   "https://www.handelskammer.bz.it/de/news/veranstaltungen/energie-check"
+  ]
+ },
+ "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen/weinkultur-erlebnisse-2026.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen/weinkultur-erlebnisse-2026.html",
+   "it": "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari/culturavini-esperienze-2026.html",
+   "en": "https://www.merano-suedtirol.it/en/marlengo/food-wine/culinary-events/wineculture-experiences-2026.html"
+  },
+  "url": "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen/weinkultur-erlebnisse-2026.html"
+ },
+ "HOME:https://www.marlengo.info/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari/culturavini-esperienze-2026.html",
+   "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari.html",
+   "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari/taller-tuba.html"
+  ]
+ },
+ "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen.html",
+   "it": "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari.html",
+   "en": "https://www.merano-suedtirol.it/en/marlengo/food-wine/culinary-events.html"
+  },
+  "url": "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen.html"
+ },
+ "HOME:https://www.dommusik-bozen.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://dommusik-bozen.it/archiv-musikprogramm-2025/"
+  ]
+ },
+ "https://www.handelskammer.bz.it/de/news/veranstaltungen": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.handelskammer.bz.it/it/novit%C3%A0/eventi",
+   "de": "https://www.handelskammer.bz.it/de/news/veranstaltungen",
+   "en": "https://www.handelskammer.bz.it/en/news/events-and-news"
+  },
+  "url": "https://www.handelskammer.bz.it/de/news/veranstaltungen"
+ },
+ "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen/taller-tuba.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen/taller-tuba.html",
+   "it": "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari/taller-tuba.html",
+   "en": "https://www.merano-suedtirol.it/en/marlengo/food-wine/culinary-events/taller-tuba.html"
+  },
+  "url": "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen/taller-tuba.html"
+ },
+ "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari/culturavini-esperienze-2026.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen/weinkultur-erlebnisse-2026.html",
+   "it": "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari/culturavini-esperienze-2026.html",
+   "en": "https://www.merano-suedtirol.it/en/marlengo/food-wine/culinary-events/wineculture-experiences-2026.html"
+  },
+  "url": "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari/culturavini-esperienze-2026.html"
+ },
+ "https://dommusik-bozen.it/archiv-musikprogramm-2025/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://dommusik-bozen.it/archiv-musikprogramm-2025/"
+ },
+ "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen.html",
+   "it": "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari.html",
+   "en": "https://www.merano-suedtirol.it/en/marlengo/food-wine/culinary-events.html"
+  },
+  "url": "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari.html"
+ },
+ "https://www.handelskammer.bz.it/de/meine-benutzerdaten/meine-veranstaltungen": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.handelskammer.bz.it/it/servizi/profilo-utente/i-miei-eventi",
+   "de": "https://www.handelskammer.bz.it/de/dienstleistungen/meine-benutzerdaten/meine-veranstaltungen",
+   "en": "https://www.handelskammer.bz.it/en/services/user-profile/i-miei-eventi-en"
+  },
+  "url": "https://www.handelskammer.bz.it/de/meine-benutzerdaten/meine-veranstaltungen"
+ },
+ "https://www.handelskammer.bz.it/de/news/veranstaltungen/energie-check": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.handelskammer.bz.it/it/novit%C3%A0/eventi/check-energetico",
+   "de": "https://www.handelskammer.bz.it/de/news/veranstaltungen/energie-check"
+  },
+  "url": "https://www.handelskammer.bz.it/de/news/veranstaltungen/energie-check"
+ },
+ "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari/taller-tuba.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/marling/essen-trinken/genuss-veranstaltungen/taller-tuba.html",
+   "it": "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari/taller-tuba.html",
+   "en": "https://www.merano-suedtirol.it/en/marlengo/food-wine/culinary-events/taller-tuba.html"
+  },
+  "url": "https://www.merano-suedtirol.it/it/marlengo/mangiare-bere/eventi-culinari/taller-tuba.html"
+ },
+ "HOME:https://www.skilift-terenten.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.musikulturtaufers.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.skischule-gsies.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.roeck.bz/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.mklengmoos.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.mklengmoos.com/de/events",
+   "https://www.mklengmoos.com/events",
+   "https://www.mklengmoos.com/de/events/event"
+  ]
+ },
+ "https://www.mklengmoos.com/de/events": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.mklengmoos.com/de/https&#x3A;&#x2F;&#x2F;www.mklengmoos.com&#x2F;de&#x2F;events"
+  },
+  "url": "https://www.mklengmoos.com/de/events"
+ },
+ "https://www.mklengmoos.com/events": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.mklengmoos.com/de/https&#x3A;&#x2F;&#x2F;www.mklengmoos.com&#x2F;de&#x2F;events"
+  },
+  "url": "https://www.mklengmoos.com/de/events"
+ },
+ "HOME:https://www.scuolasciselva.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.scuolasciselva.com/it/eventi.asp"
+  ]
+ },
+ "https://www.mklengmoos.com/de/events/event": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.mklengmoos.com/de/events/https&#x3A;&#x2F;&#x2F;www.mklengmoos.com&#x2F;de&#x2F;events&#x2F;event"
+  },
+  "url": "https://www.mklengmoos.com/de/events/event"
+ },
+ "https://www.scuolasciselva.com/it/eventi.asp": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.scuolasciselva.com/it/eventi.asp",
+   "de": "https://www.scuolasciselva.com/de/veranstaltungen.asp",
+   "en": "https://www.scuolasciselva.com/en/events.asp"
+  },
+  "url": "https://www.scuolasciselva.com/it/eventi.asp"
+ },
+ "HOME:https://www.kulturhaus.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://mkv.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://mkv.it/aktuelles-und-termine/"
+  ]
+ },
+ "https://mkv.it/aktuelles-und-termine/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://mkv.it/aktuelles-und-termine/"
+ },
+ "HOME:https://www.forum-bressanone.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.forum-bressanone.com/it/events/"
+  ]
+ },
+ "HOME:https://www.forum-brixen.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.forum-brixen.com/de/events/"
+  ]
+ },
+ "HOME:https://www.oetzi-glacier-tour.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://www.forum-bressanone.com/it/events/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.forum-bressanone.com/de/events/index.html",
+   "it": "https://www.forum-bressanone.com/it/events/index.html",
+   "en": "https://www.forum-bressanone.com/en/events/index.html"
+  },
+  "url": "https://www.forum-bressanone.com/it/events/"
+ },
+ "https://www.forum-brixen.com/de/events/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.forum-brixen.com/de/events/index.html",
+   "it": "https://www.forum-brixen.com/it/events/index.html",
+   "en": "https://www.forum-brixen.com/en/events/index.html"
+  },
+  "url": "https://www.forum-brixen.com/de/events/"
+ },
+ "HOME:https://showtime-ticket.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://showtime-ticket.com/events/",
+   "https://showtime-ticket.com/event/2026-original-tiroler-kaiserjaegermusik-geben-in-meran/",
+   "https://showtime-ticket.com/category/events/"
+  ]
+ },
+ "https://showtime-ticket.com/events/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://showtime-ticket.com/events/",
+   "it": "https://showtime-ticket.com/eventi/?lang=it"
+  },
+  "url": "https://showtime-ticket.com/events/"
+ },
+ "https://showtime-ticket.com/event/2026-original-tiroler-kaiserjaegermusik-geben-in-meran/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://showtime-ticket.com/event/2026-original-tiroler-kaiserjaegermusik-geben-in-meran/",
+   "it": "https://showtime-ticket.com/event/2026-original-tiroler-kaiserjaegermusik-a-merano-it/?lang=it"
+  },
+  "url": "https://showtime-ticket.com/event/2026-original-tiroler-kaiserjaegermusik-geben-in-meran/"
+ },
+ "https://showtime-ticket.com/category/events/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://showtime-ticket.com/category/events/",
+   "it": "https://showtime-ticket.com/category/events-it/?lang=it"
+  },
+  "url": "https://showtime-ticket.com/category/events/"
+ },
+ "HOME:https://www.reiterhof-bacher.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.teatrodellemusepineta.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.teatrodellemusepineta.it/calendario.html",
+   "https://www.teatrodellemusepineta.it/news/670/Calendario_concerti_Live_Muse______2026_27.html"
+  ]
+ },
+ "HOME:https://weinakademie.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://weinakademie.it/",
+   "https://weinakademie.it/wp-content/uploads/2025/12/swa_programmfolder_2026_fin-screen.pdf"
+  ]
+ },
+ "HOME:https://www.rittnerhorn.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.ritten.com/de/4500-kinderprogramm",
+   "https://www.ritten.com/de/3600-veranstaltungen",
+   "https://www.ritten.com/de/3601-kalender"
+  ]
+ },
+ "https://www.ritten.com/de/4500-kinderprogramm": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.ritten.com/de/4500-kinderprogramm",
+   "it": "https://www.ritten.com/it/4500-programma-bambini",
+   "en": "https://www.ritten.com/en/4500-kids-program"
+  },
+  "url": "https://www.ritten.com/de/4500-kinderprogramm"
+ },
+ "https://www.ritten.com/de/3600-veranstaltungen": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.ritten.com/de/3600-veranstaltungen",
+   "it": "https://www.ritten.com/it/3600-manifestazioni",
+   "en": "https://www.ritten.com/en/3600-events"
+  },
+  "url": "https://www.ritten.com/de/3600-veranstaltungen"
+ },
+ "https://weinakademie.it/": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {},
+  "url": "https://weinakademie.it/"
+ },
+ "HOME:https://www.reiterhof-oberfahrer.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://www.teatrodellemusepineta.it/calendario.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.teatrodellemusepineta.it/calendario.html"
+ },
+ "https://www.teatrodellemusepineta.it/news/670/Calendario_concerti_Live_Muse______2026_27.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.teatrodellemusepineta.it/news/670/Calendario_concerti_Live_Muse______2026_27.html"
+ },
+ "HOME:https://www.argekunst.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://argekunst.it/it/programma",
+   "https://argekunst.it/de/programm",
+   "https://argekunst.it/en/programme"
+  ]
+ },
+ "https://argekunst.it/it/programma": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "en": "https://argekunst.it/en/programme",
+   "de": "https://argekunst.it/de/programm",
+   "it": "https://argekunst.it/it/programma"
+  },
+  "url": "https://argekunst.it/it/programma"
+ },
+ "https://argekunst.it/de/programm": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "en": "https://argekunst.it/en/programme",
+   "de": "https://argekunst.it/de/programm",
+   "it": "https://argekunst.it/it/programma"
+  },
+  "url": "https://argekunst.it/de/programm"
+ },
+ "https://argekunst.it/en/programme": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "en": "https://argekunst.it/en/programme",
+   "de": "https://argekunst.it/de/programm",
+   "it": "https://argekunst.it/it/programma"
+  },
+  "url": "https://argekunst.it/en/programme"
+ },
+ "HOME:https://www.raffeiner.net/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.amaliapernter1896.at/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.meraneraltstadtverein.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.museum-alltagskultur.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.museum-alltagskultur.it/veranstaltungen/"
+  ]
+ },
+ "HOME:https://www.reierhof.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.vorort.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://www.museum-alltagskultur.it/veranstaltungen/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.museum-alltagskultur.it/veranstaltungen/"
+ },
+ "HOME:https://www.senales.cc/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.lahnersaege.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.tires.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://outdoor-center.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.astra-lab.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.tiers.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.seiseralm.it/de/aktiv/familienurlaub/familienprogramm.html",
+   "https://www.seiseralm.it/de/geniessen-erleben/erleben/veranstaltungen-highlights.html",
+   "https://www.seiseralm.it/de/geniessen-erleben/erleben/schlechtwetterprogramm.html"
+  ]
+ },
+ "HOME:https://www.thalerhof.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.simons-lamatrekking.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.senales.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.scuolasci-saslong.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.langtaufererhof.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.scuolasci-selva.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.scuolasci-selva.it/de/entdecke/veranstaltungen/"
+  ]
+ },
+ "HOME:https://www.traube-post.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://www.scuolasci-selva.it/de/entdecke/veranstaltungen/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.scuolasci-selva.it/de/entdecke/veranstaltungen/"
+ },
+ "HOME:https://www.dolomythos.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.dolomythos.com/veranstaltungen/",
+   "https://www.dolomythos.com/veranstaltungen/dolomythos-antik-markt/",
+   "https://www.dolomythos.com/veranstaltungen/dolomythos-summer-fest-innichen/"
+  ]
+ },
+ "https://www.dolomythos.com/veranstaltungen/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.dolomythos.com/veranstaltungen/",
+   "it": "https://www.dolomythos.com/it/eventi/",
+   "en": "https://www.dolomythos.com/en/events/"
+  },
+  "url": "https://www.dolomythos.com/veranstaltungen/"
+ },
+ "HOME:https://www.suedtirolersekt.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://www.dolomythos.com/veranstaltungen/dolomythos-antik-markt/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.dolomythos.com/veranstaltungen/dolomythos-antik-markt/",
+   "it": "https://www.dolomythos.com/it/eventi/dolomythos-antik-markt/",
+   "en": "https://www.dolomythos.com/en/events/dolomythos-antik-markt/"
+  },
+  "url": "https://www.dolomythos.com/veranstaltungen/dolomythos-antik-markt/"
+ },
+ "HOME:https://www.msrc.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.seiseralm.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.seiseralm.it/de/aktiv/familienurlaub/familienprogramm.html",
+   "https://www.seiseralm.it/de/geniessen-erleben/erleben/veranstaltungen-highlights.html",
+   "https://www.seiseralm.it/de/geniessen-erleben/erleben/schlechtwetterprogramm.html"
+  ]
+ },
+ "https://www.dolomythos.com/veranstaltungen/dolomythos-summer-fest-innichen/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.dolomythos.com/veranstaltungen/dolomythos-summer-fest-innichen/",
+   "it": "https://www.dolomythos.com/it/eventi/dolomythos-summer-fest-cibo-cultura-san-candido/",
+   "en": "https://www.dolomythos.com/en/events/dolomythos-summer-fest-innichen/"
+  },
+  "url": "https://www.dolomythos.com/veranstaltungen/dolomythos-summer-fest-innichen/"
+ },
+ "HOME:https://www.mercatinodinatalebz.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.mercatinodinatalebz.it/programma-musicale.htm",
+   "https://www.mercatinodinatalebz.it/calendario-eventi-bolzano.htm"
+  ]
+ },
+ "https://www.mercatinodinatalebz.it/programma-musicale.htm": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.mercatinodinatalebz.it/programma-musicale.htm"
+ },
+ "https://www.mercatinodinatalebz.it/calendario-eventi-bolzano.htm": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {},
+  "url": "https://www.mercatinodinatalebz.it/calendario-eventi-bolzano.htm"
+ },
+ "HOME:https://ortlergebiet.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.vinschgau.net/de/ortlergebiet/service-info/aktuelles/alle-veranstaltungen.html",
+   "https://www.vinschgau.net/de/ortlergebiet/service-info/aktuelles/top-events.html"
+  ]
+ },
+ "https://www.vinschgau.net/de/ortlergebiet/service-info/aktuelles/alle-veranstaltungen.html": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {
+   "de": "https://www.vinschgau.net/de/ortlergebiet/service-info/aktuelles/alle-veranstaltungen.html",
+   "en": "https://www.vinschgau.net/en/ortles-holiday-area/service-info/current-information/events-overview.html"
+  },
+  "url": "https://www.vinschgau.net/de/ortlergebiet/service-info/aktuelles/alle-veranstaltungen.html"
+ },
+ "HOME:https://www.dobbico.info/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.instagram.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.saslong.org/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.saslong.org/it/it/biglietti/programma/"
+  ]
+ },
+ "https://www.saslong.org/it/it/biglietti/programma/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.saslong.org/it/it/biglietti/programma/"
+ },
+ "HOME:https://www.fc-suedtirol.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.fc-suedtirol.com/de/teams/spielkalender/27-0.html",
+   "https://www.fc-suedtirol.com/de/teams/spielkalender/364-0.html"
+  ]
+ },
+ "HOME:https://www.speikboden.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.visitlana.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen.html",
+   "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/highlights.html",
+   "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/aktivitaeten.html"
+  ]
+ },
+ "https://www.fc-suedtirol.com/de/teams/spielkalender/27-0.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.fc-suedtirol.com/de/teams/spielkalender/27-0.html",
+   "it": "https://www.fc-suedtirol.com/it/squadre/calendario/27-0.html"
+  },
+  "url": "https://www.fc-suedtirol.com/de/teams/spielkalender/27-0.html"
+ },
+ "https://www.fc-suedtirol.com/de/teams/spielkalender/364-0.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.fc-suedtirol.com/de/teams/spielkalender/364-0.html",
+   "it": "https://www.fc-suedtirol.com/it/squadre/calendario/364-0.html"
+  },
+  "url": "https://www.fc-suedtirol.com/de/teams/spielkalender/364-0.html"
+ },
+ "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen.html",
+   "it": "https://www.merano-suedtirol.it/it/lana-e-dintorni/natura-cultura/eventi.html",
+   "en": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events.html"
+  },
+  "url": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen.html"
+ },
+ "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/highlights.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/highlights.html",
+   "it": "https://www.merano-suedtirol.it/it/lana-e-dintorni/natura-cultura/eventi/highlight.html",
+   "en": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/highlights.html"
+  },
+  "url": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/highlights.html"
+ },
+ "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/aktivitaeten.html": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/aktivitaeten.html",
+   "it": "https://www.merano-suedtirol.it/it/lana-e-dintorni/natura-cultura/eventi/attivita.html"
+  },
+  "url": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/aktivitaeten.html"
+ },
+ "HOME:https://www.moviment.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.moviment.it/it/eventi-moviment-alta-badia.php",
+   "https://www.moviment.it/it/eventi-moviment-alta-badia-estate.php"
+  ]
+ },
+ "HOME:https://www.thecastleconcerts.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.thecastleconcerts.it/0712-programma",
+   "https://www.thecastleconcerts.it/1212-programma-1"
+  ]
+ },
+ "https://www.thecastleconcerts.it/0712-programma": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.thecastleconcerts.it/0712-programma"
+ },
+ "https://www.moviment.it/it/eventi-moviment-alta-badia.php": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.moviment.it/it/eventi-moviment-alta-badia.php"
+ },
+ "HOME:https://www.prometeo.coop/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "https://www.thecastleconcerts.it/1212-programma-1": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.thecastleconcerts.it/1212-programma-1"
+ },
+ "https://www.moviment.it/it/eventi-moviment-alta-badia-estate.php": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.moviment.it/it/eventi-moviment-alta-badia-estate.php"
+ },
+ "HOME:https://www.mountain-christmas.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.hofstatter.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.christkindlmarktbz.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.christkindlmarktbz.it/programma-musicale.htm",
+   "https://www.christkindlmarktbz.it/calendario-eventi-bolzano.htm"
+  ]
+ },
+ "https://www.christkindlmarktbz.it/programma-musicale.htm": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.christkindlmarktbz.it/programma-musicale.htm"
+ },
+ "https://www.christkindlmarktbz.it/calendario-eventi-bolzano.htm": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {},
+  "url": "https://www.christkindlmarktbz.it/calendario-eventi-bolzano.htm"
+ },
+ "HOME:https://chorylus-haslach.eu/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.pfitscher.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.vijion.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.vijion.it/it/news-events.asp",
+   "https://www.vijion.it/it/news-events.asp?id=93"
+  ]
+ },
+ "HOME:https://www.metzgerei-steiner.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.kalterersportverein.bz/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.kalterersportverein.bz/de/events"
+  ]
+ },
+ "https://www.vijion.it/it/news-events.asp": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.vijion.it/it/news-events.asp",
+   "de": "https://www.vijion.it/de/news-events.asp",
+   "en": "https://www.vijion.it/en/news-events.asp"
+  },
+  "url": "https://www.vijion.it/it/news-events.asp"
+ },
+ "https://www.vijion.it/it/news-events.asp?id=93": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.vijion.it/it/news-events.asp?id=93",
+   "de": "https://www.vijion.it/de/news-events.asp?id=93",
+   "en": "https://www.vijion.it/en/news-events.asp?id=93"
+  },
+  "url": "https://www.vijion.it/it/news-events.asp?id=93"
+ },
+ "https://www.kalterersportverein.bz/de/events": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.kalterersportverein.bz/de/events"
+ },
+ "HOME:https://www.kastelbell-tschars.com/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.vinschgau.net/de/kastelbell-tschars/familienurlaub/familientipps/familienveranstaltungen.html",
+   "https://www.vinschgau.net/de/kastelbell-tschars/essen-geniessen/via-vinum-venostis/wein-events.html",
+   "https://www.vinschgau.net/de/kastelbell-tschars/service-info/aktuelles/alle-veranstaltungen.html"
+  ]
+ },
+ "https://www.vinschgau.net/de/kastelbell-tschars/familienurlaub/familientipps/familienveranstaltungen.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.vinschgau.net/de/kastelbell-tschars/familienurlaub/familientipps/familienveranstaltungen.html",
+   "en": "https://www.vinschgau.net/en/castelbello-ciardes/family-holidays/family-tips/family-events.html"
+  },
+  "url": "https://www.vinschgau.net/de/kastelbell-tschars/familienurlaub/familientipps/familienveranstaltungen.html"
+ },
+ "https://www.vinschgau.net/de/kastelbell-tschars/essen-geniessen/via-vinum-venostis/wein-events.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.vinschgau.net/de/kastelbell-tschars/essen-geniessen/via-vinum-venostis/wein-events.html",
+   "en": "https://www.vinschgau.net/en/castelbello-ciardes/food-wine/via-vinum-venostis/wine-events.html"
+  },
+  "url": "https://www.vinschgau.net/de/kastelbell-tschars/essen-geniessen/via-vinum-venostis/wein-events.html"
+ },
+ "https://www.vinschgau.net/de/kastelbell-tschars/service-info/aktuelles/alle-veranstaltungen.html": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {
+   "de": "https://www.vinschgau.net/de/kastelbell-tschars/service-info/aktuelles/alle-veranstaltungen.html",
+   "en": "https://www.vinschgau.net/en/castelbello-ciardes/service-info/current-information/events-overview.html"
+  },
+  "url": "https://www.vinschgau.net/de/kastelbell-tschars/service-info/aktuelles/alle-veranstaltungen.html"
+ },
+ "HOME:https://www.christengemeinde.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.leitnerhof.eu/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.rielinger.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.brunnenhof-mazzon.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.decater.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://passeirer-weihnachten.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.oberfurner.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.biedermannhof.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.vineacastel.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.pitzner.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.pardellerhof.it/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.loacker.bio/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.asclaas.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.schlosswelsperg.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://weingutplauserhof.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.weingutplauserhof.com/": {
+  "f": "2026-12-06",
+  "links": []
+ },
+ "HOME:https://www.gemeinde.naturns.bz.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.gemeinde.naturns.bz.it/de/Verwaltung/Muellkalender",
+   "https://www.gemeinde.naturns.bz.it/de/Verwaltung/Termine",
+   "https://www.gemeinde.naturns.bz.it/de/Dorfleben/Veranstaltungen"
+  ]
+ },
+ "HOME:https://schloss-proesels.seiseralm.it/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://schloss-proesels.seiseralm.it/de/events/veranstaltungen.html",
+   "https://schloss-proesels.seiseralm.it/de/events/hochzeit.html",
+   "https://schloss-proesels.seiseralm.it/de/events/feiern.html"
+  ]
+ },
+ "https://www.gemeinde.naturns.bz.it/de/Verwaltung/Muellkalender": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.gemeinde.naturns.bz.it/de/Verwaltung/Muellkalender"
+ },
+ "https://www.gemeinde.naturns.bz.it/de/Verwaltung/Termine": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.gemeinde.naturns.bz.it/de/Verwaltung/Termine"
+ },
+ "https://schloss-proesels.seiseralm.it/de/events/hochzeit.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://schloss-proesels.seiseralm.it/de/events/hochzeit.html",
+   "en": "https://schloss-proesels.seiseralm.it/en/events/weddings.html",
+   "it": "https://schloss-proesels.seiseralm.it/it/eventi/matrimonio.html"
+  },
+  "url": "https://schloss-proesels.seiseralm.it/de/events/hochzeit.html"
+ },
+ "https://schloss-proesels.seiseralm.it/de/events/feiern.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://schloss-proesels.seiseralm.it/de/events/feiern.html",
+   "en": "https://schloss-proesels.seiseralm.it/en/events/celebrations.html",
+   "it": "https://schloss-proesels.seiseralm.it/it/eventi/feste.html"
+  },
+  "url": "https://schloss-proesels.seiseralm.it/de/events/feiern.html"
+ },
+ "https://www.gemeinde.naturns.bz.it/de/Dorfleben/Veranstaltungen": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.gemeinde.naturns.bz.it/de/Dorfleben/Veranstaltungen"
+ },
+ "HOME:https://www.terlan.info/": {
+  "f": "2026-12-06",
+  "links": [
+   "https://www.terlan.info/de/terlan/feriendoerfer/feriendoerfer/wochenprogramm.html",
+   "https://www.terlan.info/de/terlan/events-info/info/kontakt-buerooeffnungszeiten.html",
+   "https://www.terlan.info/de/terlan/events-info/info/gaestekarte.html"
+  ]
+ },
+ "https://www.terlan.info/de/terlan/feriendoerfer/feriendoerfer/wochenprogramm.html": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {
+   "de": "https://www.terlan.info/de/terlan/feriendoerfer/feriendoerfer/wochenprogramm.html",
+   "it": "https://www.terlan.info/it/terlano/localita-di-villeggiatura/localita-di-villeggiatura/programma-settimanale.html",
+   "en": "https://www.terlan.info/en/terlano/holiday-villages/holiday-villages/weekly-programme.html"
+  },
+  "url": "https://www.terlan.info/de/terlan/feriendoerfer/feriendoerfer/wochenprogramm.html"
+ },
+ "HOME:https://www.wildowilliams.it/": {
+  "f": "2026-12-06",
+  "links": []
  }
 }
