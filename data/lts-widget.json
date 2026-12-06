@@ -3140,5 +3140,26 @@
  "HOME:https://www.wildowilliams.it/": {
   "f": "2026-12-06",
   "links": []
+ },
+ "https://www.biathlon-martell.com/de/events": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {},
+  "url": "https://www.biathlon-martell.com/de/events"
+ },
+ "https://www.vinschgau.net/de/latsch-martelltal/service-info/aktuelles/alle-veranstaltungen.html": {
+  "f": "2026-12-06",
+  "w": true,
+  "alt": {
+   "de": "https://www.vinschgau.net/de/latsch-martelltal/service-info/aktuelles/alle-veranstaltungen.html",
+   "en": "https://www.vinschgau.net/en/laces-val-martello/service-info/current-information/events-overview.html"
+  },
+  "url": "https://www.vinschgau.net/de/latsch-martelltal/service-info/aktuelles/alle-veranstaltungen.html"
+ },
+ "https://weinakademie.it/wp-content/uploads/2025/12/swa_programmfolder_2026_fin-screen.pdf": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://weinakademie.it/wp-content/uploads/2025/12/swa_programmfolder_2026_fin-screen.pdf"
  }
 }

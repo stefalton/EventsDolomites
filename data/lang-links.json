@@ -3405,5 +3405,122 @@
   "f": "2026-12-06",
   "alt": {},
   "ok": false
+ },
+ "https://weinakademie.it/#ltseventsdetail=65DD95ACB2F9428F8F2AF4EA0B1C084A": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.castelrotto.info/#ltseventsdetail=D769B61545A1440BAFBAC559C0633994": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.vinschgau.net/de/latsch-martelltal.html#ltseventsdetail=0BB2B28DEA8F4532B5267D655F3F1795": {
+  "f": "2026-12-06",
+  "alt": {
+   "de": "https://www.vinschgau.net/de/latsch-martelltal.html",
+   "en": "https://www.vinschgau.net/en/laces-val-martello.html"
+  },
+  "ok": true
+ },
+ "https://www.bolzanodintorni.info/it/eventi/esperienze.html#ltseventsdetail=5B0D8503DCCC4497A41446EC9BAAFCE7": {
+  "f": "2026-12-06",
+  "alt": {
+   "it": "https://www.bolzanodintorni.info/it/eventi/esperienze.html"
+  },
+  "ok": false
+ },
+ "https://www.biathlon-martell.com/de#ltseventsdetail=ACE15D98059E45A69BACE3C45219B706": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.vinschgau.net/de/ortlergebiet/service-info/aktuelles/alle-veranstaltungen.html#ltseventsdetail=898667DBC1724CD2A0C59B4555510830": {
+  "f": "2026-12-06",
+  "alt": {
+   "de": "https://www.vinschgau.net/de/ortlergebiet/service-info/aktuelles/alle-veranstaltungen.html",
+   "en": "https://www.vinschgau.net/en/ortles-holiday-area/service-info/current-information/events-overview.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/creazioni-artigianali-solidali-insieme-si-puo": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.venosta.net/it/silandro-e-lasa/informazioni-servizi/attualita/tutti-gli-eventi.html#ltseventsdetail=5771E303F5274496B46EAF8CB884CFF8": {
+  "f": "2026-12-06",
+  "alt": {
+   "it": "https://www.venosta.net/it/silandro-e-lasa/informazioni-servizi/attualita/tutti-gli-eventi.html"
+  },
+  "ok": false
+ },
+ "https://www.biathlon-martell.com/de#ltseventsdetail=DB831F012C554E9E86219E60D567B3A0": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.venosta.net/it/silandro-e-lasa/informazioni-servizi/attualita/tutti-gli-eventi.html#ltseventsdetail=52A1C01033CE41F8A4761C347E4730B9": {
+  "f": "2026-12-06",
+  "alt": {
+   "it": "https://www.venosta.net/it/silandro-e-lasa/informazioni-servizi/attualita/tutti-gli-eventi.html"
+  },
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/ciasponight": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.biathlon-martell.com/de#ltseventsdetail=26CCDEF0FCE644BB9792ED83570274E4": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/messa-solenne-canto-te-deum-fine-anno": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/cinema-a-cortina": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/falcade-on-ice": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/mercatini-di-natale-a-pecol": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/musiche-natalizie-con-la-cornamusa": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/babbo-natale-a-dozza": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/attento-al-lupo": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/le-colonne-sonore-dei-film": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/fradeo-sol-comare-luna": {
+  "f": "2026-12-06",
+  "alt": {},
+  "ok": false
  }
 }
