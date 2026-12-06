@@ -1430,6 +1430,28 @@
     "en": "I Malans da Cianacei - The Krampus of Canazei"
    },
    "luogo": "Canazei (Alba - Penia)"
+  },
+  "https://www.fassa.com/it/eventi/cultura-ladina-e-visione-turistica-un-unica-grande-storia": {
+   "f": "2026-12-06",
+   "d": [
+    "2026-12-01"
+   ],
+   "times": {},
+   "name": {
+    "it": "Cultura ladina e visione turistica, un'unica grande storia"
+   },
+   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
+  },
+  "https://www.fassa.com/it/eventi/la-biblioteca-vivente": {
+   "f": "2026-12-06",
+   "d": [
+    "2026-12-02"
+   ],
+   "times": {},
+   "name": {
+    "it": "La biblioteca vivente"
+   },
+   "luogo": "Canazei (Alba - Penia)"
   }
  }
 }
