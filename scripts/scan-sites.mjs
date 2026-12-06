@@ -66,9 +66,10 @@ const LTS_ID = /([0-9A-F]{32})/i;
 
 function extract(html, base, host) {
   const links = [];
-  const re = /<a\b[^>]*?href\s*=\s*["']([^"'#]+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+  const re = /<a\b[^>]*?href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi; // anche link con #ancora (es. venosta.net …html#detail)
   let m;
   while ((m = re.exec(html))) {
+    if (/^#|^javascript:|^mailto:|^tel:/i.test(m[1])) continue;
     let u; try { u = new URL(decode(m[1]), base); } catch { continue; }
     if (!/^https?:$/.test(u.protocol)) continue;
     const h = u.hostname.replace(/^www\./, "");
