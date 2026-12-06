@@ -460,5 +460,191 @@
   "f": "2026-12-06",
   "w": false,
   "alt": {}
+ },
+ "https://www.skiworldcup.it/pages/home": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.skiworldcup.it/pages/home"
+ },
+ "https://www.musikbrixen.it/it/home.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.musikbrixen.it/de/home.html",
+   "it": "https://www.musikbrixen.it/it/home.html"
+  },
+  "url": "https://www.musikbrixen.it/it/home.html"
+ },
+ "https://www.gemeinde.brixen.bz.it/Stadtleben/Veranstaltungen/Publikumseislauf": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.gemeinde.brixen.bz.it/Stadtleben/Veranstaltungen/Publikumseislauf"
+ },
+ "https://www.acquarena.com/it/sauna/index.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.acquarena.com/de/sauna/index.html",
+   "en": "https://www.acquarena.com/en/sauna/index.html",
+   "it": "https://www.acquarena.com/it/sauna/index.html"
+  },
+  "url": "https://www.acquarena.com/it/sauna/index.html"
+ },
+ "https://www.musikbrixen.it/de/home.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.musikbrixen.it/de/home.html",
+   "it": "https://www.musikbrixen.it/it/home.html"
+  },
+  "url": "https://www.musikbrixen.it/de/home.html"
+ },
+ "https://www.acquarena.com/de/sauna/index.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.acquarena.com/it/sauna/index.html",
+   "en": "https://www.acquarena.com/en/sauna/index.html",
+   "de": "https://www.acquarena.com/de/sauna/index.html"
+  },
+  "url": "https://www.acquarena.com/de/sauna/index.html"
+ },
+ "https://www.alpenadvent.sarntal.com/content/content.php": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.sarntal.com/it/vacanze/events-highlights/avvento-alpino-val-sarentino.html",
+   "en": "https://www.sarntal.com/en/holidays/events-highlights/alpine-advent-in-sarntal-valley.html"
+  },
+  "url": "https://www.sarntal.com/de/urlauben/events-highlights/alpenadvent-sarntal.html"
+ },
+ "https://www.bolzanodintorni.info/it/vacanza.html.info/de/urlaub.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.bolzanodintorni.info/it/vacanza.html"
+  },
+  "url": "https://www.bolzanodintorni.info/it/vacanza.html"
+ },
+ "https://www.bolzanosurroundings.info/en/holiday.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "en": "https://www.bolzanosurroundings.info/en/holiday.html"
+  },
+  "url": "https://www.bolzanosurroundings.info/en/holiday.html"
+ },
+ "https://www.flatcaps.it/it/home/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {}
+ },
+ "https://lumagica.com/it/standorte/meran": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://lumagica.com/it/standorte/meran"
+ },
+ "https://www.haydn.it/en/concerts": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.haydn.it/concerti",
+   "de": "https://www.haydn.it/de/konzerte",
+   "en": "https://www.haydn.it/en/concerts"
+  },
+  "url": "https://www.haydn.it/en/concerts"
+ },
+ "https://www.suedtirolersekt.it/it/il-nostro-vino-spumante/sparkling-in-the-city/highlights": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.suedtirolersekt.it/it/il-nostro-vino-spumante/sparkling-in-the-city/highlights",
+   "de": "https://www.suedtirolersekt.it/unser-sekt/sparkling-in-the-city/highlights",
+   "en": "https://www.suedtirolersekt.it/en/our-sparkling-wine/sparkling-in-the-city/highlights"
+  },
+  "url": "https://www.suedtirolersekt.it/it/il-nostro-vino-spumante/sparkling-in-the-city/highlights"
+ },
+ "https://lumagica.com/de/standorte/meran": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://lumagica.com/de/standorte/meran"
+ },
+ "https://www.suedtirolersekt.it/unser-sekt/sparkling-in-the-city/highlights": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.suedtirolersekt.it/unser-sekt/sparkling-in-the-city/highlights",
+   "it": "https://www.suedtirolersekt.it/it/il-nostro-vino-spumante/sparkling-in-the-city/highlights",
+   "en": "https://www.suedtirolersekt.it/en/our-sparkling-wine/sparkling-in-the-city/highlights"
+  },
+  "url": "https://www.suedtirolersekt.it/unser-sekt/sparkling-in-the-city/highlights"
+ },
+ "https://www.haydn.it/eventi/onde-6": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.haydn.it/eventi/onde-6",
+   "de": "https://www.haydn.it/de/veranstaltungen/wellen-6",
+   "en": "https://www.haydn.it/en/events/waves-6"
+  },
+  "url": "https://www.haydn.it/eventi/onde-6"
+ },
+ "https://www.fc-suedtirol.com/it/index/1-0.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.fc-suedtirol.com/de/index/1-0.html",
+   "it": "https://www.fc-suedtirol.com/it/index/1-0.html"
+  },
+  "url": "https://www.fc-suedtirol.com/it/index/1-0.html"
+ },
+ "https://www.handelskammer.bz.it/de/dienstleistungen/merkantilmuseum": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "it": "https://www.handelskammer.bz.it/it/servizi/museo-mercantile",
+   "de": "https://www.handelskammer.bz.it/de/dienstleistungen/merkantilmuseum",
+   "en": "https://www.handelskammer.bz.it/en/services/mercantile-museum"
+  },
+  "url": "https://www.handelskammer.bz.it/de/dienstleistungen/merkantilmuseum"
+ },
+ "https://www.fc-suedtirol.com/de/index/1-0.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.fc-suedtirol.com/de/index/1-0.html",
+   "it": "https://www.fc-suedtirol.com/it/index/1-0.html"
+  },
+  "url": "https://www.fc-suedtirol.com/de/index/1-0.html"
+ },
+ "https://www.gemeinde.naturns.bz.it/de/Gemeindeleben/Veranstaltungen/Maerkte": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {},
+  "url": "https://www.gemeinde.naturns.bz.it/system/web/Gemeindeleben/Veranstaltungen/Maerkte"
+ },
+ "https://schloss-proesels.seiseralm.it/de/events/veranstaltungen.html": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://schloss-proesels.seiseralm.it/de/events/veranstaltungen.html",
+   "en": "https://schloss-proesels.seiseralm.it/en/events/events-in-the-castle.html",
+   "it": "https://schloss-proesels.seiseralm.it/it/eventi/eventi-nel-castello.html"
+  },
+  "url": "https://schloss-proesels.seiseralm.it/de/events/veranstaltungen.html"
+ },
+ "https://www.loacker.bio/it/weingut-loacker/skywine-pavillon/degustazione/": {
+  "f": "2026-12-06",
+  "w": false,
+  "alt": {
+   "de": "https://www.loacker.bio/de/weingut-loacker/skywine-pavillon/wein-tasting/",
+   "it": "https://www.loacker.bio/it/weingut-loacker/skywine-pavillon/degustazione/",
+   "en": "https://www.loacker.bio/en/weingut-loacker/skywine-pavillon/wine-tasting/"
+  },
+  "url": "https://www.loacker.bio/it/weingut-loacker/skywine-pavillon/degustazione/"
  }
 }

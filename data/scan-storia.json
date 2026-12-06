@@ -39,9 +39,9 @@
   ],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 31,
-   "trovate": 247,
-   "conCodice": 221,
+   "pagine": 27,
+   "trovate": 226,
+   "conCodice": 211,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -51,9 +51,9 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 1,
-    "pagine": 31,
-    "trovate": 247,
-    "conCodice": 221,
+    "pagine": 27,
+    "trovate": 226,
+    "conCodice": 211,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -253,9 +253,9 @@
   ],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 19,
-   "trovate": 762,
-   "conCodice": 744,
+   "pagine": 13,
+   "trovate": 756,
+   "conCodice": 738,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -265,9 +265,9 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 1,
-    "pagine": 19,
-    "trovate": 762,
-    "conCodice": 744,
+    "pagine": 13,
+    "trovate": 756,
+    "conCodice": 738,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -357,7 +357,7 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 22,
+   "pagine": 29,
    "trovate": 19,
    "conCodice": 0,
    "perTitolo": 0,
@@ -369,7 +369,7 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 0,
-    "pagine": 22,
+    "pagine": 29,
     "trovate": 19,
     "conCodice": 0,
     "perTitolo": 0,
@@ -618,8 +618,8 @@
   ],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 18,
-   "trovate": 65,
+   "pagine": 15,
+   "trovate": 48,
    "conCodice": 26,
    "perTitolo": 0,
    "incerti": 0,
@@ -630,8 +630,8 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 0,
-    "pagine": 18,
-    "trovate": 65,
+    "pagine": 15,
+    "trovate": 48,
     "conCodice": 26,
     "perTitolo": 0,
     "incerti": 0,
@@ -744,7 +744,7 @@
   ],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 24,
+   "pagine": 22,
    "trovate": 21,
    "conCodice": 20,
    "perTitolo": 0,
@@ -756,7 +756,7 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 1,
-    "pagine": 24,
+    "pagine": 22,
     "trovate": 21,
     "conCodice": 20,
     "perTitolo": 0,
@@ -792,7 +792,7 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 28,
+   "pagine": 26,
    "trovate": 0,
    "conCodice": 0,
    "perTitolo": 0,
@@ -804,7 +804,7 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 0,
-    "pagine": 28,
+    "pagine": 26,
     "trovate": 0,
     "conCodice": 0,
     "perTitolo": 0,
@@ -910,7 +910,7 @@
   ],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 22,
+   "pagine": 10,
    "trovate": 9,
    "conCodice": 9,
    "perTitolo": 0,
@@ -922,7 +922,7 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 0,
-    "pagine": 22,
+    "pagine": 10,
     "trovate": 9,
     "conCodice": 9,
     "perTitolo": 0,
@@ -1368,25 +1368,25 @@
   ],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 34,
-   "trovate": 159,
-   "conCodice": 159,
+   "pagine": 25,
+   "trovate": 116,
+   "conCodice": 116,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 3
+   "errori": 2
   },
   "storico": [
    {
     "d": "2026-12-06",
     "collegatiOggi": 20,
-    "pagine": 34,
-    "trovate": 159,
-    "conCodice": 159,
+    "pagine": 25,
+    "trovate": 116,
+    "conCodice": 116,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 3
+    "errori": 2
    },
    {
     "d": "2026-12-05",
@@ -1687,7 +1687,7 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 33,
+   "pagine": 32,
    "trovate": 66,
    "conCodice": 3,
    "perTitolo": 0,
@@ -1699,7 +1699,7 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 0,
-    "pagine": 33,
+    "pagine": 32,
     "trovate": 66,
     "conCodice": 3,
     "perTitolo": 0,
@@ -1835,8 +1835,8 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-06",
-   "pagine": 14,
-   "trovate": 9,
+   "pagine": 35,
+   "trovate": 23,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -1847,8 +1847,8 @@
    {
     "d": "2026-12-06",
     "collegatiOggi": 0,
-    "pagine": 14,
-    "trovate": 9,
+    "pagine": 35,
+    "trovate": 23,
     "conCodice": 0,
     "perTitolo": 0,
     "incerti": 0,
