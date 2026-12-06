@@ -132,7 +132,8 @@ const CAT_RULES = [
 ];
 function cats(text) {
   const out = [];
-  for (const [c, re] of CAT_RULES) if (re.test(text) && out.length < 3) out.push(c);
+  const t2 = String(text || "").replace(/apr[eèé]s[- ]?ski/gi, " party "); // après-ski = musica/festa, non sport
+  for (const [c, re] of CAT_RULES) if (re.test(t2) && out.length < 3) out.push(c);
   return out.length ? out : ["cultura"];
 }
 
@@ -394,6 +395,8 @@ async function main() {
     // annullato scritto dalla fonte nel titolo (es. "ANNULLATO", "abgesagt", "cancelled")
     if (!o?.st && /\b(annullat[oaie]|abgesagt|entf(ä|ae)llt|cancell?ed)\b/i.test([e.t?.it, e.t?.de, e.t?.en].join(" "))) e.st = "annullato";
     if (o?.st) e.st = o.st;
+    // après-ski e serate nei locali: musica, non sport (es. Super G Cortina)
+    if (Array.isArray(e.c) && e.c.includes("sport") && /apr[eèé]s[- ]?ski/i.test([e.t?.it, e.t?.de, e.t?.en].join(" ")) && !/hockey|slalom|gara|race|rennen|coppa|cup\b|weltcup/i.test([e.t?.it, e.t?.de].join(" "))) { e.c = e.c.filter(x => x !== "sport"); if (!e.c.length) e.c = ["musica"]; }
     if (o?.lat && o?.lon) { e.lat = o.lat; e.lon = o.lon; e.prec = "esatta"; if (o.p) e.p = o.p; }
     // luoghi corretti a mano (data/luoghi-fix.json): es. tutti gli eventi della Intercable Arena di Brunico
     for (const fx of luoghiFix) {
