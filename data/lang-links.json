@@ -3542,5 +3542,103 @@
   "f": "2026-12-06",
   "alt": {},
   "ok": false
+ },
+ "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/71A91F82C5394BB28E441A5E9B0F1392-pattinaggio-pubblico-alla-weihenstephan-arena-a-vipiteno.html?date=2026-12-09": {
+  "f": "2026-12-07",
+  "alt": {
+   "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/71A91F82C5394BB28E441A5E9B0F1392-pattinaggio-pubblico-alla-weihenstephan-arena-a-vipiteno.html",
+   "de": "https://www.vipiteno.com/de/events/alle-veranstaltungen/veranstaltungskalender.html",
+   "en": "https://www.vipiteno.com/en/events/all-events/event-calendar.html"
+  },
+  "ok": true
+ },
+ "https://www.dreizinnen.com/it/eventi/dolomiti-balloonweek-voli-giornalieri-in-mongolfiera_43928": {
+  "f": "2026-12-07",
+  "alt": {
+   "en": "https://www.dreizinnen.com/en/events/dolomiti-balloonweek_43928",
+   "de": "https://www.dreizinnen.com/de/event/dolomiti-balloonweek-tgliche-balloonfahrten_43928"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/conzert-de-nadel-banda-da-fodom": {
+  "f": "2026-12-07",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.dreizinnen.com/it/eventi/mercato-settimanale_47890": {
+  "f": "2026-12-07",
+  "alt": {
+   "en": "https://www.dreizinnen.com/en/events/weekly-market_47890",
+   "de": "https://www.dreizinnen.com/de/event/wochenmarkt_47890"
+  },
+  "ok": true
+ },
+ "https://www.antholzertal.com/it/eventi/capodanno-nel-parco_81247": {
+  "f": "2026-12-07",
+  "alt": {
+   "de": "https://www.antholzertal.com/de/event/silvester-im-park_81247",
+   "it": "https://www.antholzertal.com/it/eventi/capodanno-nel-parco_81247",
+   "en": "https://www.antholzertal.com/en/events/new-years-eve-at-the-park_81247"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/concerto-di-natale-banda-da-fodom": {
+  "f": "2026-12-07",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.olang.com/en/events/wednesday-on-fire_232850": {
+  "f": "2026-12-07",
+  "alt": {
+   "de": "https://www.olang.com/de/event/wednesday-on-fire_232850",
+   "it": "https://www.olang.com/it/eventi/wednesday-on-fire_232850",
+   "en": "https://www.olang.com/en/events/wednesday-on-fire_232850"
+  },
+  "ok": true
+ },
+ "https://www.dreizinnen.com/it/eventi/escursione-di-gruppo-facile-con-le-ciaspole_84120": {
+  "f": "2026-12-07",
+  "alt": {
+   "en": "https://www.dreizinnen.com/en/events/easy-group-snowshoe-hike_84120",
+   "de": "https://www.dreizinnen.com/de/event/leichte-gruppen-schneeschuhwanderung_84120"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/cortina-1956-quando-nacque-il-sogno-olimpico": {
+  "f": "2026-12-07",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.antholzertal.com/it/eventi/unavventura-con-le-capre_193662": {
+  "f": "2026-12-07",
+  "alt": {
+   "de": "https://www.antholzertal.com/de/event/ein-abenteuer-mit-ziegen_193662",
+   "it": "https://www.antholzertal.com/it/eventi/unavventura-con-le-capre_193662",
+   "en": "https://www.antholzertal.com/en/events/an-adventure-with-goats_193662"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/passeggiare-tra-i-presepi-di-col-e-pagogna": {
+  "f": "2026-12-07",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.antholzertal.com/it/eventi/escursione-con-le-ciaspole-in-valle-anterselva_234368": {
+  "f": "2026-12-07",
+  "alt": {
+   "de": "https://www.antholzertal.com/de/event/schneeschuhwanderung-im-antholzertal_234368",
+   "it": "https://www.antholzertal.com/it/eventi/escursione-con-le-ciaspole-in-valle-anterselva_234368",
+   "en": "https://www.antholzertal.com/en/events/snowshoe-hike-in-the-antholz-valley_234368"
+  },
+  "ok": true
+ },
+ "https://www.antholzertal.com/it/eventi/corso-di-prova-di-sci-di-fondo-con-la-scuola-di-sci-anterselva-stile-skating_145984": {
+  "f": "2026-12-07",
+  "alt": {
+   "de": "https://www.antholzertal.com/de/event/langlauf-schnupperkurs-mit-der-skischule-antholz-skating_145984",
+   "it": "https://www.antholzertal.com/it/eventi/corso-di-prova-di-sci-di-fondo-con-la-scuola-di-sci-anterselva-stile-skating_145984",
+   "en": "https://www.antholzertal.com/en/events/cross-country-ski-taster-course-with-the-ski-school-antholz-skating_145984"
+  },
+  "ok": true
  }
 }

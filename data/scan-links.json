@@ -1378,7 +1378,9 @@
   },
   "0B69F122E69A4DD09660640F553BAE88": {
    "loc": {
-    "it": "https://www.dreizinnen.com/it/eventi/dolomiti-balloonweek-voli-giornalieri-in-mongolfiera_43928"
+    "it": "https://www.dreizinnen.com/it/eventi/dolomiti-balloonweek-voli-giornalieri-in-mongolfiera_43928",
+    "de": "https://www.dreizinnen.com/de/event/dolomiti-balloonweek-tgliche-balloonfahrten_43928",
+    "en": "https://www.dreizinnen.com/en/events/dolomiti-balloonweek_43928"
    },
    "site": "dreizinnen.com"
   },
@@ -1414,7 +1416,9 @@
   },
   "98F9D88663E84FDF9B031D4BE9F4FD1D": {
    "loc": {
-    "en": "https://www.olang.com/en/events/wednesday-on-fire_232850"
+    "en": "https://www.olang.com/en/events/wednesday-on-fire_232850",
+    "it": "https://www.olang.com/it/eventi/wednesday-on-fire_232850",
+    "de": "https://www.olang.com/de/event/wednesday-on-fire_232850"
    },
    "site": "olang.com"
   },
@@ -3033,6 +3037,74 @@
     "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-48FEF35C4AE1406BA6D0C62DC39A0B8D-e-visita-guidata-della-birreria-forst.html"
    },
    "site": "merano-suedtirol.it"
+  },
+  "3E0978A063B64D5AAFA290DB4B0718D6": {
+   "loc": {
+    "it": "https://www.dreizinnen.com/it/eventi/escursione-di-gruppo-facile-con-le-ciaspole_84120",
+    "de": "https://www.dreizinnen.com/de/event/leichte-gruppen-schneeschuhwanderung_84120",
+    "en": "https://www.dreizinnen.com/en/events/easy-group-snowshoe-hike_84120"
+   },
+   "site": "dreizinnen.com"
+  },
+  "05E789AA8C3F43A6B944F2D1A7E937CB": {
+   "loc": {
+    "it": "https://www.dreizinnen.com/it/eventi/mercato-settimanale_47890",
+    "de": "https://www.dreizinnen.com/de/event/wochenmarkt_47890",
+    "en": "https://www.dreizinnen.com/en/events/weekly-market_47890"
+   },
+   "site": "dreizinnen.com"
+  },
+  "71A91F82C5394BB28E441A5E9B0F1392": {
+   "loc": {
+    "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/71A91F82C5394BB28E441A5E9B0F1392-pattinaggio-pubblico-alla-weihenstephan-arena-a-vipiteno.html?date=2026-12-09",
+    "de": "https://www.vipiteno.com/de/events/alle-veranstaltungen/veranstaltungskalender.html",
+    "en": "https://www.vipiteno.com/en/events/all-events/event-calendar.html"
+   },
+   "site": "sterzing.com"
+  },
+  "B507E8F931AD41DB90AA18D828C827A9": {
+   "loc": {
+    "it": "https://www.antholzertal.com/it/eventi/sci-di-fondo-in-valle-anterselva-dolomiti-nordic-ski_238794"
+   },
+   "site": "antholzertal.com"
+  },
+  "A03F0D02A84E492E9590989FACB6B326": {
+   "loc": {
+    "it": "https://www.antholzertal.com/it/eventi/corso-di-prova-di-sci-di-fondo-con-la-scuola-di-sci-anterselva-stile-skating_145984",
+    "de": "https://www.antholzertal.com/de/event/langlauf-schnupperkurs-mit-der-skischule-antholz-skating_145984",
+    "en": "https://www.antholzertal.com/en/events/cross-country-ski-taster-course-with-the-ski-school-antholz-skating_145984"
+   },
+   "site": "antholzertal.com"
+  },
+  "3CC381DFEC3B4DDEB8AB32A7454B0F56": {
+   "loc": {
+    "it": "https://www.antholzertal.com/it/eventi/escursione-con-le-ciaspole-in-valle-anterselva_234368",
+    "de": "https://www.antholzertal.com/de/event/schneeschuhwanderung-im-antholzertal_234368",
+    "en": "https://www.antholzertal.com/en/events/snowshoe-hike-in-the-antholz-valley_234368"
+   },
+   "site": "antholzertal.com"
+  },
+  "A07173B2246E4DD0838FFA8FCBCE3501": {
+   "loc": {
+    "it": "https://www.antholzertal.com/it/eventi/unavventura-con-le-capre_193662",
+    "de": "https://www.antholzertal.com/de/event/ein-abenteuer-mit-ziegen_193662",
+    "en": "https://www.antholzertal.com/en/events/an-adventure-with-goats_193662"
+   },
+   "site": "antholzertal.com"
+  },
+  "33E8271F57344B28B3B6683D38CAEE67": {
+   "loc": {
+    "it": "https://www.antholzertal.com/it/eventi/capodanno-nel-parco_81247",
+    "de": "https://www.antholzertal.com/de/event/silvester-im-park_81247",
+    "en": "https://www.antholzertal.com/en/events/new-years-eve-at-the-park_81247"
+   },
+   "site": "antholzertal.com"
+  },
+  "419DEFB2B76D4DC1B29FA2F7D33631BA": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/rid-419DEFB2B76D4DC1B29FA2F7D33631BA-e-ice-skating-in-lana.html"
+   },
+   "site": "lanaregion.it"
   }
  },
  "odh-EC82D387": {
@@ -3044,31 +3116,31 @@
   "d": "2026-12-04"
  },
  "_ultimaScansione": {
-  "natalealana.it": "2026-12-06",
-  "dreizinnen.com": "2026-12-06",
-  "klausen.it": "2026-12-06",
-  "sterzing.com": "2026-12-06",
-  "ratschings.info": "2026-12-06",
-  "gossensass.org": "2026-12-06",
-  "caldaro.info": "2026-12-06",
-  "gsieser-tal.com": "2026-12-06",
+  "natalealana.it": "2026-12-07",
+  "dreizinnen.com": "2026-12-07",
+  "klausen.it": "2026-12-07",
+  "sterzing.com": "2026-12-07",
+  "ratschings.info": "2026-12-07",
+  "gossensass.org": "2026-12-07",
+  "caldaro.info": "2026-12-07",
+  "gsieser-tal.com": "2026-12-07",
   "kastelruth.com": "2026-12-05",
-  "olang.com": "2026-12-06",
-  "antholzertal.com": "2026-12-06",
-  "bruneck.com": "2026-12-06",
-  "kiens.bz": "2026-12-06",
-  "ahrntal.com": "2026-12-06",
-  "gitschberg-jochtal.com": "2026-12-06",
-  "merano-suedtirol.it": "2026-12-06",
-  "suedtirols-sueden.info": "2026-12-06",
-  "lanaregion.it": "2026-12-06",
-  "brixen.org": "2026-12-06",
-  "ritten.com": "2026-12-06",
-  "christmasvalley.it": "2026-12-06",
-  "odlesdolomites.com": "2026-12-06",
-  "kloster-neustift.it": "2026-12-06",
-  "hcpustertal.com": "2026-12-06",
-  "christbahnl.it": "2026-12-06",
+  "olang.com": "2026-12-07",
+  "antholzertal.com": "2026-12-07",
+  "bruneck.com": "2026-12-07",
+  "kiens.bz": "2026-12-07",
+  "ahrntal.com": "2026-12-07",
+  "gitschberg-jochtal.com": "2026-12-07",
+  "merano-suedtirol.it": "2026-12-07",
+  "suedtirols-sueden.info": "2026-12-07",
+  "lanaregion.it": "2026-12-07",
+  "brixen.org": "2026-12-07",
+  "ritten.com": "2026-12-07",
+  "christmasvalley.it": "2026-12-07",
+  "odlesdolomites.com": "2026-12-07",
+  "kloster-neustift.it": "2026-12-07",
+  "hcpustertal.com": "2026-12-07",
+  "christbahnl.it": "2026-12-07",
   "sanvigilio.com": "2026-12-06",
   "hofburg.it": "2026-12-06",
   "filmclub.it": "2026-12-06",

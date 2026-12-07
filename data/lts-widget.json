@@ -3161,5 +3161,115 @@
   "w": false,
   "alt": {},
   "url": "https://weinakademie.it/wp-content/uploads/2025/12/swa_programmfolder_2026_fin-screen.pdf"
+ },
+ "HOME:https://www.ballonfestival.it/": {
+  "f": "2026-12-07",
+  "links": [
+   "https://www.balloonfestival.it/programm/",
+   "https://www.balloonfestival.it/piloten/programm_piloten/",
+   "https://www.balloonfestival.it/weitere_events/"
+  ]
+ },
+ "https://www.balloonfestival.it/programm/": {
+  "f": "2026-12-07",
+  "w": false,
+  "alt": {},
+  "url": "https://www.balloonfestival.it/programm/"
+ },
+ "https://www.balloonfestival.it/piloten/programm_piloten/": {
+  "f": "2026-12-07",
+  "w": false,
+  "alt": {},
+  "url": "https://www.balloonfestival.it/piloten/programm_piloten/"
+ },
+ "https://www.balloonfestival.it/weitere_events/": {
+  "f": "2026-12-07",
+  "w": false,
+  "alt": {},
+  "url": "https://www.balloonfestival.it/weitere_events/"
+ },
+ "HOME:https://www.balloonfestival.it/": {
+  "f": "2026-12-07",
+  "links": [
+   "https://www.balloonfestival.it/programm/",
+   "https://www.balloonfestival.it/piloten/programm_piloten/",
+   "https://www.balloonfestival.it/weitere_events/"
+  ]
+ },
+ "https://www.balloonfestival.it/it/programma.aspx": {
+  "f": "2026-12-07",
+  "w": false,
+  "alt": {},
+  "url": "https://www.balloonfestival.it/it/programma/"
+ },
+ "https://www.balloonfestival.it/en/program.aspx": {
+  "f": "2026-12-07",
+  "w": false,
+  "alt": {},
+  "url": "https://www.balloonfestival.it/en/program/"
+ },
+ "HOME:https://www.nationalpark-stelvio.it/": {
+  "f": "2026-12-07",
+  "links": [
+   "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-aquaprad.html",
+   "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-avimundus.html",
+   "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-culturamartell.html"
+  ]
+ },
+ "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-aquaprad.html": {
+  "f": "2026-12-07",
+  "w": false,
+  "alt": {
+   "de": "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-aquaprad.html"
+  },
+  "url": "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-aquaprad.html"
+ },
+ "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-avimundus.html": {
+  "f": "2026-12-07",
+  "w": false,
+  "alt": {
+   "de": "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-avimundus.html"
+  },
+  "url": "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-avimundus.html"
+ },
+ "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-culturamartell.html": {
+  "f": "2026-12-07",
+  "w": false,
+  "alt": {
+   "de": "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-culturamartell.html"
+  },
+  "url": "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-culturamartell.html"
+ },
+ "HOME:https://www.salzgrottebrixen.net/": {
+  "f": "2026-12-07",
+  "links": [
+   "https://www.salzgrottebrixen.net/eventi.html"
+  ]
+ },
+ "https://www.salzgrottebrixen.net/eventi.html": {
+  "f": "2026-12-07",
+  "w": false,
+  "alt": {},
+  "url": "https://www.salzgrottebrixen.net/eventi.html"
+ },
+ "HOME:https://broncos.it/": {
+  "f": "2026-12-07",
+  "links": []
+ },
+ "HOME:https://www.prantner.it/": {
+  "f": "2026-12-07",
+  "links": [
+   "https://www.prantner.it/Events/"
+  ]
+ },
+ "https://www.prantner.it/Events/": {
+  "f": "2026-12-07",
+  "w": false,
+  "alt": {},
+  "url": "https://www.prantner.it/Events/"
+ },
+ "HOME:https://bergwerk.it/": {
+  "f": "2026-12-07",
+  "links": []
  }
 }
