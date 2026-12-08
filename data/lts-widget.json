@@ -3271,5 +3271,29 @@
  "HOME:https://bergwerk.it/": {
   "f": "2026-12-07",
   "links": []
+ },
+ "HOME:https://www.paolina-huette.com/": {
+  "f": "2026-12-08",
+  "links": []
+ },
+ "https://www.paolina-huette.com/paol2021/index.php/it/": {
+  "f": "2026-12-08",
+  "w": false,
+  "alt": {
+   "it": "https://www.paolina-huette.com/paol/index.php/it/",
+   "de": "https://www.paolina-huette.com/paol/index.php/de/",
+   "en": "https://www.paolina-huette.com/paol/index.php/en/"
+  },
+  "url": "https://www.paolina-huette.com/paol/index.php/de/"
+ },
+ "https://www.paolina-huette.com/paol2021/index.php/en/": {
+  "f": "2026-12-08",
+  "w": false,
+  "alt": {
+   "it": "https://www.paolina-huette.com/paol/index.php/it/",
+   "de": "https://www.paolina-huette.com/paol/index.php/de/",
+   "en": "https://www.paolina-huette.com/paol/index.php/en/"
+  },
+  "url": "https://www.paolina-huette.com/paol/index.php/de/"
  }
 }

@@ -622,7 +622,9 @@
   },
   "C9ED79C96C5D4E60B30686FB3629CFC5": {
    "loc": {
-    "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/C9ED79C96C5D4E60B30686FB3629CFC5-storie-invernali-di-boscaioli-fiaccolata-sulle-tracce-di-un-antico-mestiere.html?date=2027-01-07"
+    "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/C9ED79C96C5D4E60B30686FB3629CFC5-storie-invernali-di-boscaioli-fiaccolata-sulle-tracce-di-un-antico-mestiere.html?date=2027-01-07",
+    "de": "https://www.vipiteno.com/de/events/alle-veranstaltungen/veranstaltungskalender.html",
+    "en": "https://www.vipiteno.com/en/events/all-events/event-calendar.html"
    },
    "site": "sterzing.com"
   },
@@ -3105,6 +3107,156 @@
     "en": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/rid-419DEFB2B76D4DC1B29FA2F7D33631BA-e-ice-skating-in-lana.html"
    },
    "site": "lanaregion.it"
+  },
+  "C19FC38DAD3A49B18A4972D5AB76FC77": {
+   "loc": {
+    "it": "https://www.sanvigilio.com/it/eventi/countdownparty-festa-di-fine-anno_44828"
+   },
+   "site": "sanvigilio.com"
+  },
+  "6A47C9ECA1334F0FBDF62DAEC6642246": {
+   "loc": {
+    "it": "https://www.sanvigilio.com/it/eventi/fiaccolata-di-san-silvestro_42449",
+    "de": "https://www.sanvigilio.com/de/event/silvesterfackelzug_42449",
+    "en": "https://www.sanvigilio.com/en/events/new-years-ski-and-snowcat-show-in-san-vigilio_42449"
+   },
+   "site": "sanvigilio.com"
+  },
+  "00F6DC935E124721B16FBBC7E4F9259B": {
+   "loc": {
+    "it": "https://www.sanvigilio.com/it/eventi/burning-krampus-the-after-show-party_234871"
+   },
+   "site": "sanvigilio.com"
+  },
+  "D4A41F7AE5154AEE902AF1B18024C24D": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/events/rid-D4A41F7AE5154AEE902AF1B18024C24D-e-christmas-get-together-in-schenna.html",
+    "it": "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/eventi/rid-D4A41F7AE5154AEE902AF1B18024C24D-e-christmas-get-together-in-schenna.html",
+    "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/events/rid-D4A41F7AE5154AEE902AF1B18024C24D-e-christmas-get-together-in-schenna.html"
+   },
+   "site": "schenna.com"
+  },
+  "B3108AA47B544F7CA5659ACD70703CD8": {
+   "loc": {
+    "it": "https://www.venosta.net/it/val-senales/hotel-alloggi/eventi-e-manifestazioni/rid-B3108AA47B544F7CA5659ACD70703CD8-festa-di-primavera.html"
+   },
+   "site": "valsenales.cc"
+  },
+  "5615F9AA9DD8476896E3674DE8DB4A07": {
+   "loc": {
+    "it": "https://www.venosta.net/it/val-senales/hotel-alloggi/eventi-e-manifestazioni/rid-5615F9AA9DD8476896E3674DE8DB4A07-schnalstal-val-senales-future-days.html"
+   },
+   "site": "valsenales.cc"
+  },
+  "5E0B8FEE47694FFA877AB08A0419829C": {
+   "loc": {
+    "it": "https://www.venosta.net/it/val-senales/hotel-alloggi/eventi-e-manifestazioni/rid-5E0B8FEE47694FFA877AB08A0419829C-giornata-dello-speck-alto-adige-a-naturno.html"
+   },
+   "site": "valsenales.cc"
+  },
+  "8286741D030D44CF8B7EC9F92CB7C587": {
+   "loc": {
+    "it": "https://www.venosta.net/it/val-senales/hotel-alloggi/eventi-e-manifestazioni/rid-8286741D030D44CF8B7EC9F92CB7C587-notte-delle-luci.html"
+   },
+   "site": "valsenales.cc"
+  },
+  "466C944620B646C9AA57122A8D466AC9": {
+   "loc": {
+    "it": "https://www.venosta.net/it/prato-allo-stelvio/informazioni-servizi/attualita/highlight/rid-466C944620B646C9AA57122A8D466AC9-concerto-d-avvento-con-il-coro-femminile-di-wilten-e-alcuni-cantori-dei-wiltener.html"
+   },
+   "site": "prad.info"
+  },
+  "4BCED34AF2EA4F01AB42A1DDC9968712": {
+   "loc": {
+    "it": "https://www.venosta.net/it/prato-allo-stelvio/informazioni-servizi/attualita/highlight/rid-4BCED34AF2EA4F01AB42A1DDC9968712-stand-gastronomico-natalizio-dei-goasslschnoeller-prad.html"
+   },
+   "site": "prad.info"
+  },
+  "92858325E3AE46E6A38FD5A552D5C0F2": {
+   "loc": {
+    "it": "https://www.venosta.net/it/prato-allo-stelvio/informazioni-servizi/attualita/highlight/rid-92858325E3AE46E6A38FD5A552D5C0F2-concerto-della-brass-band-winterthur-a-prato-allo-stelvio.html"
+   },
+   "site": "prad.info"
+  },
+  "D3F5F7FCF9934560AD4DE77F142E9882": {
+   "loc": {
+    "it": "https://www.venosta.net/it/prato-allo-stelvio/informazioni-servizi/attualita/highlight/rid-D3F5F7FCF9934560AD4DE77F142E9882-la-tradizionale-corsa-degli-zussl.html"
+   },
+   "site": "prad.info"
+  },
+  "DD7C7FE31FD541048AA9B1455B4F299E": {
+   "loc": {
+    "it": "https://www.venosta.net/it/prato-allo-stelvio/informazioni-servizi/attualita/highlight/rid-DD7C7FE31FD541048AA9B1455B4F299E-il-ballo-tradizionale-delle-maschger-a-prato.html"
+   },
+   "site": "prad.info"
+  },
+  "10EF50B9C56F487BAF136ECFE7F677EA": {
+   "loc": {
+    "it": "https://www.venosta.net/it/prato-allo-stelvio/informazioni-servizi/attualita/highlight/rid-10EF50B9C56F487BAF136ECFE7F677EA-sagra-di-agumes.html"
+   },
+   "site": "prad.info"
+  },
+  "12D0F28C7E3E4E7E85C0E3F2297790BA": {
+   "loc": {
+    "it": "https://www.venosta.net/it/prato-allo-stelvio/informazioni-servizi/attualita/highlight/rid-12D0F28C7E3E4E7E85C0E3F2297790BA-stelvio-night.html"
+   },
+   "site": "prad.info"
+  },
+  "83401F37BD7F4EC78B56893594648251": {
+   "loc": {
+    "it": "https://www.venosta.net/it/prato-allo-stelvio/informazioni-servizi/attualita/highlight/rid-83401F37BD7F4EC78B56893594648251-stilfserjoch-stelvio-trail-run.html"
+   },
+   "site": "prad.info"
+  },
+  "C596187DC4D34FF0B58D02D703788F3C": {
+   "loc": {
+    "it": "https://www.venosta.net/it/prato-allo-stelvio/informazioni-servizi/attualita/highlight/rid-C596187DC4D34FF0B58D02D703788F3C-stelvio-bike-day-scalata-cima-coppi.html"
+   },
+   "site": "prad.info"
+  },
+  "5754AC44806A46B9A5E0364CAB9B2C77": {
+   "loc": {
+    "it": "https://www.venosta.net/it/prato-allo-stelvio/informazioni-servizi/attualita/highlight/rid-5754AC44806A46B9A5E0364CAB9B2C77-festa-delle-tradizioni-e-del-gusto-a-prato.html"
+   },
+   "site": "prad.info"
+  },
+  "EDE36C5048E247D48328C33A14461E13": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/naturns/info-events/events/events-in-naturno/rid-EDE36C5048E247D48328C33A14461E13-e-navity-scene.html",
+    "it": "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/manifestazioni-a-naturno/rid-EDE36C5048E247D48328C33A14461E13-e-navity-scene.html",
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-EDE36C5048E247D48328C33A14461E13-e-navity-scene.html"
+   },
+   "site": "naturns.it"
+  },
+  "E6B643C040303A6991B12370487EB2E0": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/naturns/info-events/einkaufen-in-naturns/aerzte-apotheken/rid-E6B643C040303A6991B12370487EB2E0-p-dr-kainz-gerhard.html"
+   },
+   "site": "naturns.it"
+  },
+  "5321DE5F615B419BB7CD528CFE48D192": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-5321DE5F615B419BB7CD528CFE48D192-e-goldy-s-haeuschen-fensterschmuck-sterne.html",
+    "it": "https://www.merano-suedtirol.it/it/merano/informazioni-servizi/eventi/mercatini-di-natale-merano/rid-5321DE5F615B419BB7CD528CFE48D192-e-goldy-s-haeuschen-fensterschmuck-sterne.html",
+    "en": "https://www.merano-suedtirol.it/en/merano/info-service/events/merano-christmas-market/rid-5321DE5F615B419BB7CD528CFE48D192-e-goldy-s-haeuschen-fensterschmuck-sterne.html"
+   },
+   "site": "partschins.com"
+  },
+  "00CE68026A6D45B1809C2E070641D33E": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-00CE68026A6D45B1809C2E070641D33E-e-kreative-workshops-fuer-erwachsene-strohsterne-basteln.html",
+    "it": "https://www.merano-suedtirol.it/it/merano/informazioni-servizi/eventi/mercatini-di-natale-merano/rid-00CE68026A6D45B1809C2E070641D33E-e-kreative-workshops-fuer-erwachsene-strohsterne-basteln.html",
+    "en": "https://www.merano-suedtirol.it/en/merano/info-service/events/merano-christmas-market/rid-00CE68026A6D45B1809C2E070641D33E-e-kreative-workshops-fuer-erwachsene-strohsterne-basteln.html"
+   },
+   "site": "partschins.com"
+  },
+  "2DE14A18A3AF4785A3344B61DCF16ABA": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-2DE14A18A3AF4785A3344B61DCF16ABA-e-the-original-usa-gospel-singers-band.html",
+    "it": "https://www.merano-suedtirol.it/it/merano/informazioni-servizi/eventi/mercatini-di-natale-merano/rid-2DE14A18A3AF4785A3344B61DCF16ABA-e-the-original-usa-gospel-singers-band.html",
+    "en": "https://www.merano-suedtirol.it/en/merano/info-service/events/merano-christmas-market/rid-2DE14A18A3AF4785A3344B61DCF16ABA-e-the-original-usa-gospel-singers-band.html"
+   },
+   "site": "partschins.com"
   }
  },
  "odh-EC82D387": {
@@ -3116,7 +3268,7 @@
   "d": "2026-12-04"
  },
  "_ultimaScansione": {
-  "natalealana.it": "2026-12-07",
+  "natalealana.it": "2026-12-08",
   "dreizinnen.com": "2026-12-07",
   "klausen.it": "2026-12-07",
   "sterzing.com": "2026-12-07",
@@ -3141,42 +3293,42 @@
   "kloster-neustift.it": "2026-12-07",
   "hcpustertal.com": "2026-12-07",
   "christbahnl.it": "2026-12-07",
-  "sanvigilio.com": "2026-12-06",
-  "hofburg.it": "2026-12-06",
-  "filmclub.it": "2026-12-06",
-  "reschensee.com": "2026-12-06",
-  "waltherpark.com": "2026-12-06",
-  "waaghaus.eu": "2026-12-06",
-  "schenna.com": "2026-12-06",
-  "valsenales.cc": "2026-12-06",
-  "vinschgau.net": "2026-12-06",
-  "prad.info": "2026-12-06",
-  "roterhahn.it": "2026-12-06",
-  "carambolage.org": "2026-12-06",
-  "feverup.com": "2026-12-06",
-  "naturns.it": "2026-12-06",
-  "bolzano-bozen.it": "2026-12-06",
-  "schoeneben.it": "2026-12-06",
-  "cusanus.bz.it": "2026-12-06",
-  "sarntal.com": "2026-12-06",
-  "natura.museum": "2026-12-06",
-  "skiworldahrntal.it": "2026-12-06",
-  "steineggerhof.com": "2026-12-06",
-  "kulturzentrum-toblach.eu": "2026-12-06",
-  "kellereimeran.it": "2026-12-06",
-  "museion.it": "2026-12-06",
-  "parchi-naturali.provincia.bz.it": "2026-12-06",
-  "naturparks.provinz.bz.it": "2026-12-06",
-  "rittnerbuam.com": "2026-12-06",
-  "rittenarena.com": "2026-12-06",
-  "tramin.com": "2026-12-06",
-  "fondazioneantoniodallenogare.com": "2026-12-06",
-  "jukas.net": "2026-12-06",
-  "partschins.com": "2026-12-06",
-  "kronplatzevents.com": "2026-12-06",
-  "natz-schabs.info": "2026-12-06",
-  "meran2000.com": "2026-12-06",
-  "fassa.com": "2026-12-06"
+  "sanvigilio.com": "2026-12-08",
+  "hofburg.it": "2026-12-08",
+  "filmclub.it": "2026-12-08",
+  "reschensee.com": "2026-12-08",
+  "waltherpark.com": "2026-12-08",
+  "waaghaus.eu": "2026-12-08",
+  "schenna.com": "2026-12-08",
+  "valsenales.cc": "2026-12-08",
+  "vinschgau.net": "2026-12-08",
+  "prad.info": "2026-12-08",
+  "roterhahn.it": "2026-12-08",
+  "carambolage.org": "2026-12-08",
+  "feverup.com": "2026-12-08",
+  "naturns.it": "2026-12-08",
+  "bolzano-bozen.it": "2026-12-08",
+  "schoeneben.it": "2026-12-08",
+  "cusanus.bz.it": "2026-12-08",
+  "sarntal.com": "2026-12-08",
+  "natura.museum": "2026-12-08",
+  "skiworldahrntal.it": "2026-12-08",
+  "steineggerhof.com": "2026-12-08",
+  "kulturzentrum-toblach.eu": "2026-12-08",
+  "kellereimeran.it": "2026-12-08",
+  "museion.it": "2026-12-08",
+  "parchi-naturali.provincia.bz.it": "2026-12-08",
+  "naturparks.provinz.bz.it": "2026-12-08",
+  "rittnerbuam.com": "2026-12-08",
+  "rittenarena.com": "2026-12-08",
+  "tramin.com": "2026-12-08",
+  "fondazioneantoniodallenogare.com": "2026-12-08",
+  "jukas.net": "2026-12-08",
+  "partschins.com": "2026-12-08",
+  "kronplatzevents.com": "2026-12-08",
+  "natz-schabs.info": "2026-12-08",
+  "meran2000.com": "2026-12-08",
+  "fassa.com": "2026-12-08"
  },
  "odh-377152C8": {
   "loc": {
@@ -3426,5 +3578,15 @@
   "site": "caldaro.info",
   "s": 1,
   "d": "2026-12-06"
+ },
+ "odh-101C3B49": {
+  "loc": {
+   "it": "https://www.cusanus.bz.it/bildungsprogramm/aelter-werden-zwischen-wunsch-und-wirklichkeit-1001620/",
+   "de": "https://www.cusanus.bz.it/bildungsprogramm/aelter-werden-zwischen-wunsch-und-wirklichkeit-1001620/",
+   "en": "https://www.cusanus.bz.it/en/kurs/aelter-werden-zwischen-wunsch-und-wirklichkeit-1001620/"
+  },
+  "site": "cusanus.bz.it",
+  "s": 1,
+  "d": "2026-12-08"
  }
 }
