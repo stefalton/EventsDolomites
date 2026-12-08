@@ -3295,5 +3295,23 @@
    "en": "https://www.paolina-huette.com/paol/index.php/en/"
   },
   "url": "https://www.paolina-huette.com/paol/index.php/de/"
+ },
+ "HOME:https://www.grandprixdimerano.it/": {
+  "f": "2026-12-08",
+  "links": [
+   "https://www.grandprixdimerano.it/italiano/programma/",
+   "https://www.grandprixdimerano.it/deu/programm-und-timetable/"
+  ]
+ },
+ "https://www.grandprixdimerano.it/italiano/programma/": {
+  "f": "2026-12-08",
+  "w": false,
+  "alt": {}
+ },
+ "https://www.grandprixdimerano.it/deu/programm-und-timetable/": {
+  "f": "2026-12-08",
+  "w": false,
+  "alt": {},
+  "url": "https://www.grandprixdimerano.it/deu/programm-und-timetable/"
  }
 }
