@@ -845,5 +845,17 @@
   "lat": 45.984346,
   "lon": 11.267834,
   "a": "via Pineta - 38052 Caldonazzo (TN)"
+ },
+ "https://www.comune.cavalese.tn.it/api/openapi/vivere-il-comune/luoghi/15ad07239cf4f3a09e17fe48db14f872#Auditorium-PalaFiemme": {
+  "n": "Auditorium PalaFiemme",
+  "lat": 46.289885,
+  "lon": 11.464878,
+  "a": "Via Gioacchino Rossini - 38033 Cavalese (TN)"
+ },
+ "https://www.comune.cles.tn.it/api/openapi/vivere-il-comune/luoghi/92b7abf961bee1413d541a24064f3244#Auditorium-Polo-Scolastico": {
+  "n": "Auditorium Polo Scolastico",
+  "lat": 46.368316,
+  "lon": 11.033095,
+  "a": "Polo Scolastico Superiore di Cles, Via Quattro Novembre 38023 Cles"
  }
 }

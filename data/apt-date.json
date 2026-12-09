@@ -15,21 +15,6 @@
    },
    "luogo": "Canazei (Alba - Penia)"
   },
-  "https://www.fassa.com/it/eventi/hockey-su-ghiaccio-fassa-falcons-vs-sv-kaltern-caldaro-rothoblaas": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-12-05"
-   ],
-   "times": {
-    "2026-12-05": "20:45"
-   },
-   "name": {
-    "it": "Hockey su ghiaccio: Fassa Falcons vs. SV Kaltern Caldaro rothoblaas",
-    "de": "Eishockeyspiel: Fassa Falcons vs SV Kaltern Caldaro rothoblaas",
-    "en": "Ice hockey: Fassa Falcons vs SV Kaltern Caldaro rothoblaas"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
   "https://www.fassa.com/it/eventi/hockey-su-ghiaccio-fassa-falcons-vs-hc-valpellice-bulldogs": {
    "f": "2026-12-05",
    "d": [
@@ -307,19 +292,6 @@
    },
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
-  "https://www.fassa.com/it/eventi/piccola-sfilata-dei-krampus-da-poza": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-12-03"
-   ],
-   "times": {},
-   "name": {
-    "it": "Piccola sfilata dei Krampus da Poza",
-    "de": "Kleiner Krampuslauf in Pozza",
-    "en": "Small Krampus parade in Pozza"
-   },
-   "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/la-via-dei-presepi": {
    "f": "2026-12-05",
    "d": [
@@ -362,22 +334,6 @@
     "it": "Grande Festa di Capodanno a Moena",
     "de": "Silvesterparty in Moena",
     "en": "New Year’s Eve party in Moena"
-   },
-   "luogo": "Moena"
-  },
-  "https://www.fassa.com/it/eventi/la-parata-di-natale-della-fata": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-12-05",
-    "2026-12-06"
-   ],
-   "times": {
-    "2026-12-06": "17:30"
-   },
-   "name": {
-    "it": "La parata di Natale della Fata",
-    "de": "Der Weihnachtsumzug",
-    "en": "The Christmas parade"
    },
    "luogo": "Moena"
   },
@@ -440,21 +396,6 @@
     "en": "Santa Claus comes to town"
    },
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
-  "https://www.fassa.com/it/eventi/sagra-di-san-nicolo": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-12-06"
-   ],
-   "times": {
-    "2026-12-06": "10:15"
-   },
-   "name": {
-    "it": "Sagra di San Nicolò",
-    "de": "Fest des Hl. Nikolaus",
-    "en": "Feast of San Nicolò"
-   },
-   "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/vich-freestyle-show": {
    "f": "2026-12-05",
@@ -666,21 +607,6 @@
    },
    "luogo": "Passo San Pellegrino"
   },
-  "https://www.fassa.com/it/eventi/arriva-san-nicolo": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-12-05"
-   ],
-   "times": {
-    "2026-12-05": "18:00"
-   },
-   "name": {
-    "it": "Arriva San Nicolò",
-    "de": "Hier kommt der Heilige Nikolaus",
-    "en": "St Nicholas arrives"
-   },
-   "luogo": "Moena"
-  },
   "https://www.fassa.com/it/eventi/nenie-bucoliche": {
    "f": "2026-12-05",
    "d": [
@@ -711,21 +637,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/i-krampus-scendono-in-pista": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-12-06"
-   ],
-   "times": {
-    "2026-12-06": "10:00"
-   },
-   "name": {
-    "it": "I Krampus scendono in pista",
-    "de": "Die Krampusse begeben sich auf die Piste",
-    "en": "The Krampus take to the slopes"
-   },
-   "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/mercatino-natalizio-di-beneficienza": {
    "f": "2026-12-05",
    "d": [
@@ -740,17 +651,6 @@
     "en": "Charity Christmas market"
    },
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
-  "https://www.fassa.com/it/eventi/vorrei-un-tempo-lento": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-12-02"
-   ],
-   "times": {},
-   "name": {
-    "it": "Vorrei un tempo lento"
-   },
-   "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/carezza-snow-night": {
    "f": "2026-12-05",
@@ -781,33 +681,6 @@
     "en": "FIS Telemark World Cup"
    },
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
-  "https://www.fassa.com/it/eventi/auguri-hygge": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-12-05"
-   ],
-   "times": {
-    "2026-12-05": "10:00"
-   },
-   "name": {
-    "it": "Auguri Hygge!"
-   },
-   "luogo": "Moena"
-  },
-  "https://www.fassa.com/it/eventi/inaugurazione-in-musica-dei-mercatini": {
-   "f": "2026-12-05",
-   "d": [
-    "2008-11-22",
-    "2026-11-28"
-   ],
-   "times": {},
-   "name": {
-    "it": "Inaugurazione in musica dei mercatini",
-    "de": "Musikalische Eröffnung der Weihnachtsmärkte",
-    "en": "Musical opening of the Christmas markets"
-   },
-   "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/capodanno-a-canazei": {
    "f": "2026-12-05",
@@ -869,34 +742,6 @@
    },
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
-  "https://www.fassa.com/it/eventi/nebbia-duo": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-12-05"
-   ],
-   "times": {
-    "2026-12-05": "16:30"
-   },
-   "name": {
-    "it": "Nebbia Duo",
-    "de": "Nebbia Duo",
-    "en": "Nebbia Duo"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
-  "https://www.fassa.com/it/eventi/musica-con-eros": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-12-07"
-   ],
-   "times": {
-    "2026-12-07": "16:30"
-   },
-   "name": {
-    "it": "Musica con Eros"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/rusty-bucks-in-concerto": {
    "f": "2026-12-05",
    "d": [
@@ -937,68 +782,6 @@
    },
    "name": {
     "it": "L'aquila, regina dei cieli"
-   },
-   "luogo": "Moena"
-  },
-  "https://www.fassa.com/it/eventi/hockey-su-ghiaccio-fassa-falcons-vs-hockey-pergine": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-11-22"
-   ],
-   "times": {},
-   "name": {
-    "it": "Hockey su ghiaccio: Fassa Falcons vs. Hockey Pergine",
-    "de": "Eishockeyspiel: Fassa Falcons vs Hockey Pergine",
-    "en": "Ice hockey: Fassa Falcons vs Hockey Pergine"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
-  "https://www.fassa.com/it/eventi/hockey-su-ghiaccio-fassa-falcons-vs-elpo-hcp-junior-selection": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-12-03"
-   ],
-   "times": {},
-   "name": {
-    "it": "Hockey su ghiaccio: Fassa Falcons vs. elpo HCP Junior Selection",
-    "de": "Eishockeyspiel: Fassa Falcons vs elpo HCP Junior Selection",
-    "en": "Ice hockey: Fassa Falcons vs elpo HCP Junior Selection"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
-  "https://www.fassa.com/it/eventi/dolomiti-in-cammino-nella-geologia-della-meraviglia": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-11-18"
-   ],
-   "times": {},
-   "name": {
-    "it": "Dolomiti: in cammino nella geologia della meraviglia"
-   },
-   "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
-  },
-  "https://www.fassa.com/it/eventi/fassa-magia-festival": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-11-20",
-    "2026-11-22"
-   ],
-   "times": {},
-   "name": {
-    "it": "Fassa Magia Festival"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
-  "https://www.fassa.com/it/eventi/rassegna-di-santa-cecilia": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-11-21"
-   ],
-   "times": {},
-   "name": {
-    "it": "Rassegna di Santa Cecilia",
-    "de": "Rassegna di Santa Cecilia",
-    "en": "Rassegna di Santa Cecilia"
    },
    "luogo": "Moena"
   },
@@ -1106,21 +889,6 @@
     "en": "Trilly and the Magic of Christmas"
    },
    "luogo": "Campitello di Fassa"
-  },
-  "https://www.fassa.com/it/eventi/christmas-time-1": {
-   "f": "2026-12-05",
-   "d": [
-    "2026-12-22"
-   ],
-   "times": {
-    "2026-12-22": "17:00"
-   },
-   "name": {
-    "it": "Christmas Time",
-    "de": "Christmas Time",
-    "en": "Christmas Time"
-   },
-   "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/armonie-di-cornamuse": {
    "f": "2026-12-05",
@@ -1272,21 +1040,6 @@
    },
    "luogo": "Canazei (Alba - Penia)"
   },
-  "https://www.fassa.com/it/eventi/concerto-itinerante-della-lake-funk-street-band-2": {
-   "f": "2026-12-06",
-   "d": [
-    "2026-12-26"
-   ],
-   "times": {
-    "2026-12-26": "17:30"
-   },
-   "name": {
-    "it": "Concerto itinerante della Lake Funk Street Band",
-    "de": "Wanderkonzert der Lake Funk Street Band",
-    "en": "Roaming concert with the Lake Funk Street Band"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
   "https://www.fassa.com/it/eventi/i-musici-pastori-trio-1": {
    "f": "2026-12-06",
    "d": [
@@ -1317,19 +1070,6 @@
    },
    "luogo": "Canazei (Alba - Penia)"
   },
-  "https://www.fassa.com/it/eventi/concerto-itinerante-della-tiger-dixie-band": {
-   "f": "2026-12-06",
-   "d": [
-    "2026-12-05"
-   ],
-   "times": {},
-   "name": {
-    "it": "Concerto itinerante della Tiger Dixie Band",
-    "de": "Wanderkonzert der Tiger Dixie Band",
-    "en": "Roaming concert with the Tiger Dixie Band"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
   "https://www.fassa.com/it/eventi/gospel-voices-family": {
    "f": "2026-12-06",
    "d": [
@@ -1344,21 +1084,6 @@
     "en": "Gospel Voices Family"
    },
    "luogo": "Canazei (Alba - Penia)"
-  },
-  "https://www.fassa.com/it/eventi/piu-pericoloso-2": {
-   "f": "2026-12-06",
-   "d": [
-    "2026-12-20"
-   ],
-   "times": {
-    "2026-12-20": "16:30"
-   },
-   "name": {
-    "it": "Più Pericoloso!",
-    "de": "Più Pericoloso!",
-    "en": "Più Pericoloso!"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/a-due-voci": {
    "f": "2026-12-06",
@@ -1404,54 +1129,6 @@
     "en": "Concert by the Santi Pietro e Paolo Choir from Soraga"
    },
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
-  "https://www.fassa.com/it/eventi/il-sorriso-e-una-curva-che-raddrizza-tutto": {
-   "f": "2026-12-06",
-   "d": [
-    "2026-11-27"
-   ],
-   "times": {},
-   "name": {
-    "it": "Il sorriso è una curva che raddrizza tutto"
-   },
-   "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
-  },
-  "https://www.fassa.com/it/eventi/i-malans-da-cianacei-i-krampus-di-canazei": {
-   "f": "2026-12-06",
-   "d": [
-    "2026-12-06"
-   ],
-   "times": {
-    "2026-12-06": "19:30"
-   },
-   "name": {
-    "it": "I Malans da Cianacei - I Krampus di Canazei",
-    "de": "I Malans da Cianacei - Die Krampusse aus Canazei",
-    "en": "I Malans da Cianacei - The Krampus of Canazei"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
-  "https://www.fassa.com/it/eventi/cultura-ladina-e-visione-turistica-un-unica-grande-storia": {
-   "f": "2026-12-06",
-   "d": [
-    "2026-12-01"
-   ],
-   "times": {},
-   "name": {
-    "it": "Cultura ladina e visione turistica, un'unica grande storia"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
-  "https://www.fassa.com/it/eventi/la-biblioteca-vivente": {
-   "f": "2026-12-06",
-   "d": [
-    "2026-12-02"
-   ],
-   "times": {},
-   "name": {
-    "it": "La biblioteca vivente"
-   },
-   "luogo": "Canazei (Alba - Penia)"
   }
  }
 }

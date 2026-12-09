@@ -3313,5 +3313,91 @@
   "w": false,
   "alt": {},
   "url": "https://www.grandprixdimerano.it/deu/programm-und-timetable/"
+ },
+ "HOME:https://www.hotel-goldenerose.it/": {
+  "f": "2026-12-09",
+  "links": []
+ },
+ "HOME:https://www.villabassa.it/": {
+  "f": "2026-12-09",
+  "links": [
+   "https://www.dreizinnen.com/it/esperienze-ed-eventi",
+   "https://www.dreizinnen.com/it/esperienze-ed-eventi/eventi-nella-zona-delle-3-cime-dolomiti",
+   "https://www.dreizinnen.com/it/esperienze-ed-eventi/topevents"
+  ]
+ },
+ "HOME:https://www.niederdorf.info/": {
+  "f": "2026-12-09",
+  "links": [
+   "https://www.dreizinnen.com/de/genuss-erholung/kulturprogramm",
+   "https://www.dreizinnen.com/de/genuss-erholung/kulturprogramm/kirchen-kapellen",
+   "https://www.dreizinnen.com/de/genuss-erholung/kulturprogramm/historische-plaetze-gebaeude"
+  ]
+ },
+ "https://www.dreizinnen.com/it/esperienze-ed-eventi": {
+  "f": "2026-12-09",
+  "w": false,
+  "alt": {
+   "en": "https://www.dreizinnen.com/en/events-special-experiences",
+   "de": "https://www.dreizinnen.com/de/erlebnisse-events",
+   "it": "https://www.dreizinnen.com/it/esperienze-ed-eventi"
+  },
+  "url": "https://www.dreizinnen.com/it/esperienze-ed-eventi"
+ },
+ "https://www.dreizinnen.com/it/esperienze-ed-eventi/eventi-nella-zona-delle-3-cime-dolomiti": {
+  "f": "2026-12-09",
+  "w": false,
+  "alt": {
+   "en": "https://www.dreizinnen.com/en/events-special-experiences/events-region",
+   "de": "https://www.dreizinnen.com/de/erlebnisse-events/events-region",
+   "it": "https://www.dreizinnen.com/it/esperienze-ed-eventi/eventi-nella-zona-delle-3-cime-dolomiti"
+  },
+  "url": "https://www.dreizinnen.com/it/esperienze-ed-eventi/eventi-nella-zona-delle-3-cime-dolomiti"
+ },
+ "https://www.dreizinnen.com/it/esperienze-ed-eventi/topevents": {
+  "f": "2026-12-09",
+  "w": false,
+  "alt": {
+   "en": "https://www.dreizinnen.com/en/events-special-experiences/topevents",
+   "de": "https://www.dreizinnen.com/de/erlebnisse-events/topevents",
+   "it": "https://www.dreizinnen.com/it/esperienze-ed-eventi/topevents"
+  },
+  "url": "https://www.dreizinnen.com/it/esperienze-ed-eventi/topevents"
+ },
+ "https://www.dreizinnen.com/de/genuss-erholung/kulturprogramm": {
+  "f": "2026-12-09",
+  "w": false,
+  "alt": {
+   "en": "https://www.dreizinnen.com/en/indulgence-relaxation/cultural-offers",
+   "de": "https://www.dreizinnen.com/de/genuss-erholung/kulturprogramm",
+   "it": "https://www.dreizinnen.com/it/gusto-e-relax/cultura"
+  },
+  "url": "https://www.dreizinnen.com/de/genuss-erholung/kulturprogramm"
+ },
+ "https://www.dreizinnen.com/de/genuss-erholung/kulturprogramm/kirchen-kapellen": {
+  "f": "2026-12-09",
+  "w": false,
+  "alt": {
+   "en": "https://www.dreizinnen.com/en/indulgence-relaxation/cultural-offers/churches-chapels",
+   "de": "https://www.dreizinnen.com/de/genuss-erholung/kulturprogramm/kirchen-kapellen",
+   "it": "https://www.dreizinnen.com/it/gusto-e-relax/cultura/chiese-cappelle"
+  },
+  "url": "https://www.dreizinnen.com/de/genuss-erholung/kulturprogramm/kirchen-kapellen"
+ },
+ "HOME:https://www.polisportivapineta.it/": {
+  "f": "2026-12-09",
+  "links": [
+   "https://www.polisportivapineta.it/eventi/"
+  ]
+ },
+ "https://www.polisportivapineta.it/eventi/": {
+  "f": "2026-12-09",
+  "w": false,
+  "alt": {},
+  "url": "https://www.polisportivapineta.it/eventi/"
+ },
+ "HOME:https://www.singkreis-runkelstein.info/": {
+  "f": "2026-12-09",
+  "links": []
  }
 }

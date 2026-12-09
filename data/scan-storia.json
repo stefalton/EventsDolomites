@@ -38,16 +38,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-08",
-   "pagine": 35,
-   "trovate": 293,
-   "conCodice": 267,
+   "d": "2026-12-09",
+   "pagine": 12,
+   "trovate": 114,
+   "conCodice": 99,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 6
+   "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 0,
+    "pagine": 12,
+    "trovate": 114,
+    "conCodice": 99,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 0,
@@ -108,6 +119,13 @@
  "natalealana.it": {
   "nuovi": [
    {
+    "d": "2026-12-09",
+    "id": "odh-4AC87011",
+    "t": "Mercatino Polvere di Stelle - Laboratorio Natura",
+    "u": "https://www.merano-suedtirol.it/it/natale-a-lana/vivere-l-avvento/rid-4AC8701147A34A1C96D5126F221DD083-e-mercatino-polvere-di-stelle-laboratorio-natura.html",
+    "quando": "2026-12-19"
+   },
+   {
     "d": "2026-12-08",
     "id": "odh-213BA347",
     "t": "Mercatino Polvere di Stelle - Teatrino con burattini (in lingua tedesca)",
@@ -116,16 +134,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "pagine": 35,
-   "trovate": 107,
-   "conCodice": 107,
+   "trovate": 103,
+   "conCodice": 103,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 1,
+    "pagine": 35,
+    "trovate": 103,
+    "conCodice": 103,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 1,
@@ -186,6 +215,13 @@
  "dreizinnen.com": {
   "nuovi": [
    {
+    "d": "2026-12-09",
+    "id": "odh-15D5621D",
+    "t": "Escursione invernale Prato Piazza - Monte Specie con vista Tre Cime di Lavaredo",
+    "u": "https://www.dreizinnen.com/it/eventi/escursione-invernale-prato-piazza-monte-specie-con-vista-tre-cime-di-lavaredo_77362",
+    "quando": "2026-12-10"
+   },
+   {
     "d": "2026-12-08",
     "id": "odh-6CC3D1BA",
     "t": "Escursione invernale San Candido - Bagni di San Candido - Rif. Gigante Baranci",
@@ -215,16 +251,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "pagine": 35,
-   "trovate": 33,
-   "conCodice": 18,
+   "trovate": 43,
+   "conCodice": 29,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 4
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 1,
+    "pagine": 35,
+    "trovate": 43,
+    "conCodice": 29,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 4
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 1,
@@ -285,7 +332,7 @@
  "klausen.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "pagine": 35,
    "trovate": 18,
    "conCodice": 0,
@@ -295,6 +342,17 @@
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 18,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 0,
@@ -355,6 +413,13 @@
  "sterzing.com": {
   "nuovi": [
    {
+    "d": "2026-12-09",
+    "id": "odh-06F4F21C",
+    "t": "Museo delle campane a Vipiteno",
+    "u": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/06F4F21CAD394C2A9FCE7D7AD57B98A8-museo-delle-campane-a-vipiteno.html?date=2026-12-09",
+    "quando": "2026-12-09"
+   },
+   {
     "d": "2026-12-08",
     "id": "odh-C9ED79C9",
     "t": "Storie invernali di boscaioli – Fiaccolata sulle tracce di un antico mestiere",
@@ -391,16 +456,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-08",
-   "pagine": 32,
-   "trovate": 768,
-   "conCodice": 747,
+   "d": "2026-12-09",
+   "pagine": 33,
+   "trovate": 256,
+   "conCodice": 235,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 1,
+    "pagine": 33,
+    "trovate": 256,
+    "conCodice": 235,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 1,
@@ -469,16 +545,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-08",
-   "pagine": 35,
-   "trovate": 150,
-   "conCodice": 150,
+   "d": "2026-12-09",
+   "pagine": 22,
+   "trovate": 100,
+   "conCodice": 100,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 0,
+    "pagine": 22,
+    "trovate": 100,
+    "conCodice": 100,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 0,
@@ -539,9 +626,9 @@
  "gossensass.org": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-08",
-   "pagine": 29,
-   "trovate": 19,
+   "d": "2026-12-09",
+   "pagine": 23,
+   "trovate": 22,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -549,6 +636,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 0,
+    "pagine": 23,
+    "trovate": 22,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 0,
@@ -673,7 +771,7 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "pagine": 11,
    "trovate": 13,
    "conCodice": 0,
@@ -683,6 +781,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 0,
+    "pagine": 11,
+    "trovate": 13,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 0,
@@ -752,7 +861,7 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "pagine": 35,
    "trovate": 208,
    "conCodice": 207,
@@ -762,6 +871,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 208,
+    "conCodice": 207,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 0,
@@ -874,9 +994,9 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-08",
-   "pagine": 13,
-   "trovate": 47,
+   "d": "2026-12-09",
+   "pagine": 16,
+   "trovate": 49,
    "conCodice": 27,
    "perTitolo": 0,
    "incerti": 0,
@@ -884,6 +1004,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 0,
+    "pagine": 16,
+    "trovate": 49,
+    "conCodice": 27,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 0,
@@ -987,16 +1118,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-08",
-   "pagine": 17,
-   "trovate": 55,
-   "conCodice": 44,
+   "d": "2026-12-09",
+   "pagine": 19,
+   "trovate": 52,
+   "conCodice": 41,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 0,
+    "pagine": 19,
+    "trovate": 52,
+    "conCodice": 41,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 1,
@@ -1057,6 +1199,20 @@
  "bruneck.com": {
   "nuovi": [
    {
+    "d": "2026-12-09",
+    "id": "odh-65E2CC3E",
+    "t": "Mercato settimanale a Brunico",
+    "u": "https://www.bruneck.com/it/eventi/mercato-settimanale-a-brunico_1917",
+    "quando": "2026-12-09"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-CC80213D",
+    "t": "Partita di hockey: HC Falkensteiner Pustertal - EC-KAC",
+    "u": "https://www.bruneck.com/it/eventi/partita-di-hockey-hc-falkensteiner-pustertal-ec-kac_186516",
+    "quando": "2026-12-11"
+   },
+   {
     "d": "2026-12-08",
     "id": "odh-B8947F63",
     "t": "Avvento a lume di candela - Falzes",
@@ -1086,16 +1242,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-08",
-   "pagine": 18,
-   "trovate": 24,
-   "conCodice": 24,
+   "d": "2026-12-09",
+   "pagine": 20,
+   "trovate": 20,
+   "conCodice": 19,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 2,
+    "pagine": 20,
+    "trovate": 20,
+    "conCodice": 19,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 1,
@@ -1156,8 +1323,8 @@
  "kiens.bz": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-08",
-   "pagine": 22,
+   "d": "2026-12-09",
+   "pagine": 21,
    "trovate": 0,
    "conCodice": 0,
    "perTitolo": 0,
@@ -1166,6 +1333,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 0,
+    "pagine": 21,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 0,
@@ -1226,7 +1404,7 @@
  "gitschberg-jochtal.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -1236,6 +1414,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 0,
@@ -1372,6 +1561,118 @@
  },
  "merano-suedtirol.it": {
   "nuovi": [
+   {
+    "d": "2026-12-09",
+    "id": "odh-56DF92A9",
+    "t": "lorem ipsum... (Kopie)",
+    "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-56DF92A98B2A47788BDCF4D72D2CBFE8-e-slow-down-yoga-session-fuer-entspannung-regeneration.html",
+    "quando": "2026-12-10"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-C2C8F13E",
+    "t": "Meditazione guidata: Tempo per la quiete, il ritiro e il benessere",
+    "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-C2C8F13E2486413CA622CD09EE0E5285-e-gefuehrte-meditation-zeit-fuer-ruhe-rueckzug-wohlbefinden.html",
+    "quando": "2026-12-09"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-16CFEDA9",
+    "t": "it: Visita della birreria - Birreria artigianale Forst",
+    "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-16CFEDA93C91477DBB364C7D080393F3-e-brauereibesichtigung-spezialbierbrauerei-forst.html",
+    "quando": "2026-12-09"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-47D4C72F",
+    "t": "Fascinazione vino: Visita guidata presso la tenuta vinicola Plonerhof",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-47D4C72FB42441C691A88131904E8CCF-e-the-fascination-of-wine-wine-cellar-tour-at-the-plonerhof-winery.html",
+    "quando": "2026-12-10"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-219CAA00",
+    "t": "Grande mercato settimanale di Merano",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-219CAA00C96A44ED960CD39B1997B45E-e-large-friday-market-in-merano.html",
+    "quando": "2026-12-11"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-A2B8207F",
+    "t": "in lingua tedesca: \"In 80 Tagen um die Welt\"",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A2B8207FF839441A8CAE3357E2052668-e-in-german-language-in-80-tagen-um-die-welt.html",
+    "quando": "2026-12-10"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-85215F89",
+    "t": "Autumn in Merano",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-85215F895B994FD6A11195DDDC868C62-e-autumn-in-merano.html",
+    "quando": "2026-12-10"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-EC6FC92F",
+    "t": "Kreativ Ensemble in \"Splendide Emozioni\"",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-EC6FC92F007448679F25A85B144BB6BF-e-kreativ-ensemble-in-splendide-emozioni.html",
+    "quando": "2026-12-30"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-205C17A5",
+    "t": "Film: Memory Box",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-205C17A5076E4089B7421461C302D2A1-e-film-in-italian-memory-box.html",
+    "quando": "2026-12-09"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-EB02BDDF",
+    "t": "Arte & Artigianato nel castello Kallmünz",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-EB02BDDF83EC432CA5019B376D66C6D8-e-handicraft-market-in-the-castle-kallmuenz.html",
+    "quando": "2026-12-11"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-A05ED6F3",
+    "t": "Fenomenologia dell'informazione nell'epoca attuale",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A05ED6F368D44E0C82EEB89FE7297B31-e-fenomenologia-dell-informazione-nell-epoca-attuale.html",
+    "quando": "2026-12-11"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-4C0DA696",
+    "t": "Pantastic Events – il vernerdì presso lo Schwarzer Adler a Tesimo",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4C0DA696EE1C47DDBAF5ACD0231BB5B8-e-pantastic-events-on-fridays-at-the-schwarzer-adler-in-tisens.html",
+    "quando": "2026-12-11"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-9ECA0F40",
+    "t": "Visita guidata nei vigneti della tenuta Großkemat",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-9ECA0F4010854B0FAFC78D5A406AEBCD-e-guided-tour-at-winery-grosskemat.html",
+    "quando": "2026-12-10"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-1F6830C0",
+    "t": "Mercato dei contadini",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1F6830C09D5F48D2947B1B88C2E70CB1-e-farmer-s-market.html",
+    "quando": "2026-12-11"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-67849C5B",
+    "t": "Visita guidata - Dal latte al formaggio",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-67849C5B71774250AC363BC310761452-e-farm-tour-from-milk-to-cheese.html",
+    "quando": "2026-12-10"
+   },
+   {
+    "d": "2026-12-09",
+    "id": "odh-5B714D68",
+    "t": "Navetta al ponte sospeso Marterloch",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-5B714D682BA84ADB9BE9EA4CD3173866-e-shuttle-to-the-marterloch-suspension-bridge.html",
+    "quando": "2026-12-11"
+   },
    {
     "d": "2026-12-08",
     "id": "odh-686520F7",
@@ -1679,131 +1980,30 @@
     "t": "Mercatino di Natale a Lagundo",
     "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A84BF2415510410EADF4CB213FCD7098-e-christmas-market-in-algund.html",
     "quando": "2026-12-05"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-6F052F5C",
-    "t": "Atelier creativo di Natale con Veronika",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-6F052F5CD4024756A4B5ABAE2C089DC8-e-creative-christmas-studio-with-veronika.html",
-    "quando": "2026-12-20"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-74E9160C",
-    "t": "musica dal vivo con Tonal Acoustic DUO",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-74E9160C6274469B9B674FFB14591B5B-e-live-music-tonal-acoustic-duo.html",
-    "quando": "2026-12-26"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-C15FB3CC",
-    "t": "Pista di pattinaggio sul ghiaccio in piazza delle feste a Lagundo",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C15FB3CC60B448F6ABA0BCFBDC436F48-e-ice-scating-at-festival-ground-in-algund.html",
-    "quando": "2026-12-05"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-7D97DCEC",
-    "t": "Avvento a Castel Tirolo",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-7D97DCECACF548A08A426D9DE85694F9-e-tyrolean-advent-in-the-castle.html",
-    "quando": "2026-12-05"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-5CCDE1C8",
-    "t": "Marlinger Eiszauber",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-5CCDE1C8EABE4A02AAF8FB4AD8934FD0-e-marlinger-eiszauber.html",
-    "quando": "2026-12-05"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-A48107A3",
-    "t": "Vino e sapori d'avvento con il vignaiolo al Pardellerhof",
-    "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-A48107A309F945F38909483620028C6F-e-wein-genuss-im-advent-mit-dem-winzer-am-pardellerhof.html",
-    "quando": "2026-12-05"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-556F82A9",
-    "t": "Mercato di San Nicolò a Cermes",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-556F82A99DAC4542BE71FE86CBA7A0EC-e-san-nicolo-market-in-cermes.html",
-    "quando": "2026-12-05"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-EC67AA30",
-    "t": "Santa Messa (in lingua tedesca)",
-    "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-EC67AA30865E4B2A927800A1A3E63375-e-hl-messe.html",
-    "quando": "2026-12-26"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-488C06D4",
-    "t": "Cinema in lingua tedesca: Lügen über meine Mutter",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-488C06D4D77A4DE9B4240DE1A2254940-e-movie-in-german-language-luegen-ueber-meine-mutter.html",
-    "quando": "2026-12-05"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-0749BC01",
-    "t": "Cinema: Se domani non torno",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-0749BC0124794FF1844580B9101AA148-e-movie-in-italian-language-se-domani-non-torno.html",
-    "quando": "2026-12-05"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-753D65F4",
-    "t": "Cinema: I racconti del giardino incantato",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-753D65F4FCFE412797E0F7E6779FE1C5-e-movie-in-italian-language-i-racconti-del-giardino-incantato.html",
-    "quando": "2026-12-05"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-A9DF715F",
-    "t": "Pupazetti di neve - contali tutti!",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A9DF715FE7C44E15832B0C3FF3B1B6E9-e-little-snowman-count-them-all.html",
-    "quando": "2026-12-05"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-F5FC3CC4",
-    "t": "Visite \"vinosofiche\"guidate in inverno al Kränzelhof- 26/27",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-F5FC3CC4B83C42E092395EE2B52294BB-e-winter-vinosophical-experience-at-kraenzelhof-2026-27.html",
-    "quando": "2026-12-05"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-368F2C4C",
-    "t": "Mostra di sculture \"DONNE\" al Kränzelhof",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-368F2C4CA610465F95AF78D34BF4208E-e-exhibition-sculpture-woman-kraenzelhof.html",
-    "quando": "2026-12-05"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-D4E1AC99",
-    "t": "Liechtr'zeit · È Natale a S. Leonardo: Mostra di presepi e festa di San Nicolò",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-D4E1AC99ABE649869C82FA6F51668F5D-e-liechtr-zeit-nativity-scene-exhibition-st-nicholas-celebration.html",
-    "quando": "2026-12-05"
-   },
-   {
-    "d": "2026-12-05",
-    "id": "odh-B0E40C3D",
-    "t": "Mercato contadino a Merano - via Galilei",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-B0E40C3D7E1A41CA86FCEC58A726742E-e-farmers-market-in-merano.html",
-    "quando": "2026-12-05"
    }
   ],
   "ultima": {
-   "d": "2026-12-08",
-   "pagine": 22,
-   "trovate": 97,
-   "conCodice": 97,
+   "d": "2026-12-09",
+   "pagine": 24,
+   "trovate": 100,
+   "conCodice": 100,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 16,
+    "pagine": 24,
+    "trovate": 100,
+    "conCodice": 100,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 12,
@@ -1852,6 +2052,13 @@
  },
  "lanaregion.it": {
   "nuovi": [
+   {
+    "d": "2026-12-09",
+    "id": "odh-81529C49",
+    "t": "Mercatino Polvere di Stelle - Upcycling alberi di Natale",
+    "u": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/rid-81529C49057947CABF05D7F2C5A30EDF-e-sterntaler-christmas-market-upcycling-christmas-trees.html",
+    "quando": "2026-12-24"
+   },
    {
     "d": "2026-12-05",
     "id": "odh-6F4EA88D",
@@ -1987,16 +2194,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-08",
-   "pagine": 31,
-   "trovate": 88,
-   "conCodice": 71,
+   "d": "2026-12-09",
+   "pagine": 34,
+   "trovate": 82,
+   "conCodice": 65,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 1,
+    "pagine": 34,
+    "trovate": 82,
+    "conCodice": 65,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 0,
@@ -2046,9 +2264,9 @@
  "suedtirols-sueden.info": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-08",
-   "pagine": 35,
-   "trovate": 50,
+   "d": "2026-12-09",
+   "pagine": 30,
+   "trovate": 48,
    "conCodice": 6,
    "perTitolo": 0,
    "incerti": 0,
@@ -2056,6 +2274,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 0,
+    "pagine": 30,
+    "trovate": 48,
+    "conCodice": 6,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 0,
@@ -2105,7 +2334,7 @@
  "brixen.org": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "pagine": 35,
    "trovate": 3,
    "conCodice": 0,
@@ -2115,6 +2344,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 0,
@@ -2164,7 +2404,7 @@
  "ritten.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-08",
+   "d": "2026-12-09",
    "pagine": 35,
    "trovate": 23,
    "conCodice": 0,
@@ -2174,6 +2414,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 23,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 0,
@@ -2223,16 +2474,27 @@
  "christmasvalley.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-08",
-   "pagine": 33,
+   "d": "2026-12-09",
+   "pagine": 14,
    "trovate": 66,
    "conCodice": 3,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 1
+   "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-09",
+    "collegatiOggi": 0,
+    "pagine": 14,
+    "trovate": 66,
+    "conCodice": 3,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-08",
     "collegatiOggi": 0,
