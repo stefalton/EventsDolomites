@@ -4135,5 +4135,31 @@
    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-56DF92A98B2A47788BDCF4D72D2CBFE8-e-slow-down-yoga-session-fuer-entspannung-regeneration.html"
   },
   "ok": true
+ },
+ "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/337FEE9951024A428DB7EA22C94E123F-lungo-sentieri-silenziosi-escursione-invernale-alla-malga-freundalm.html?date=2026-12-08": {
+  "f": "2026-12-10",
+  "alt": {
+   "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/337FEE9951024A428DB7EA22C94E123F-lungo-sentieri-silenziosi-escursione-invernale-alla-malga-freundalm.html",
+   "de": "https://www.vipiteno.com/de/events/alle-veranstaltungen/veranstaltungskalender.html",
+   "en": "https://www.vipiteno.com/en/events/all-events/event-calendar.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-76468757D7ED443FB11A98450B04629B-e-verlosung-weihnachts-shopping.html": {
+  "f": "2026-12-10",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-76468757D7ED443FB11A98450B04629B-e-verlosung-weihnachts-shopping.html",
+   "it": "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/manifestazioni-a-naturno/rid-76468757D7ED443FB11A98450B04629B-e-verlosung-weihnachts-shopping.html",
+   "en": "https://www.merano-suedtirol.it/en/naturns/info-events/events/events-in-naturno/rid-76468757D7ED443FB11A98450B04629B-e-verlosung-weihnachts-shopping.html"
+  },
+  "ok": true
+ },
+ "https://www.filmclub.it/it/programma/film/frau-winkler-verlasst-das-haus/13d0031f-e114-4331-8c48-73b486b939b4": {
+  "f": "2026-12-10",
+  "alt": {
+   "de": "https://www.filmclub.it/de/programm/filme",
+   "it": "https://www.filmclub.it/it/programma/film"
+  },
+  "ok": true
  }
 }

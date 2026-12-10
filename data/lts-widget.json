@@ -3399,5 +3399,25 @@
  "HOME:https://www.singkreis-runkelstein.info/": {
   "f": "2026-12-09",
   "links": []
+ },
+ "HOME:https://www.ski-marathon.com/": {
+  "f": "2026-12-10",
+  "links": [
+   "https://www.ski-marathon.com/programm/"
+  ]
+ },
+ "https://www.ski-marathon.com/programm/": {
+  "f": "2026-12-10",
+  "w": false,
+  "alt": {
+   "de": "https://www.ski-marathon.com/programm/",
+   "it": "https://www.ski-marathon.com/it/programma/",
+   "en": "https://www.ski-marathon.com/en/programme/"
+  },
+  "url": "https://www.ski-marathon.com/programm/"
+ },
+ "HOME:https://www.rescheralm.com/": {
+  "f": "2026-12-10",
+  "links": []
  }
 }

@@ -857,5 +857,11 @@
   "lat": 46.368316,
   "lon": 11.033095,
   "a": "Polo Scolastico Superiore di Cles, Via Quattro Novembre 38023 Cles"
+ },
+ "https://www.comune.cles.tn.it/api/openapi/vivere-il-comune/luoghi/0e155c8a36eba75bdc7550970671e420#Sala-Borghesi-Bertolla": {
+  "n": "Sala Borghesi Bertolla",
+  "lat": 46.364944,
+  "lon": 11.036285,
+  "a": "Piazza Navarrino, 19 - 38023 Cles (TN)"
  }
 }
