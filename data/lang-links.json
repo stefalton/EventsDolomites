@@ -4161,5 +4161,306 @@
    "it": "https://www.filmclub.it/it/programma/film"
   },
   "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-17D6146C846B4CC683F3A1F2DB5F4130-e-wine-tasting-tour-at-rametz-castle.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-17D6146C846B4CC683F3A1F2DB5F4130-e-wine-tasting-tour-at-rametz-castle.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-17D6146C846B4CC683F3A1F2DB5F4130-e-wine-tasting-tour-at-rametz-castle.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-17D6146C846B4CC683F3A1F2DB5F4130-e-wine-tasting-tour-at-rametz-castle.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/c-era-una-volta-e-poi-ci-sei-tu": {
+  "f": "2026-12-11",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-757C4E69972F4F61ACC861148258D946-e-il-convento-delle-clarisse-ieri-e-oggi.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-757C4E69972F4F61ACC861148258D946-e-il-convento-delle-clarisse-ieri-e-oggi.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-757C4E69972F4F61ACC861148258D946-e-il-convento-delle-clarisse-ieri-e-oggi.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-757C4E69972F4F61ACC861148258D946-e-il-convento-delle-clarisse-ieri-e-oggi.html"
+  },
+  "ok": true
+ },
+ "https://www.gsieser-tal.com/it/eventi/769FBD74DB424CDCA75B726A5C1104E4-sci-notturno-presso-lo-skilift-guggenberg-a-tesido.html?date=2026-12-11": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.gsieser-tal.com/de/veranstaltungen/769FBD74DB424CDCA75B726A5C1104E4-nachtskilauf-beim-guggenberglift-in-taisten.html",
+   "it": "https://www.gsieser-tal.com/it/eventi/769FBD74DB424CDCA75B726A5C1104E4-sci-notturno-presso-lo-skilift-guggenberg-a-tesido.html",
+   "en": "https://www.gsieser-tal.com/en/events/769FBD74DB424CDCA75B726A5C1104E4-skiing-by-night-by-the-skilift-guggenberg-in-tesido.html"
+  },
+  "ok": true
+ },
+ "https://www.antholzertal.com/it/eventi/banchetto-del-vin-brul_199990": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.antholzertal.com/de/event/oborasna-glhweinstandl_199990",
+   "it": "https://www.antholzertal.com/it/eventi/banchetto-del-vin-brul_199990",
+   "en": "https://www.antholzertal.com/en/events/mulled-wine-stand_199990"
+  },
+  "ok": true
+ },
+ "https://www.dreizinnen.com/it/eventi/sci-alpinismo-nelle-dolomiti-con-la-guida-alpina-strobl-luis_82877": {
+  "f": "2026-12-11",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/non-sfidare-la-neve-impara-a-leggerla": {
+  "f": "2026-12-11",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-8B6D6262BF074BAC9A2E1875194FF0B9-e-christmais.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-8b6d6262bf074bac9a2e1875194ff0b9-e-christmais.html",
+   "it": "https://www.merano-suedtirol.it/it/merano/informazioni-servizi/eventi/mercatini-di-natale-merano/rid-8b6d6262bf074bac9a2e1875194ff0b9-e-christmais.html",
+   "en": "https://www.merano-suedtirol.it/en/merano/info-service/events/merano-christmas-market/rid-8b6d6262bf074bac9a2e1875194ff0b9-e-christmais.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/l-eco-della-notte-santa": {
+  "f": "2026-12-11",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.meran2000.com/de/infos/events/ski-kids-meran-2000/": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.meran2000.com/de/infos/events/ski-kids-meran-2000/",
+   "it": "https://www.meran2000.com/it/info/eventi/ski-kids-merano-2000/",
+   "en": "https://www.meran2000.com/en/info/events/ski-kids-meran-2000/"
+  },
+  "ok": true
+ },
+ "https://www.dreizinnen.com/it/eventi/escursione-guidata-con-le-ciaspole-alle-tre-cime-livello-avanzato_84116": {
+  "f": "2026-12-11",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-7EAF5CDAD1154F899F678DBBCD3F83BC-e-goldy-s-haeuschen-memoryspiel-selbstgemacht.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-7EAF5CDAD1154F899F678DBBCD3F83BC-e-goldy-s-haeuschen-memoryspiel-selbstgemacht.html",
+   "it": "https://www.merano-suedtirol.it/it/merano/informazioni-servizi/eventi/mercatini-di-natale-merano/rid-7EAF5CDAD1154F899F678DBBCD3F83BC-e-goldy-s-haeuschen-memoryspiel-selbstgemacht.html",
+   "en": "https://www.merano-suedtirol.it/en/merano/info-service/events/merano-christmas-market/rid-7EAF5CDAD1154F899F678DBBCD3F83BC-e-goldy-s-haeuschen-memoryspiel-selbstgemacht.html"
+  },
+  "ok": true
+ },
+ "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-DE88F6E4E056453A9605A3FAA139A6E8-musica-dal-vivo-presso-la-malga-pircheralm-e-serata-per-scialpinisti.html?date=2026-12-23": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-DE88F6E4E056453A9605A3FAA139A6E8-musica-dal-vivo-presso-la-malga-pircheralm-e-serata-per-scialpinisti.html?date=2026-12-23",
+   "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-DE88F6E4E056453A9605A3FAA139A6E8-musica-dal-vivo-presso-la-malga-pircheralm-e-serata-per-scialpinisti.html?date=2026-12-23",
+   "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-DE88F6E4E056453A9605A3FAA139A6E8-musica-dal-vivo-presso-la-malga-pircheralm-e-serata-per-scialpinisti.html?date=2026-12-23"
+  },
+  "ok": true
+ },
+ "https://www.bruneck.com/it/eventi/radio-natalizia-al-mercatino-di-natale-brunico_149523": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.bruneck.com/de/event/weihnachtsradio-beim-christkindlmarkt-bruneck_149523",
+   "it": "https://www.bruneck.com/it/eventi/radio-natalizia-al-mercatino-di-natale-brunico_149523",
+   "en": "https://www.bruneck.com/en/events/christmas-radio-at-the-christmas-market-bruneck_149523"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/beauty-brunch-nel-cuore-delle-dolomiti": {
+  "f": "2026-12-11",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-41184A7FB5084E1CA3D9291945F47BAC-e-in-german-language-guerrilla-reading-at-the-urania-merano.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-41184A7FB5084E1CA3D9291945F47BAC-e-in-german-language-guerrilla-reading-at-the-urania-merano.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-41184A7FB5084E1CA3D9291945F47BAC-e-in-german-language-guerrilla-reading-at-the-urania-merano.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-41184A7FB5084E1CA3D9291945F47BAC-e-in-german-language-guerrilla-reading-at-the-urania-merano.html"
+  },
+  "ok": true
+ },
+ "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-D7AC015886E34ADDA0E3279D66B15597-musica-dal-vivo-presso-genussalm.html?date=2026-12-13": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-D7AC015886E34ADDA0E3279D66B15597-musica-dal-vivo-presso-genussalm.html?date=2026-12-13",
+   "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-D7AC015886E34ADDA0E3279D66B15597-musica-dal-vivo-presso-genussalm.html?date=2026-12-13",
+   "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-D7AC015886E34ADDA0E3279D66B15597-musica-dal-vivo-presso-genussalm.html?date=2026-12-13"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/ho-conosciuto-kurt-cobain": {
+  "f": "2026-12-11",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-156945B5EBA447CE939BEBE4C0DE7634-e-lucky17-live-am-thermenplatz.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-156945B5EBA447CE939BEBE4C0DE7634-e-lucky17-live-am-thermenplatz.html",
+   "it": "https://www.merano-suedtirol.it/it/merano/informazioni-servizi/eventi/mercatini-di-natale-merano/rid-156945B5EBA447CE939BEBE4C0DE7634-e-lucky17-live-am-thermenplatz.html",
+   "en": "https://www.merano-suedtirol.it/en/merano/info-service/events/merano-christmas-market/rid-156945B5EBA447CE939BEBE4C0DE7634-e-lucky17-live-am-thermenplatz.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/concerto-di-natale-a-mel-2026": {
+  "f": "2026-12-11",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-3B5C4DEBABDA48FC882F1F97FF79AC87-e-liechtr-zeit-advent-market-live-music.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-3B5C4DEBABDA48FC882F1F97FF79AC87-e-liechtr-zeit-advent-market-live-music.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-3B5C4DEBABDA48FC882F1F97FF79AC87-e-liechtr-zeit-advent-market-live-music.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-3B5C4DEBABDA48FC882F1F97FF79AC87-e-liechtr-zeit-advent-market-live-music.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-3E7ED32F6C1B4A8B8304FC1B0DA7BBB3-e-new-year-s-concert-be-embraced-millions.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-3E7ED32F6C1B4A8B8304FC1B0DA7BBB3-e-new-year-s-concert-be-embraced-millions.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-3E7ED32F6C1B4A8B8304FC1B0DA7BBB3-e-new-year-s-concert-be-embraced-millions.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-3E7ED32F6C1B4A8B8304FC1B0DA7BBB3-e-new-year-s-concert-be-embraced-millions.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-8E9C984C258B4E56874FDFD9CF47FBBB-e-theatre-eine-weihnachtsgeschichte-in-german-language.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-8E9C984C258B4E56874FDFD9CF47FBBB-e-theatre-eine-weihnachtsgeschichte-in-german-language.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-8E9C984C258B4E56874FDFD9CF47FBBB-e-theatre-eine-weihnachtsgeschichte-in-german-language.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-8E9C984C258B4E56874FDFD9CF47FBBB-e-theatre-eine-weihnachtsgeschichte-in-german-language.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-E8D563F51644455CB37B444D8C73FA03-e-movie-in-german-language-chopin-eine-sonate-in-paris.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-E8D563F51644455CB37B444D8C73FA03-e-movie-in-german-language-chopin-eine-sonate-in-paris.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-E8D563F51644455CB37B444D8C73FA03-e-movie-in-german-language-chopin-eine-sonate-in-paris.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-E8D563F51644455CB37B444D8C73FA03-e-movie-in-german-language-chopin-eine-sonate-in-paris.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-5BE33947F00949A59A4FAEDDA4FF1CE5-e-movie-in-italian-language-il-rumore-delle-cose-nuove.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-5BE33947F00949A59A4FAEDDA4FF1CE5-e-movie-in-italian-language-il-rumore-delle-cose-nuove.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-5BE33947F00949A59A4FAEDDA4FF1CE5-e-movie-in-italian-language-il-rumore-delle-cose-nuove.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-5BE33947F00949A59A4FAEDDA4FF1CE5-e-movie-in-italian-language-il-rumore-delle-cose-nuove.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-FD9501E5BAA1424FB6BBD8E4CC35788A-e-flea-market-merano-via-mainardo.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-FD9501E5BAA1424FB6BBD8E4CC35788A-e-flea-market-merano-via-mainardo.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-FD9501E5BAA1424FB6BBD8E4CC35788A-e-flea-market-merano-via-mainardo.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-FD9501E5BAA1424FB6BBD8E4CC35788A-e-flea-market-merano-via-mainardo.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-46843556F0814111B7A22B6BBBB8EBEE-e-guided-excursion-with-lanterns-in-advent.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-46843556F0814111B7A22B6BBBB8EBEE-e-guided-excursion-with-lanterns-in-advent.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-46843556F0814111B7A22B6BBBB8EBEE-e-guided-excursion-with-lanterns-in-advent.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-46843556F0814111B7A22B6BBBB8EBEE-e-guided-excursion-with-lanterns-in-advent.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-477846C9D7DB4194937FA92E6787FEC4-e-guided-tour-through-the-rochelehof-adventure-cellar.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-477846C9D7DB4194937FA92E6787FEC4-e-guided-tour-through-the-rochelehof-adventure-cellar.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-477846C9D7DB4194937FA92E6787FEC4-e-guided-tour-through-the-rochelehof-adventure-cellar.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-477846C9D7DB4194937FA92E6787FEC4-e-guided-tour-through-the-rochelehof-adventure-cellar.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C4641E3FFAF548B0AA383C98C97085E2-e-the-fascination-of-wine-wine-cellar-tour-at-the-plonerhof-winery.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-C4641E3FFAF548B0AA383C98C97085E2-e-the-fascination-of-wine-wine-cellar-tour-at-the-plonerhof-winery.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-C4641E3FFAF548B0AA383C98C97085E2-e-the-fascination-of-wine-wine-cellar-tour-at-the-plonerhof-winery.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C4641E3FFAF548B0AA383C98C97085E2-e-the-fascination-of-wine-wine-cellar-tour-at-the-plonerhof-winery.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/veranstaltungen-events-in-partschins/rid-CDA930B3B8DB4A8ABB44533A94DA393C-e-silvesterparty-auf-dem-kirchplatz-algund.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/veranstaltungen-events-in-partschins/rid-CDA930B3B8DB4A8ABB44533A94DA393C-e-silvesterparty-auf-dem-kirchplatz-algund.html",
+   "it": "https://www.merano-suedtirol.it/it/parcines-rabla-e-tel/informazioni/eventi/eventi-e-manifestazioni-a-parcines/rid-CDA930B3B8DB4A8ABB44533A94DA393C-e-silvesterparty-auf-dem-kirchplatz-algund.html",
+   "en": "https://www.merano-suedtirol.it/en/partschins-rabland-und-toell/info/events/events-in-parcines/rid-CDA930B3B8DB4A8ABB44533A94DA393C-e-silvesterparty-auf-dem-kirchplatz-algund.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-2F6C5FC5ED004970991AA22330812615-e-lunikas-christmas-danceshow.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-2F6C5FC5ED004970991AA22330812615-e-lunikas-christmas-danceshow.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-2F6C5FC5ED004970991AA22330812615-e-lunikas-christmas-danceshow.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-2F6C5FC5ED004970991AA22330812615-e-lunikas-christmas-danceshow.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-BCAC7FDF412D418BA921BD075F2FF03F-e-mulled-wine-stand.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-BCAC7FDF412D418BA921BD075F2FF03F-e-mulled-wine-stand.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-BCAC7FDF412D418BA921BD075F2FF03F-e-mulled-wine-stand.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-BCAC7FDF412D418BA921BD075F2FF03F-e-mulled-wine-stand.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/rid-081CB41A8BCB4D3793803DB3F9E1D83F-e-new-year-s-day-mass-in-the-vigiljoch-church.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/rid-081CB41A8BCB4D3793803DB3F9E1D83F-e-new-year-s-day-mass-in-the-vigiljoch-church.html",
+   "it": "https://www.merano-suedtirol.it/it/lana-e-dintorni/natura-cultura/eventi/rid-081CB41A8BCB4D3793803DB3F9E1D83F-e-new-year-s-day-mass-in-the-vigiljoch-church.html",
+   "en": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/rid-081CB41A8BCB4D3793803DB3F9E1D83F-e-new-year-s-day-mass-in-the-vigiljoch-church.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-C43183378FA4405391F7E397FFA0E61A-e-genusswerkstatt-knoedelkochen-im-gasthaus-kienegg.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-C43183378FA4405391F7E397FFA0E61A-e-genusswerkstatt-knoedelkochen-im-gasthaus-kienegg.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-C43183378FA4405391F7E397FFA0E61A-e-genusswerkstatt-knoedelkochen-im-gasthaus-kienegg.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C43183378FA4405391F7E397FFA0E61A-e-genusswerkstatt-knoedelkochen-im-gasthaus-kienegg.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/veranstaltungen-events-in-partschins/rid-1852157430DF45AD998E035EE2ED8247-e-partschinser-jahresausklang.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/veranstaltungen-events-in-partschins/rid-1852157430DF45AD998E035EE2ED8247-e-partschinser-jahresausklang.html",
+   "it": "https://www.merano-suedtirol.it/it/parcines-rabla-e-tel/informazioni/eventi/eventi-e-manifestazioni-a-parcines/rid-1852157430DF45AD998E035EE2ED8247-e-partschinser-jahresausklang.html",
+   "en": "https://www.merano-suedtirol.it/en/partschins-rabland-und-toell/info/events/events-in-parcines/rid-1852157430DF45AD998E035EE2ED8247-e-partschinser-jahresausklang.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4ABD5C024C1F48F5ABEF51FA063EF5B8-e-stand-of-mulled-wine.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-4ABD5C024C1F48F5ABEF51FA063EF5B8-e-stand-of-mulled-wine.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-4ABD5C024C1F48F5ABEF51FA063EF5B8-e-stand-of-mulled-wine.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4ABD5C024C1F48F5ABEF51FA063EF5B8-e-stand-of-mulled-wine.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/it/val-d-ultimo/vacanze-in-montagna/sci-sport-invernali/sci-di-fondo.html": {
+  "f": "2026-12-11",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/ultental/aktivurlaub/ski-wintersport/langlauf.html",
+   "it": "https://www.merano-suedtirol.it/it/val-d-ultimo/vacanze-in-montagna/sci-sport-invernali/sci-di-fondo.html",
+   "en": "https://www.merano-suedtirol.it/en/ultental-valley/mountain-holidays/skiing-winter-sports/cross-country-skiing.html"
+  },
+  "ok": true
  }
 }

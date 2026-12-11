@@ -1129,6 +1129,21 @@
     "en": "Concert by the Santi Pietro e Paolo Choir from Soraga"
    },
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
+  },
+  "https://www.fassa.com/it/eventi/val-di-fassa-ski-world-cup-premiazione-ed-estrazione-dei-pettorali": {
+   "f": "2026-12-11",
+   "d": [
+    "2027-01-09"
+   ],
+   "times": {
+    "2027-01-09": "18:00"
+   },
+   "name": {
+    "it": "Val di Fassa Ski World Cup - Premiazione ed estrazione dei pettorali",
+    "de": "Ski-Weltcup im Fassatal - Siegerehrung und Auslosung der Startnummern",
+    "en": "Val di Fassa Ski World Cup - Awards ceremony and bib draw"
+   },
+   "luogo": "Moena"
   }
  }
 }
