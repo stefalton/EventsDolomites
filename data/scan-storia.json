@@ -52,16 +52,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-11",
-   "pagine": 35,
-   "trovate": 293,
-   "conCodice": 267,
+   "d": "2026-12-12",
+   "pagine": 32,
+   "trovate": 279,
+   "conCodice": 253,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 6
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 32,
+    "trovate": 279,
+    "conCodice": 253,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 6
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 2,
@@ -160,9 +171,9 @@
   ],
   "ultima": {
    "d": "2026-12-12",
-   "pagine": 30,
-   "trovate": 80,
-   "conCodice": 80,
+   "pagine": 16,
+   "trovate": 40,
+   "conCodice": 40,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -172,9 +183,9 @@
    {
     "d": "2026-12-12",
     "collegatiOggi": 0,
-    "pagine": 30,
-    "trovate": 80,
-    "conCodice": 80,
+    "pagine": 16,
+    "trovate": 40,
+    "conCodice": 40,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -312,16 +323,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-11",
+   "d": "2026-12-12",
    "pagine": 35,
-   "trovate": 41,
-   "conCodice": 27,
+   "trovate": 40,
+   "conCodice": 26,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 4
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 40,
+    "conCodice": 26,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 4
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 2,
@@ -404,7 +426,7 @@
  "klausen.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-11",
+   "d": "2026-12-12",
    "pagine": 35,
    "trovate": 18,
    "conCodice": 0,
@@ -414,6 +436,17 @@
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 18,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 0,
@@ -546,16 +579,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-11",
+   "d": "2026-12-12",
    "pagine": 35,
-   "trovate": 283,
-   "conCodice": 262,
+   "trovate": 270,
+   "conCodice": 249,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 270,
+    "conCodice": 249,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 0,
@@ -646,16 +690,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-11",
-   "pagine": 27,
-   "trovate": 126,
-   "conCodice": 126,
+   "d": "2026-12-12",
+   "pagine": 35,
+   "trovate": 145,
+   "conCodice": 145,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 145,
+    "conCodice": 145,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 0,
@@ -738,7 +793,7 @@
  "gossensass.org": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-11",
+   "d": "2026-12-12",
    "pagine": 29,
    "trovate": 22,
    "conCodice": 0,
@@ -748,6 +803,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 29,
+    "trovate": 22,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 0,
@@ -894,9 +960,9 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-11",
-   "pagine": 12,
-   "trovate": 12,
+   "d": "2026-12-12",
+   "pagine": 15,
+   "trovate": 11,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -904,6 +970,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 15,
+    "trovate": 11,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 0,
@@ -1002,16 +1079,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-11",
+   "d": "2026-12-12",
    "pagine": 35,
-   "trovate": 208,
-   "conCodice": 207,
+   "trovate": 230,
+   "conCodice": 229,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 230,
+    "conCodice": 229,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 1,
@@ -1146,16 +1234,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-11",
-   "pagine": 14,
-   "trovate": 47,
-   "conCodice": 22,
+   "d": "2026-12-12",
+   "pagine": 13,
+   "trovate": 48,
+   "conCodice": 24,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 13,
+    "trovate": 48,
+    "conCodice": 24,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 0,
@@ -1288,16 +1387,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-11",
+   "d": "2026-12-12",
    "pagine": 20,
-   "trovate": 54,
-   "conCodice": 43,
+   "trovate": 53,
+   "conCodice": 42,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 20,
+    "trovate": 53,
+    "conCodice": 42,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 1,
@@ -1380,6 +1490,27 @@
  "bruneck.com": {
   "nuovi": [
    {
+    "d": "2026-12-12",
+    "id": "odh-8E3D36B3",
+    "t": "Serata d’Avvento a San Giorgio",
+    "u": "https://www.bruneck.com/it/eventi/serata-davvento-a-san-giorgio_240188",
+    "quando": "2026-12-12"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "odh-DD0F9F61",
+    "t": "Mercato creativo di beneficenza",
+    "u": "https://www.bruneck.com/it/eventi/mercato-creativo-di-beneficenza_44384",
+    "quando": "2026-12-12"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "odh-3715FE46",
+    "t": "Passeggiata d'Avvento suggestiva per famiglie",
+    "u": "https://www.bruneck.com/it/eventi/passeggiata-davvento-suggestiva-per-famiglie_196946",
+    "quando": "2026-12-12"
+   },
+   {
     "d": "2026-12-11",
     "id": "odh-3E448D42",
     "t": "Radio natalizia al Mercatino di Natale Brunico",
@@ -1430,16 +1561,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-11",
-   "pagine": 19,
-   "trovate": 22,
-   "conCodice": 21,
+   "d": "2026-12-12",
+   "pagine": 21,
+   "trovate": 24,
+   "conCodice": 23,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 3,
+    "pagine": 21,
+    "trovate": 24,
+    "conCodice": 23,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 1,
@@ -1522,8 +1664,8 @@
  "kiens.bz": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-11",
-   "pagine": 25,
+   "d": "2026-12-12",
+   "pagine": 23,
    "trovate": 0,
    "conCodice": 0,
    "perTitolo": 0,
@@ -1532,6 +1674,17 @@
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 23,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 0,
@@ -1614,7 +1767,7 @@
  "gitschberg-jochtal.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-11",
+   "d": "2026-12-12",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -1624,6 +1777,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 0,
@@ -1804,6 +1968,76 @@
  },
  "merano-suedtirol.it": {
   "nuovi": [
+   {
+    "d": "2026-12-12",
+    "id": "odh-7E70F8BC",
+    "t": "Magia della natura e lavoretti natalizi",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-7E70F8BC1BE94DB9ACE04F381DC807CF-e-creative-workshop-nature-magic-christmas-crafts.html",
+    "quando": "2026-12-12"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "odh-1DC7F20B",
+    "t": "Live music Karussell.DUO",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1DC7F20B626B462AB569B961F6A46E61-e-live-music-karussell-duo.html",
+    "quando": "2026-12-12"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "odh-68A9B1A1",
+    "t": "Musica dal vivo: Acoustic DUO David Frank und Marc Perin",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-68A9B1A13D6A446896980F7527857A97-e-livemusic-acoustic-duo-david-frank-und-marc-perin.html",
+    "quando": "2027-01-02"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "odh-B126782E",
+    "t": "Omaggio a Ornella Vanoni e Gino Paoli",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-B126782E3D4C46B5B745385706BF8B1C-e-omaggio-a-ornella-vanoni-e-gino-paoli.html",
+    "quando": "2026-12-12"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "odh-1A380856",
+    "t": "29° Grand Prix di Merano - Danza sportiva",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1A380856098A400D997DA34698B82529-e-29th-merano-grand-prix-dancing.html",
+    "quando": "2026-12-13"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "odh-04F213AD",
+    "t": "\"Mårtiner Sternstundn\" · Mercatino, mostra di presepi & programma d’Avvento",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-04F213AD638148FB87D85563A02B6A99-e--m-rtiner-sternstundn-christmas-market-nativity-exhibition-advent-program.html",
+    "quando": "2026-12-12"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "odh-712A6FBC",
+    "t": "Casetta di Goldy - Calamite",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-712A6FBC0A6242B1B8D9C602373560FB-e-goldy-s-house-magnets.html",
+    "quando": "2027-01-02"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "odh-CBFB6DA9",
+    "t": "Vendita di alberi di Natale dei Vigili del Fuoco volontari di Narano",
+    "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-CBFB6DA9660C4764BE3C15EC6CCC5E75-e-christbaumverkauf-der-ff-naraun-mit-kleinem-weihnachtsmarkt.html",
+    "quando": "2026-12-13"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "odh-0F2F7AEB",
+    "t": "Liechtr'zeit · Teatro dei burattini con Gernot Nagelschmied",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-0F2F7AEB4E1B4D6E95580735D2B46C7D-e-liechtr-zeit-puppet-theatre-with-gernot-nagelschmied.html",
+    "quando": "2026-12-13"
+   },
+   {
+    "d": "2026-12-12",
+    "id": "odh-2D355EF9",
+    "t": "Concerto in chiesa della banda musicale di Prissiano",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-2D355EF97A5446F2BAF533B0D6D06DFB-e-church-concert-by-the-music-band-of-prissian.html",
+    "quando": "2026-12-12"
+   },
    {
     "d": "2026-12-11",
     "id": "odh-4ABD5C02",
@@ -2153,89 +2387,30 @@
     "t": "Benvenuto agli ospiti con degustazione",
     "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-B53E2FE8D9D840B7BC89E8E492849640-e-gaestebegruessung-weinverkostung.html",
     "quando": "2026-12-07"
-   },
-   {
-    "d": "2026-12-06",
-    "id": "odh-D9E7CC2D",
-    "t": "Piccolo mercato Merano",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-D9E7CC2DB5484EAEABC8CED4A7FA89F2-e-small-tuesday-market-in-merano.html",
-    "quando": "2026-12-08"
-   },
-   {
-    "d": "2026-12-06",
-    "id": "odh-B8627CB7",
-    "t": "Degustazione di liquori fruttati e aromatici al maso Bruggerhof",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-B8627CB758ED4F51996C6EB5CD7B8FDE-e-tasting-of-fruity-and-aromatic-liqueurs-at-bruggerhof.html",
-    "quando": "2026-12-07"
-   },
-   {
-    "d": "2026-12-06",
-    "id": "odh-482D8793",
-    "t": "Cinema in lingua tedesca: Der Regenbogenfisch",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-482D8793744F4DED81FC66A44D85F365-e-movie-in-german-language-der-regenbogenfisch.html",
-    "quando": "2026-12-06"
-   },
-   {
-    "d": "2026-12-06",
-    "id": "odh-B72A00BD",
-    "t": "Concerto Musik Meran: Giorgi Gigashvili, pianoforte",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-B72A00BD57614AAEA055D37F16A0AA3E-e-concert-musik-meran-giorgi-gigashvili-piano.html",
-    "quando": "2026-12-06"
-   },
-   {
-    "d": "2026-12-06",
-    "id": "odh-F4B289C2",
-    "t": "IL PIPISSTRELLO, operette di Johann Strauss",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-F4B289C2A62A4564AFBDC766D8246815-e-il-pipisstrello-operetta-by-johann-strauss.html",
-    "quando": "2026-12-27"
-   },
-   {
-    "d": "2026-12-06",
-    "id": "odh-24C5A63E",
-    "t": "Festival VOCES",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-24C5A63E3C11430BB878AAD6B2702719-e-festival-voces.html",
-    "quando": "2026-12-07"
-   },
-   {
-    "d": "2026-12-06",
-    "id": "odh-DABD4C7F",
-    "t": "Liechtr'zeit · È Natale a S. Leonardo: Mostra di presepi e musica dal vivo",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-DABD4C7F7EC14A638BED31D73F6C8F96-e-liechtr-zeit-nativity-scene-exhibition-live-music.html",
-    "quando": "2026-12-06"
-   },
-   {
-    "d": "2026-12-06",
-    "id": "odh-C5614D1E",
-    "t": "Originale banda Tiroler Kaiserjägermusik",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C5614D1EB2744086B01F966AC54CA010-e-original-tyrolian-kaiserjaeger-music.html",
-    "quando": "2026-12-06"
-   },
-   {
-    "d": "2026-12-06",
-    "id": "odh-4D25CFB4",
-    "t": "Passeggiata itinerante: Pietro Germano e il suo corno alpino",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4D25CFB4557D4BCABCC2F810AC249D26-e-strolling-concert-pietro-germano-and-his-alphorn.html",
-    "quando": "2026-12-27"
-   },
-   {
-    "d": "2026-12-06",
-    "id": "odh-A0914627",
-    "t": "\"Mårtiner Sternstundn\" · Mercatino di Natale e sfilata di San Nicolò",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A0914627FFA0432B9EC3F86DFE798EAA-e--m-rtiner-sternstundn-christmas-market-st-nicholas-parade.html",
-    "quando": "2026-12-06"
    }
   ],
   "ultima": {
-   "d": "2026-12-11",
-   "pagine": 30,
-   "trovate": 148,
-   "conCodice": 148,
+   "d": "2026-12-12",
+   "pagine": 29,
+   "trovate": 137,
+   "conCodice": 137,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 10,
+    "pagine": 29,
+    "trovate": 137,
+    "conCodice": 137,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 16,
@@ -2455,16 +2630,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-11",
-   "pagine": 33,
-   "trovate": 93,
-   "conCodice": 76,
+   "d": "2026-12-12",
+   "pagine": 35,
+   "trovate": 98,
+   "conCodice": 71,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 98,
+    "conCodice": 71,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 1,
@@ -2536,7 +2722,7 @@
  "suedtirols-sueden.info": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-11",
+   "d": "2026-12-12",
    "pagine": 35,
    "trovate": 50,
    "conCodice": 6,
@@ -2546,6 +2732,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 50,
+    "conCodice": 6,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 0,
@@ -3767,6 +3964,13 @@
  "partschins.com": {
   "nuovi": [
    {
+    "d": "2026-12-12",
+    "id": "odh-A15E902C",
+    "t": "Concerto itinerante: Banda Musicale di Sinigo-Montefranco",
+    "u": "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-A15E902C1A8A48BBB5354540FBC3EB13-e-wanderkonzert-musikkapelle-sinich-freiberg.html",
+    "quando": "2026-12-13"
+   },
+   {
     "d": "2026-12-11",
     "id": "odh-18521574",
     "t": "Partschinser Jahresausklang",
@@ -3845,16 +4049,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-11",
-   "pagine": 31,
-   "trovate": 73,
-   "conCodice": 60,
+   "d": "2026-12-12",
+   "pagine": 35,
+   "trovate": 74,
+   "conCodice": 62,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 5
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 1,
+    "pagine": 35,
+    "trovate": 74,
+    "conCodice": 62,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 5
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 5,
@@ -5142,7 +5357,7 @@
  "kronplatzevents.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-11",
+   "d": "2026-12-12",
    "pagine": 35,
    "trovate": 71,
    "conCodice": 0,
@@ -5152,6 +5367,17 @@
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 71,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 0,
@@ -5179,7 +5405,7 @@
  "natz-schabs.info": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-11",
+   "d": "2026-12-12",
    "pagine": 35,
    "trovate": 10,
    "conCodice": 0,
@@ -5189,6 +5415,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 10,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 0,
@@ -5224,16 +5461,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-11",
+   "d": "2026-12-12",
    "pagine": 9,
    "trovate": 6,
    "conCodice": 0,
-   "perTitolo": 1,
+   "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 9,
+    "trovate": 6,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 1,
@@ -5261,9 +5509,9 @@
  "fassa.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-11",
-   "pagine": 15,
-   "trovate": 77,
+   "d": "2026-12-12",
+   "pagine": 17,
+   "trovate": 87,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -5271,6 +5519,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-12",
+    "collegatiOggi": 0,
+    "pagine": 17,
+    "trovate": 87,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-11",
     "collegatiOggi": 0,

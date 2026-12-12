@@ -3431,5 +3431,39 @@
  "HOME:https://www.weihnachtsradio.it/": {
   "f": "2026-12-11",
   "links": []
+ },
+ "HOME:https://www.hirschenwirt.it/": {
+  "f": "2026-12-12",
+  "links": []
+ },
+ "HOME:https://www.alpinschule-dreizinnen.com/": {
+  "f": "2026-12-12",
+  "links": [
+   "https://www.alpinschule-dreizinnen.com/wp-content/uploads/2026/06/A3Z-Programm-26_27_Sommer.pdf",
+   "https://www.alpinschule-dreizinnen.com/wp-content/uploads/2026/06/A3Z-Programm-26_27_Winter.pdf",
+   "https://www.alpinschule-dreizinnen.com/2024/04/04/neu-wochenprogramme-2024-25/"
+  ]
+ },
+ "https://www.alpinschule-dreizinnen.com/wp-content/uploads/2026/06/A3Z-Programm-26_27_Sommer.pdf": {
+  "f": "2026-12-12",
+  "w": false,
+  "alt": {},
+  "url": "https://www.alpinschule-dreizinnen.com/wp-content/uploads/2026/06/A3Z-Programm-26_27_Sommer.pdf"
+ },
+ "https://www.alpinschule-dreizinnen.com/wp-content/uploads/2026/06/A3Z-Programm-26_27_Winter.pdf": {
+  "f": "2026-12-12",
+  "w": false,
+  "alt": {},
+  "url": "https://www.alpinschule-dreizinnen.com/wp-content/uploads/2026/06/A3Z-Programm-26_27_Winter.pdf"
+ },
+ "https://www.alpinschule-dreizinnen.com/2024/04/04/neu-wochenprogramme-2024-25/": {
+  "f": "2026-12-12",
+  "w": false,
+  "alt": {
+   "de": "https://www.alpinschule-dreizinnen.com/2024/04/04/neu-wochenprogramme-2024-25/",
+   "it": "https://www.alpinschule-dreizinnen.com/it/2023/05/04/new-i-nuovi-depliant-2024-25/",
+   "en": "https://www.alpinschule-dreizinnen.com/en/2023/05/04/new-programs-2023-24-are-online/"
+  },
+  "url": "https://www.alpinschule-dreizinnen.com/2024/04/04/neu-wochenprogramme-2024-25/"
  }
 }
