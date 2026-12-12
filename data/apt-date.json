@@ -1144,6 +1144,36 @@
     "en": "Val di Fassa Ski World Cup - Awards ceremony and bib draw"
    },
    "luogo": "Moena"
+  },
+  "https://www.fassa.com/it/eventi/the-rising-gospel-choir": {
+   "f": "2026-12-12",
+   "d": [
+    "2027-01-03"
+   ],
+   "times": {
+    "2027-01-03": "20:45"
+   },
+   "name": {
+    "it": "The Rising Gospel Choir",
+    "de": "The Rising Gospel Choir",
+    "en": "The Rising Gospel Choir"
+   },
+   "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
+  },
+  "https://www.fassa.com/it/eventi/caccia-alle-tradizioni": {
+   "f": "2026-12-12",
+   "d": [
+    "2026-12-20"
+   ],
+   "times": {
+    "2026-12-20": "10:00"
+   },
+   "name": {
+    "it": "Caccia alle tradizioni",
+    "de": "Auf der Suche nach Traditionen",
+    "en": "A Hunt for Traditions"
+   },
+   "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   }
  }
 }

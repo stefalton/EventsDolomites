@@ -4462,5 +4462,48 @@
    "en": "https://www.merano-suedtirol.it/en/ultental-valley/mountain-holidays/skiing-winter-sports/cross-country-skiing.html"
   },
   "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/scena/info-service/events/events/rid-A8DAFE8020FA452DB8231F967CA04363-e-christmas-drinks-in-schenna.html": {
+  "f": "2026-12-12",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/events/rid-A8DAFE8020FA452DB8231F967CA04363-e-christmas-drinks-in-schenna.html",
+   "it": "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/eventi/rid-A8DAFE8020FA452DB8231F967CA04363-e-christmas-drinks-in-schenna.html",
+   "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/events/rid-A8DAFE8020FA452DB8231F967CA04363-e-christmas-drinks-in-schenna.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/scena/info-service/events/music-concerts/rid-ABC26F91EE514ED882BEF3CDAF8062DD-e-organ-matinee-with-agnes-schwienbacher-at-schenna-parish-church.html": {
+  "f": "2026-12-12",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/musik-konzerte/rid-ABC26F91EE514ED882BEF3CDAF8062DD-e-organ-matinee-with-agnes-schwienbacher-at-schenna-parish-church.html",
+   "it": "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/musica-concerti/rid-ABC26F91EE514ED882BEF3CDAF8062DD-e-organ-matinee-with-agnes-schwienbacher-at-schenna-parish-church.html",
+   "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/music-concerts/rid-ABC26F91EE514ED882BEF3CDAF8062DD-e-organ-matinee-with-agnes-schwienbacher-at-schenna-parish-church.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/il-lato-oscuro-dell-inverno": {
+  "f": "2026-12-12",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/otto-secoli-di-storie-da-non-dimenticare": {
+  "f": "2026-12-12",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/una-certa-idea-di-notte": {
+  "f": "2026-12-12",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/le-donaze-in-pista": {
+  "f": "2026-12-12",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/ciaspolata-tra-i-colori-e-le-luci-del-tramonto-e-del-crepuscolo": {
+  "f": "2026-12-12",
+  "alt": {},
+  "ok": false
  }
 }
