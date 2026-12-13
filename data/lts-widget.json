@@ -3465,5 +3465,21 @@
    "en": "https://www.alpinschule-dreizinnen.com/en/2023/05/04/new-programs-2023-24-are-online/"
   },
   "url": "https://www.alpinschule-dreizinnen.com/2024/04/04/neu-wochenprogramme-2024-25/"
+ },
+ "HOME:https://goldknopf.com/": {
+  "f": "2026-12-13",
+  "links": []
+ },
+ "HOME:https://www.teatro-bolzano.it/": {
+  "f": "2026-12-13",
+  "links": [
+   "https://www.teatro-bolzano.it/calendario"
+  ]
+ },
+ "https://www.teatro-bolzano.it/calendario": {
+  "f": "2026-12-13",
+  "w": false,
+  "alt": {},
+  "url": "https://www.teatro-bolzano.it/calendario"
  }
 }
