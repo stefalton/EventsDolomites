@@ -530,7 +530,7 @@
   "url": "https://www.bolzanodintorni.info/it/vacanza.html"
  },
  "https://www.bolzanosurroundings.info/en/holiday.html": {
-  "f": "2026-12-06",
+  "f": "2026-12-14",
   "w": false,
   "alt": {
    "en": "https://www.bolzanosurroundings.info/en/holiday.html"
@@ -3579,5 +3579,90 @@
    "it": "https://www.suedtirol-products.com/it/pages/eventi"
   },
   "url": "https://www.suedtirol-products.com/pages/veranstaltungen"
+ },
+ "HOME:https://sternendorf.it/": {
+  "f": "2026-12-14",
+  "links": [
+   "https://eggental.com/micropages-de/sternendorf/info_service/events"
+  ]
+ },
+ "https://eggental.com/micropages-de/sternendorf/info_service/events": {
+  "f": "2026-12-14",
+  "w": false,
+  "alt": {
+   "it": "https://eggental.com/micropages-it/astrovillaggio/info_service/eventi",
+   "en": "https://eggental.com/micropages-en/star-village/info-service/events"
+  },
+  "url": "https://eggental.com/micropages-de/sternendorf/info_service/events"
+ },
+ "HOME:https://astrovillaggio.it/": {
+  "f": "2026-12-14",
+  "links": [
+   "https://eggental.com/micropages-it/astrovillaggio/info_service/eventi"
+  ]
+ },
+ "https://eggental.com/micropages-it/astrovillaggio/info_service/eventi": {
+  "f": "2026-12-14",
+  "w": false,
+  "alt": {
+   "de": "https://eggental.com/micropages-de/sternendorf/info_service/events",
+   "en": "https://eggental.com/micropages-en/star-village/info-service/events"
+  },
+  "url": "https://eggental.com/micropages-it/astrovillaggio/info_service/eventi"
+ },
+ "https://www.bolzanosurroundings.info/en/events/experience.html": {
+  "f": "2026-12-14",
+  "w": true,
+  "alt": {
+   "en": "https://www.bolzanosurroundings.info/en/events/experience.html"
+  },
+  "url": "https://www.bolzanosurroundings.info/en/events/experience.html"
+ },
+ "HOME:https://www.alpsalpaca.info/": {
+  "f": "2026-12-14",
+  "links": [
+   "https://www.alpsalpaca.info/classic-events",
+   "https://www.alpsalpaca.info/events-vouchers"
+  ]
+ },
+ "https://www.alpsalpaca.info/classic-events": {
+  "f": "2026-12-14",
+  "w": false,
+  "alt": {
+   "en": "https://www.alpsalpaca.info/classic-events",
+   "de": "https://www.alpsalpaca.info/de/classic-events",
+   "it": "https://www.alpsalpaca.info/it/classic-events"
+  },
+  "url": "https://www.alpsalpaca.info/classic-events"
+ },
+ "https://www.alpsalpaca.info/events-vouchers": {
+  "f": "2026-12-14",
+  "w": false,
+  "alt": {
+   "en": "https://www.alpsalpaca.info/events-vouchers",
+   "de": "https://www.alpsalpaca.info/de/events-vouchers",
+   "it": "https://www.alpsalpaca.info/it/events-vouchers"
+  },
+  "url": "https://www.alpsalpaca.info/events-vouchers"
+ },
+ "HOME:https://www.gsieser.tal.com/": {
+  "f": "2026-12-14",
+  "links": []
+ },
+ "HOME:https://www.sportmals.net/": {
+  "f": "2026-12-14",
+  "links": [
+   "https://www.sportmals.net/veranstaltungen/"
+  ]
+ },
+ "https://www.sportmals.net/veranstaltungen/": {
+  "f": "2026-12-14",
+  "w": false,
+  "alt": {
+   "en": "https://www.sportmals.net/en/events-and-classes/",
+   "de": "https://www.sportmals.net/veranstaltungen/",
+   "it": "https://www.sportmals.net/it/corsi-e-appuntamenti/"
+  },
+  "url": "https://www.sportmals.net/veranstaltungen/"
  }
 }

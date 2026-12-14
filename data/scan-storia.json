@@ -52,16 +52,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-13",
-   "pagine": 18,
-   "trovate": 204,
-   "conCodice": 189,
+   "d": "2026-12-14",
+   "pagine": 17,
+   "trovate": 184,
+   "conCodice": 169,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 17,
+    "trovate": 184,
+    "conCodice": 169,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -357,25 +368,25 @@
   ],
   "ultima": {
    "d": "2026-12-14",
-   "pagine": 35,
-   "trovate": 43,
-   "conCodice": 29,
+   "pagine": 6,
+   "trovate": 19,
+   "conCodice": 8,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 4
+   "errori": 0
   },
   "storico": [
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 43,
-    "conCodice": 29,
+    "pagine": 6,
+    "trovate": 19,
+    "conCodice": 8,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 4
+    "errori": 0
    },
    {
     "d": "2026-12-13",
@@ -663,16 +674,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 35,
-   "trovate": 282,
-   "conCodice": 261,
+   "trovate": 275,
+   "conCodice": 254,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 275,
+    "conCodice": 254,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 1,
@@ -785,16 +807,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-13",
-   "pagine": 35,
-   "trovate": 147,
-   "conCodice": 147,
+   "d": "2026-12-14",
+   "pagine": 29,
+   "trovate": 131,
+   "conCodice": 131,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 29,
+    "trovate": 131,
+    "conCodice": 131,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -899,7 +932,7 @@
  "gossensass.org": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 29,
    "trovate": 19,
    "conCodice": 0,
@@ -909,6 +942,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 29,
+    "trovate": 19,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -1077,9 +1121,9 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 14,
-   "trovate": 11,
+   "trovate": 14,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -1087,6 +1131,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 14,
+    "trovate": 14,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -1192,6 +1247,20 @@
  "gsieser-tal.com": {
   "nuovi": [
    {
+    "d": "2026-12-14",
+    "id": "odh-DB8532F7",
+    "t": "Natale dei pastori a S. Martino/Val Casies con presepe vivente",
+    "u": "https://www.gsieser-tal.com/it/eventi/DB8532F73FDD4B099C8771D8436637A8-natale-dei-pastori-a-s-martino-val-casies-con-presepe-vivente.html?date=2026-12-24",
+    "quando": "2026-12-24"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "odh-2CD21C64",
+    "t": "Concerto benefico natalizio a Monguelfo",
+    "u": "https://www.gsieser-tal.com/it/eventi/2CD21C64A85D43EDA0BF1218E511759C-concerto-benefico-natalizio-a-monguelfo.html?date=2026-12-20",
+    "quando": "2026-12-20"
+   },
+   {
     "d": "2026-12-11",
     "id": "odh-769FBD74",
     "t": "Sci notturno presso lo Skilift Guggenberg a Tesido",
@@ -1207,16 +1276,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 35,
-   "trovate": 234,
-   "conCodice": 233,
+   "trovate": 228,
+   "conCodice": 227,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 2,
+    "pagine": 35,
+    "trovate": 228,
+    "conCodice": 227,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -1373,16 +1453,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-13",
-   "pagine": 13,
-   "trovate": 48,
-   "conCodice": 24,
+   "d": "2026-12-14",
+   "pagine": 11,
+   "trovate": 40,
+   "conCodice": 27,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 11,
+    "trovate": 40,
+    "conCodice": 27,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -1537,8 +1628,8 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-13",
-   "pagine": 22,
+   "d": "2026-12-14",
+   "pagine": 16,
    "trovate": 46,
    "conCodice": 35,
    "perTitolo": 0,
@@ -1547,6 +1638,17 @@
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 16,
+    "trovate": 46,
+    "conCodice": 35,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -1651,6 +1753,27 @@
  "bruneck.com": {
   "nuovi": [
    {
+    "d": "2026-12-14",
+    "id": "odh-69C3342F",
+    "t": "Trekking con gli alpaca",
+    "u": "https://www.bruneck.com/it/eventi/trekking-con-gli-alpaca_242100",
+    "quando": "2026-12-15"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "odh-2C2E7AEB",
+    "t": "Mostra - Arte + Gusto",
+    "u": "https://www.bruneck.com/it/eventi/mostra-arte-gusto_242544",
+    "quando": "2026-12-14"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "odh-F897EB4D",
+    "t": "500° anniversario della tradizionale \"Trinkstube\"",
+    "u": "https://www.bruneck.com/it/eventi/500-anniversario-della-tradizionale-trinkstube_226130",
+    "quando": "2026-12-16"
+   },
+   {
     "d": "2026-12-13",
     "id": "odh-04233287",
     "t": "Avvento a lume di candela - Vila di Sopra",
@@ -1736,16 +1859,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-13",
-   "pagine": 20,
+   "d": "2026-12-14",
+   "pagine": 18,
    "trovate": 21,
-   "conCodice": 20,
+   "conCodice": 21,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 3,
+    "pagine": 18,
+    "trovate": 21,
+    "conCodice": 21,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 2,
@@ -1850,16 +1984,27 @@
  "kiens.bz": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-13",
-   "pagine": 26,
+   "d": "2026-12-14",
+   "pagine": 21,
    "trovate": 0,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 2
+   "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 21,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -1964,7 +2109,7 @@
  "gitschberg-jochtal.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -1974,6 +2119,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -2114,7 +2270,7 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 22,
    "trovate": 7,
    "conCodice": 7,
@@ -2124,6 +2280,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 22,
+    "trovate": 7,
+    "conCodice": 7,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 1,
@@ -2194,6 +2361,55 @@
  },
  "merano-suedtirol.it": {
   "nuovi": [
+   {
+    "d": "2026-12-14",
+    "id": "odh-4D782AC2",
+    "t": "Mercatino di natale del laboratorio Val d'Ultimo",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4D782AC2E3B94929BB99C8C40366FA82-e-cristmas-market-by-the-workshop-ulten-valley.html",
+    "quando": "2026-12-16"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "odh-2460D7CC",
+    "t": "Sci alpinismo guidato",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-2460D7CC4EE348E79FF5F022875F3F3D-e-guided-ski-tour.html",
+    "quando": "2026-12-16"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "odh-47974FA7",
+    "t": "MARCO POLO E LE CITTÀ INVISIBILI",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-47974FA72B5342329E9A7AC76355121B-e-theatre-play-in-italian-marco-polo-e-le-citta-invisibili.html",
+    "quando": "2026-12-15"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "odh-B679E317",
+    "t": "Concerto d’Avvento della Scuola di Musica",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-B679E317F9694AD2A701E817008DCCA6-e-advent-concert-of-the-music-school.html",
+    "quando": "2026-12-16"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "odh-CE44937E",
+    "t": "Luis del Sudtirolo: Pfiati - Il tour d'addio",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-CE44937E87464BBD8AB739F26A2EA4F0-e-luis-from-south-tyrol-pfiati-the-farewell-tour.html",
+    "quando": "2026-12-16"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "odh-A62DA23D",
+    "t": "KAMIKAZE",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A62DA23DFD2B46D48881BAEA5346F57A-e-kamikaze-in-italian.html",
+    "quando": "2026-12-15"
+   },
+   {
+    "d": "2026-12-14",
+    "id": "odh-B10E9041",
+    "t": "Fiaccolata con guida a Scena",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-B10E90419E394B65A218172981534024-e-torchlight-procession.html",
+    "quando": "2026-12-28"
+   },
    {
     "d": "2026-12-13",
     "id": "odh-2EDBE36B",
@@ -2564,68 +2780,30 @@
     "t": "Arte & Artigianato nel castello Kallmünz",
     "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-EB02BDDF83EC432CA5019B376D66C6D8-e-handicraft-market-in-the-castle-kallmuenz.html",
     "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-09",
-    "id": "odh-A05ED6F3",
-    "t": "Fenomenologia dell'informazione nell'epoca attuale",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A05ED6F368D44E0C82EEB89FE7297B31-e-fenomenologia-dell-informazione-nell-epoca-attuale.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-09",
-    "id": "odh-4C0DA696",
-    "t": "Pantastic Events – il vernerdì presso lo Schwarzer Adler a Tesimo",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4C0DA696EE1C47DDBAF5ACD0231BB5B8-e-pantastic-events-on-fridays-at-the-schwarzer-adler-in-tisens.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-09",
-    "id": "odh-9ECA0F40",
-    "t": "Visita guidata nei vigneti della tenuta Großkemat",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-9ECA0F4010854B0FAFC78D5A406AEBCD-e-guided-tour-at-winery-grosskemat.html",
-    "quando": "2026-12-10"
-   },
-   {
-    "d": "2026-12-09",
-    "id": "odh-1F6830C0",
-    "t": "Mercato dei contadini",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1F6830C09D5F48D2947B1B88C2E70CB1-e-farmer-s-market.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-09",
-    "id": "odh-67849C5B",
-    "t": "Visita guidata - Dal latte al formaggio",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-67849C5B71774250AC363BC310761452-e-farm-tour-from-milk-to-cheese.html",
-    "quando": "2026-12-10"
-   },
-   {
-    "d": "2026-12-09",
-    "id": "odh-5B714D68",
-    "t": "Navetta al ponte sospeso Marterloch",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-5B714D682BA84ADB9BE9EA4CD3173866-e-shuttle-to-the-marterloch-suspension-bridge.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-08",
-    "id": "odh-686520F7",
-    "t": "Preiswatten",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-686520F7BA354227BAA98A4076CEAFF5-e-preiswatten.html",
-    "quando": "2026-12-08"
    }
   ],
   "ultima": {
-   "d": "2026-12-13",
-   "pagine": 28,
-   "trovate": 128,
-   "conCodice": 128,
+   "d": "2026-12-14",
+   "pagine": 31,
+   "trovate": 115,
+   "conCodice": 115,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 7,
+    "pagine": 31,
+    "trovate": 115,
+    "conCodice": 115,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 17,
@@ -2874,16 +3052,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 35,
-   "trovate": 91,
-   "conCodice": 64,
+   "trovate": 90,
+   "conCodice": 63,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 90,
+    "conCodice": 63,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 1,
@@ -2977,7 +3166,7 @@
  "suedtirols-sueden.info": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 35,
    "trovate": 50,
    "conCodice": 6,
@@ -2987,6 +3176,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 50,
+    "conCodice": 6,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -3080,7 +3280,7 @@
  "brixen.org": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 35,
    "trovate": 3,
    "conCodice": 0,
@@ -3090,6 +3290,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -3173,7 +3384,7 @@
  "ritten.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 35,
    "trovate": 23,
    "conCodice": 0,
@@ -3183,6 +3394,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 23,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -3265,7 +3487,7 @@
  "christmasvalley.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 33,
    "trovate": 66,
    "conCodice": 3,
@@ -3275,6 +3497,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 33,
+    "trovate": 66,
+    "conCodice": 3,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -3357,7 +3590,7 @@
  "odlesdolomites.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -3367,6 +3600,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -3449,7 +3693,7 @@
  "kloster-neustift.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 11,
    "trovate": 3,
    "conCodice": 0,
@@ -3459,6 +3703,17 @@
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 11,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -3541,7 +3796,7 @@
  "hcpustertal.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 8,
    "trovate": 0,
    "conCodice": 0,
@@ -3551,6 +3806,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 8,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": true,
+    "errori": 1
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -3633,7 +3899,7 @@
  "christbahnl.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 35,
    "trovate": 23,
    "conCodice": 0,
@@ -3643,6 +3909,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 23,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -3924,7 +4201,7 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-13",
+   "d": "2026-12-14",
    "pagine": 3,
    "trovate": 3,
    "conCodice": 0,
@@ -3934,6 +4211,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 3,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 0,
@@ -4715,16 +5003,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-13",
-   "pagine": 3,
-   "trovate": 23,
+   "d": "2026-12-14",
+   "pagine": 14,
+   "trovate": 72,
    "conCodice": 0,
-   "perTitolo": 1,
+   "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 0
+   "errori": 7
   },
   "storico": [
+   {
+    "d": "2026-12-14",
+    "collegatiOggi": 0,
+    "pagine": 14,
+    "trovate": 72,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 7
+   },
    {
     "d": "2026-12-13",
     "collegatiOggi": 1,
