@@ -5010,5 +5010,91 @@
    "en": "https://www.bruneck.com/en/events/alpaca-trekking_242100"
   },
   "ok": true
+ },
+ "https://www.gsieser-tal.com/it/eventi/1F72EFFCEA784BB1889C8366995F447A-stand-vin-brule-prenatalizio-a-tesido.html?date=2026-12-19": {
+  "f": "2026-12-15",
+  "alt": {
+   "de": "https://www.gsieser-tal.com/de/veranstaltungen/1F72EFFCEA784BB1889C8366995F447A-vorweihnachtliches-gluehweinstandl-in-taisten.html",
+   "it": "https://www.gsieser-tal.com/it/eventi/1F72EFFCEA784BB1889C8366995F447A-stand-vin-brule-prenatalizio-a-tesido.html",
+   "en": "https://www.gsieser-tal.com/en/events/1F72EFFCEA784BB1889C8366995F447A-pre-christmas-mulled-wine-stand-in-taisten.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4CFFED8BF77A42AA84924A5B3EF98CE2-e-dancing-afternoon.html": {
+  "f": "2026-12-15",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-4CFFED8BF77A42AA84924A5B3EF98CE2-e-dancing-afternoon.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-4CFFED8BF77A42AA84924A5B3EF98CE2-e-dancing-afternoon.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4CFFED8BF77A42AA84924A5B3EF98CE2-e-dancing-afternoon.html"
+  },
+  "ok": true
+ },
+ "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-27CA32BE2BFF450E83DF00AB810B33E3-pass-ospite-in-evidenza-visita-alla-distilleria.html": {
+  "f": "2026-12-15",
+  "alt": {
+   "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-27CA32BE2BFF450E83DF00AB810B33E3-pass-ospite-in-evidenza-visita-alla-distilleria.html",
+   "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-27CA32BE2BFF450E83DF00AB810B33E3-pass-ospite-in-evidenza-visita-alla-distilleria.html",
+   "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-27CA32BE2BFF450E83DF00AB810B33E3-pass-ospite-in-evidenza-visita-alla-distilleria.html"
+  },
+  "ok": true
+ },
+ "https://www.racines.info/it/attivita-nella-natura/eventi/rid-AC80F3671F9E4CC3A739D80B5429D3A2-e-early-bird-al-monte-cavallo.html": {
+  "f": "2026-12-15",
+  "alt": {
+   "it": "https://www.racines.info/it/attivita-nella-natura/eventi/rid-AC80F3671F9E4CC3A739D80B5429D3A2-e-early-bird-al-monte-cavallo.html"
+  },
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C2D5289B77F4485691DA26D1187FC336-e-film-in-italian-lee-miller.html": {
+  "f": "2026-12-15",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-C2D5289B77F4485691DA26D1187FC336-e-film-in-italian-lee-miller.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-C2D5289B77F4485691DA26D1187FC336-e-film-in-italian-lee-miller.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C2D5289B77F4485691DA26D1187FC336-e-film-in-italian-lee-miller.html"
+  },
+  "ok": true
+ },
+ "https://www.racines.info/it/attivita-nella-natura/eventi/rid-9B30EB9C02CF4DBCB756139E1E88EDDB-e-early-bird-al-monte-cavallo.html": {
+  "f": "2026-12-15",
+  "alt": {
+   "it": "https://www.racines.info/it/attivita-nella-natura/eventi/rid-9b30eb9c02cf4dbcb756139e1e88eddb-e-early-bird-al-monte-cavallo.html"
+  },
+  "ok": false
+ },
+ "https://www.antholzertal.com/it/eventi/coppa-del-mondo-di-biathlon-2027_62100": {
+  "f": "2026-12-15",
+  "alt": {
+   "de": "https://www.antholzertal.com/de/event/lavita-ibu-biathlon-weltcup-antholz-2027_62100",
+   "it": "https://www.antholzertal.com/it/eventi/la-vita-coppa-del-mondo-ibu-anterselva-2027_62100",
+   "en": "https://www.antholzertal.com/en/events/lavita-ibu-world-cup-biathlon-antholz-2027_62100"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-CD448E9967A444E5B9589A235B23E756-e-stadtfuehrung-bei-laternenschein.html": {
+  "f": "2026-12-15",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-CD448E9967A444E5B9589A235B23E756-e-stadtfuehrung-bei-laternenschein.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-CD448E9967A444E5B9589A235B23E756-e-stadtfuehrung-bei-laternenschein.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-CD448E9967A444E5B9589A235B23E756-e-stadtfuehrung-bei-laternenschein.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-D4DBDE42196440248CEDDF332CE6D8EE-e-concert-for-oncology-in-aid-of-airc.html": {
+  "f": "2026-12-15",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-D4DBDE42196440248CEDDF332CE6D8EE-e-concert-for-oncology-in-aid-of-airc.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-D4DBDE42196440248CEDDF332CE6D8EE-e-concert-for-oncology-in-aid-of-airc.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-D4DBDE42196440248CEDDF332CE6D8EE-e-concert-for-oncology-in-aid-of-airc.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-EF2D6B1B0570432E924656CEF0EA8585-e-guided-snowshoe-hike-hinterpasseier.html": {
+  "f": "2026-12-15",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-EF2D6B1B0570432E924656CEF0EA8585-e-guided-snowshoe-hike-hinterpasseier.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-EF2D6B1B0570432E924656CEF0EA8585-e-guided-snowshoe-hike-hinterpasseier.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-EF2D6B1B0570432E924656CEF0EA8585-e-guided-snowshoe-hike-hinterpasseier.html"
+  },
+  "ok": true
  }
 }

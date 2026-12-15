@@ -2,6 +2,13 @@
  "ahrntal.com": {
   "nuovi": [
    {
+    "d": "2026-12-15",
+    "id": "odh-27CA32BE",
+    "t": "PASS OSPITE IN EVIDENZA | Visita alla distilleria",
+    "u": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-27CA32BE2BFF450E83DF00AB810B33E3-pass-ospite-in-evidenza-visita-alla-distilleria.html",
+    "quando": "2027-01-07"
+   },
+   {
     "d": "2026-12-11",
     "id": "odh-D7AC0158",
     "t": "Musica dal vivo presso \"Genussalm\"",
@@ -52,16 +59,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-14",
-   "pagine": 17,
-   "trovate": 184,
-   "conCodice": 169,
+   "d": "2026-12-15",
+   "pagine": 16,
+   "trovate": 187,
+   "conCodice": 172,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 1,
+    "pagine": 16,
+    "trovate": 187,
+    "conCodice": 172,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -192,7 +210,7 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-14",
+   "d": "2026-12-15",
    "pagine": 35,
    "trovate": 97,
    "conCodice": 97,
@@ -202,6 +220,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 97,
+    "conCodice": 97,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -367,16 +396,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-14",
-   "pagine": 6,
-   "trovate": 19,
-   "conCodice": 8,
+   "d": "2026-12-15",
+   "pagine": 35,
+   "trovate": 43,
+   "conCodice": 29,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 0
+   "errori": 4
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 43,
+    "conCodice": 29,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 4
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -492,16 +532,27 @@
  "klausen.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-14",
-   "pagine": 33,
-   "trovate": 17,
+   "d": "2026-12-15",
+   "pagine": 35,
+   "trovate": 18,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 2
+   "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 18,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -674,16 +725,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-14",
-   "pagine": 35,
-   "trovate": 275,
-   "conCodice": 254,
+   "d": "2026-12-15",
+   "pagine": 30,
+   "trovate": 227,
+   "conCodice": 206,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 30,
+    "trovate": 227,
+    "conCodice": 206,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -799,6 +861,20 @@
  "ratschings.info": {
   "nuovi": [
    {
+    "d": "2026-12-15",
+    "id": "odh-9B30EB9C",
+    "t": "EARLY BIRD al Monte Cavallo",
+    "u": "https://www.racines.info/it/attivita-nella-natura/eventi/rid-9B30EB9C02CF4DBCB756139E1E88EDDB-e-early-bird-al-monte-cavallo.html",
+    "quando": "2027-01-01"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "odh-AC80F367",
+    "t": "EARLY BIRD al Monte Cavallo",
+    "u": "https://www.racines.info/it/attivita-nella-natura/eventi/rid-AC80F3671F9E4CC3A739D80B5429D3A2-e-early-bird-al-monte-cavallo.html",
+    "quando": "2027-01-01"
+   },
+   {
     "d": "2026-12-04",
     "id": "odh-342A351D",
     "t": "Presentazione del libro: \"Cime e pionieri: storia dei padri fondatori\"",
@@ -807,16 +883,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-14",
-   "pagine": 29,
-   "trovate": 131,
-   "conCodice": 131,
+   "d": "2026-12-15",
+   "pagine": 32,
+   "trovate": 137,
+   "conCodice": 137,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 2,
+    "pagine": 32,
+    "trovate": 137,
+    "conCodice": 137,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -932,7 +1019,7 @@
  "gossensass.org": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-14",
+   "d": "2026-12-15",
    "pagine": 29,
    "trovate": 19,
    "conCodice": 0,
@@ -942,6 +1029,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 29,
+    "trovate": 19,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -1121,9 +1219,9 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-14",
-   "pagine": 14,
-   "trovate": 14,
+   "d": "2026-12-15",
+   "pagine": 12,
+   "trovate": 15,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -1131,6 +1229,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 12,
+    "trovate": 15,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -1247,6 +1356,13 @@
  "gsieser-tal.com": {
   "nuovi": [
    {
+    "d": "2026-12-15",
+    "id": "odh-1F72EFFC",
+    "t": "Stand vin brulé prenatalizio a Tesido",
+    "u": "https://www.gsieser-tal.com/it/eventi/1F72EFFCEA784BB1889C8366995F447A-stand-vin-brule-prenatalizio-a-tesido.html?date=2026-12-19",
+    "quando": "2026-12-19"
+   },
+   {
     "d": "2026-12-14",
     "id": "odh-DB8532F7",
     "t": "Natale dei pastori a S. Martino/Val Casies con presepe vivente",
@@ -1276,16 +1392,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-14",
+   "d": "2026-12-15",
    "pagine": 35,
-   "trovate": 228,
-   "conCodice": 227,
+   "trovate": 232,
+   "conCodice": 231,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 1,
+    "pagine": 35,
+    "trovate": 232,
+    "conCodice": 231,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 2,
@@ -1453,16 +1580,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-14",
-   "pagine": 11,
-   "trovate": 40,
-   "conCodice": 27,
+   "d": "2026-12-15",
+   "pagine": 12,
+   "trovate": 50,
+   "conCodice": 33,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 12,
+    "trovate": 50,
+    "conCodice": 33,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -1578,6 +1716,13 @@
  "antholzertal.com": {
   "nuovi": [
    {
+    "d": "2026-12-15",
+    "id": "odh-8A728F9D",
+    "t": "La Vita COPPA DEL MONDO IBU ANTERSELVA 2027",
+    "u": "https://www.antholzertal.com/it/eventi/coppa-del-mondo-di-biathlon-2027_62100",
+    "quando": "2027-01-14"
+   },
+   {
     "d": "2026-12-11",
     "id": "odh-EC73E713",
     "t": "Banchetto del vin brulé",
@@ -1628,16 +1773,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-14",
-   "pagine": 16,
-   "trovate": 46,
-   "conCodice": 35,
+   "d": "2026-12-15",
+   "pagine": 17,
+   "trovate": 43,
+   "conCodice": 32,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 1,
+    "pagine": 17,
+    "trovate": 43,
+    "conCodice": 32,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -1859,16 +2015,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-14",
-   "pagine": 18,
-   "trovate": 21,
-   "conCodice": 21,
+   "d": "2026-12-15",
+   "pagine": 22,
+   "trovate": 19,
+   "conCodice": 18,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 22,
+    "trovate": 19,
+    "conCodice": 18,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 3,
@@ -1984,8 +2151,8 @@
  "kiens.bz": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-14",
-   "pagine": 21,
+   "d": "2026-12-15",
+   "pagine": 22,
    "trovate": 0,
    "conCodice": 0,
    "perTitolo": 0,
@@ -1994,6 +2161,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 22,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -2109,7 +2287,7 @@
  "gitschberg-jochtal.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-14",
+   "d": "2026-12-15",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -2119,6 +2297,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -2361,6 +2550,41 @@
  },
  "merano-suedtirol.it": {
   "nuovi": [
+   {
+    "d": "2026-12-15",
+    "id": "odh-EF2D6B1B",
+    "t": "Escursione con le ciaspole guidata · Alta Val Passiria",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-EF2D6B1B0570432E924656CEF0EA8585-e-guided-snowshoe-hike-hinterpasseier.html",
+    "quando": "2026-12-17"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "odh-D4DBDE42",
+    "t": "Concert for Oncology a favore di AIRC",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-D4DBDE42196440248CEDDF332CE6D8EE-e-concert-for-oncology-in-aid-of-airc.html",
+    "quando": "2027-01-05"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "odh-CD448E99",
+    "t": "Stadtführung bei Laternenschein",
+    "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-CD448E9967A444E5B9589A235B23E756-e-stadtfuehrung-bei-laternenschein.html",
+    "quando": "2026-12-23"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "odh-C2D5289B",
+    "t": "Film: Lee Miller",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C2D5289B77F4485691DA26D1187FC336-e-film-in-italian-lee-miller.html",
+    "quando": "2026-12-16"
+   },
+   {
+    "d": "2026-12-15",
+    "id": "odh-4CFFED8B",
+    "t": "Pomeriggio di danza",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4CFFED8BF77A42AA84924A5B3EF98CE2-e-dancing-afternoon.html",
+    "quando": "2026-12-17"
+   },
    {
     "d": "2026-12-14",
     "id": "odh-4D782AC2",
@@ -2745,54 +2969,30 @@
     "t": "Grande mercato settimanale di Merano",
     "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-219CAA00C96A44ED960CD39B1997B45E-e-large-friday-market-in-merano.html",
     "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-09",
-    "id": "odh-A2B8207F",
-    "t": "in lingua tedesca: \"In 80 Tagen um die Welt\"",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A2B8207FF839441A8CAE3357E2052668-e-in-german-language-in-80-tagen-um-die-welt.html",
-    "quando": "2026-12-10"
-   },
-   {
-    "d": "2026-12-09",
-    "id": "odh-85215F89",
-    "t": "Autumn in Merano",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-85215F895B994FD6A11195DDDC868C62-e-autumn-in-merano.html",
-    "quando": "2026-12-10"
-   },
-   {
-    "d": "2026-12-09",
-    "id": "odh-EC6FC92F",
-    "t": "Kreativ Ensemble in \"Splendide Emozioni\"",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-EC6FC92F007448679F25A85B144BB6BF-e-kreativ-ensemble-in-splendide-emozioni.html",
-    "quando": "2026-12-30"
-   },
-   {
-    "d": "2026-12-09",
-    "id": "odh-205C17A5",
-    "t": "Film: Memory Box",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-205C17A5076E4089B7421461C302D2A1-e-film-in-italian-memory-box.html",
-    "quando": "2026-12-09"
-   },
-   {
-    "d": "2026-12-09",
-    "id": "odh-EB02BDDF",
-    "t": "Arte & Artigianato nel castello Kallmünz",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-EB02BDDF83EC432CA5019B376D66C6D8-e-handicraft-market-in-the-castle-kallmuenz.html",
-    "quando": "2026-12-11"
    }
   ],
   "ultima": {
-   "d": "2026-12-14",
-   "pagine": 31,
-   "trovate": 115,
-   "conCodice": 115,
+   "d": "2026-12-15",
+   "pagine": 27,
+   "trovate": 104,
+   "conCodice": 104,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 3
+   "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 5,
+    "pagine": 27,
+    "trovate": 104,
+    "conCodice": 104,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 7,
@@ -3052,16 +3252,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-14",
+   "d": "2026-12-15",
    "pagine": 35,
-   "trovate": 90,
-   "conCodice": 63,
+   "trovate": 92,
+   "conCodice": 65,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 92,
+    "conCodice": 65,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -3166,7 +3377,7 @@
  "suedtirols-sueden.info": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-14",
+   "d": "2026-12-15",
    "pagine": 35,
    "trovate": 50,
    "conCodice": 6,
@@ -3176,6 +3387,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 50,
+    "conCodice": 6,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -3280,7 +3502,7 @@
  "brixen.org": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-14",
+   "d": "2026-12-15",
    "pagine": 35,
    "trovate": 3,
    "conCodice": 0,
@@ -3290,6 +3512,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -3384,7 +3617,7 @@
  "ritten.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-14",
+   "d": "2026-12-15",
    "pagine": 35,
    "trovate": 23,
    "conCodice": 0,
@@ -3394,6 +3627,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 23,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -3487,7 +3731,7 @@
  "christmasvalley.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-14",
+   "d": "2026-12-15",
    "pagine": 33,
    "trovate": 66,
    "conCodice": 3,
@@ -3497,6 +3741,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 33,
+    "trovate": 66,
+    "conCodice": 3,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -3590,7 +3845,7 @@
  "odlesdolomites.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-14",
+   "d": "2026-12-15",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -3600,6 +3855,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,
@@ -3693,16 +3959,27 @@
  "kloster-neustift.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-14",
-   "pagine": 11,
+   "d": "2026-12-15",
+   "pagine": 10,
    "trovate": 3,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 2
+   "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-15",
+    "collegatiOggi": 0,
+    "pagine": 10,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-14",
     "collegatiOggi": 0,

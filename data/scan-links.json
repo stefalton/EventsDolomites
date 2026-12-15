@@ -1538,7 +1538,9 @@
   },
   "8A728F9D156E4E52ADE74E5F56956300": {
    "loc": {
-    "it": "https://www.antholzertal.com/it/eventi/coppa-del-mondo-di-biathlon-2027_62100"
+    "it": "https://www.antholzertal.com/it/eventi/coppa-del-mondo-di-biathlon-2027_62100",
+    "de": "https://www.antholzertal.com/de/event/lavita-ibu-biathlon-weltcup-antholz-2027_62100",
+    "en": "https://www.antholzertal.com/en/events/lavita-ibu-world-cup-biathlon-antholz-2027_62100"
    },
    "site": "antholzertal.com"
   },
@@ -4283,6 +4285,110 @@
     "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-B10E90419E394B65A218172981534024-e-torchlight-procession.html"
    },
    "site": "merano-suedtirol.it"
+  },
+  "94E94890937845569FF1FA4C0A9F0285": {
+   "loc": {
+    "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/94E94890937845569FF1FA4C0A9F0285-pilates-wine.html?date=2027-01-15"
+   },
+   "site": "sterzing.com"
+  },
+  "9B30EB9C02CF4DBCB756139E1E88EDDB": {
+   "loc": {
+    "it": "https://www.racines.info/it/attivita-nella-natura/eventi/rid-9B30EB9C02CF4DBCB756139E1E88EDDB-e-early-bird-al-monte-cavallo.html"
+   },
+   "site": "ratschings.info"
+  },
+  "AC80F3671F9E4CC3A739D80B5429D3A2": {
+   "loc": {
+    "it": "https://www.racines.info/it/attivita-nella-natura/eventi/rid-AC80F3671F9E4CC3A739D80B5429D3A2-e-early-bird-al-monte-cavallo.html"
+   },
+   "site": "ratschings.info"
+  },
+  "1F72EFFCEA784BB1889C8366995F447A": {
+   "loc": {
+    "it": "https://www.gsieser-tal.com/it/eventi/1F72EFFCEA784BB1889C8366995F447A-stand-vin-brule-prenatalizio-a-tesido.html?date=2026-12-19",
+    "de": "https://www.gsieser-tal.com/de/veranstaltungen/1F72EFFCEA784BB1889C8366995F447A-vorweihnachtliches-gluehweinstandl-in-taisten.html",
+    "en": "https://www.gsieser-tal.com/en/events/1F72EFFCEA784BB1889C8366995F447A-pre-christmas-mulled-wine-stand-in-taisten.html"
+   },
+   "site": "gsieser-tal.com"
+  },
+  "B0E0418FDFEE449DBECEDBDDB48273F2": {
+   "loc": {
+    "it": "https://www.olang.com/it/eventi/esperienza-al-maso-pittola-suini-qualit-biologica-e-vita-contadina_199392"
+   },
+   "site": "olang.com"
+  },
+  "899B19AC98BD41858C0A9BC1B7F545D0": {
+   "loc": {
+    "it": "https://www.olang.com/it/eventi/concerto-di-natale-della-banda-musicale-peter-sigmair_242765"
+   },
+   "site": "olang.com"
+  },
+  "40806F3F34934D4E9F7B7C6C93E6E868": {
+   "loc": {
+    "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-40806F3F34934D4E9F7B7C6C93E6E868-guest-pass-highlight-la-cucina-scaldacuore-di-tina-marcelli-sapori-d-inverno.html"
+   },
+   "site": "ahrntal.com"
+  },
+  "27CA32BE2BFF450E83DF00AB810B33E3": {
+   "loc": {
+    "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-27CA32BE2BFF450E83DF00AB810B33E3-pass-ospite-in-evidenza-visita-alla-distilleria.html",
+    "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-27CA32BE2BFF450E83DF00AB810B33E3-pass-ospite-in-evidenza-visita-alla-distilleria.html",
+    "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-27CA32BE2BFF450E83DF00AB810B33E3-pass-ospite-in-evidenza-visita-alla-distilleria.html"
+   },
+   "site": "ahrntal.com"
+  },
+  "C610FB3E17AB4F9B8B3F53CB1AC82485": {
+   "loc": {
+    "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-C610FB3E17AB4F9B8B3F53CB1AC82485-guest-pass-highlight-animali-selvatici-in-inverno.html"
+   },
+   "site": "ahrntal.com"
+  },
+  "B0634C0BEE094618ABC9477D7EBBC9F0": {
+   "loc": {
+    "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-B0634C0BEE094618ABC9477D7EBBC9F0-guest-pass-highlight-il-cielo-notturno-stelle-luna-e-tanto-altro.html"
+   },
+   "site": "ahrntal.com"
+  },
+  "C2D5289B77F4485691DA26D1187FC336": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C2D5289B77F4485691DA26D1187FC336-e-film-in-italian-lee-miller.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-C2D5289B77F4485691DA26D1187FC336-e-film-in-italian-lee-miller.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-C2D5289B77F4485691DA26D1187FC336-e-film-in-italian-lee-miller.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "EF2D6B1B0570432E924656CEF0EA8585": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-EF2D6B1B0570432E924656CEF0EA8585-e-guided-snowshoe-hike-hinterpasseier.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-EF2D6B1B0570432E924656CEF0EA8585-e-guided-snowshoe-hike-hinterpasseier.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-EF2D6B1B0570432E924656CEF0EA8585-e-guided-snowshoe-hike-hinterpasseier.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "4CFFED8BF77A42AA84924A5B3EF98CE2": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4CFFED8BF77A42AA84924A5B3EF98CE2-e-dancing-afternoon.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-4CFFED8BF77A42AA84924A5B3EF98CE2-e-dancing-afternoon.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-4CFFED8BF77A42AA84924A5B3EF98CE2-e-dancing-afternoon.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "D4DBDE42196440248CEDDF332CE6D8EE": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-D4DBDE42196440248CEDDF332CE6D8EE-e-concert-for-oncology-in-aid-of-airc.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-D4DBDE42196440248CEDDF332CE6D8EE-e-concert-for-oncology-in-aid-of-airc.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-D4DBDE42196440248CEDDF332CE6D8EE-e-concert-for-oncology-in-aid-of-airc.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "CD448E9967A444E5B9589A235B23E756": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-CD448E9967A444E5B9589A235B23E756-e-stadtfuehrung-bei-laternenschein.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-CD448E9967A444E5B9589A235B23E756-e-stadtfuehrung-bei-laternenschein.html",
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-CD448E9967A444E5B9589A235B23E756-e-stadtfuehrung-bei-laternenschein.html"
+   },
+   "site": "merano-suedtirol.it"
   }
  },
  "odh-EC82D387": {
@@ -4294,29 +4400,29 @@
   "d": "2026-12-04"
  },
  "_ultimaScansione": {
-  "natalealana.it": "2026-12-14",
-  "dreizinnen.com": "2026-12-14",
-  "klausen.it": "2026-12-14",
-  "sterzing.com": "2026-12-14",
-  "ratschings.info": "2026-12-14",
-  "gossensass.org": "2026-12-14",
-  "caldaro.info": "2026-12-14",
-  "gsieser-tal.com": "2026-12-14",
+  "natalealana.it": "2026-12-15",
+  "dreizinnen.com": "2026-12-15",
+  "klausen.it": "2026-12-15",
+  "sterzing.com": "2026-12-15",
+  "ratschings.info": "2026-12-15",
+  "gossensass.org": "2026-12-15",
+  "caldaro.info": "2026-12-15",
+  "gsieser-tal.com": "2026-12-15",
   "kastelruth.com": "2026-12-05",
-  "olang.com": "2026-12-14",
-  "antholzertal.com": "2026-12-14",
-  "bruneck.com": "2026-12-14",
-  "kiens.bz": "2026-12-14",
-  "ahrntal.com": "2026-12-14",
-  "gitschberg-jochtal.com": "2026-12-14",
-  "merano-suedtirol.it": "2026-12-14",
-  "suedtirols-sueden.info": "2026-12-14",
-  "lanaregion.it": "2026-12-14",
-  "brixen.org": "2026-12-14",
-  "ritten.com": "2026-12-14",
-  "christmasvalley.it": "2026-12-14",
-  "odlesdolomites.com": "2026-12-14",
-  "kloster-neustift.it": "2026-12-14",
+  "olang.com": "2026-12-15",
+  "antholzertal.com": "2026-12-15",
+  "bruneck.com": "2026-12-15",
+  "kiens.bz": "2026-12-15",
+  "ahrntal.com": "2026-12-15",
+  "gitschberg-jochtal.com": "2026-12-15",
+  "merano-suedtirol.it": "2026-12-15",
+  "suedtirols-sueden.info": "2026-12-15",
+  "lanaregion.it": "2026-12-15",
+  "brixen.org": "2026-12-15",
+  "ritten.com": "2026-12-15",
+  "christmasvalley.it": "2026-12-15",
+  "odlesdolomites.com": "2026-12-15",
+  "kloster-neustift.it": "2026-12-15",
   "hcpustertal.com": "2026-12-14",
   "christbahnl.it": "2026-12-14",
   "sanvigilio.com": "2026-12-14",
