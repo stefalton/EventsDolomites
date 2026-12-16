@@ -755,19 +755,19 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/concerto-itinerante-della-lake-funk-street-band": {
-   "f": "2026-12-05",
+   "f": "2026-12-16",
    "d": [
-    "2026-12-07"
+    "2026-12-30"
    ],
    "times": {
-    "2026-12-07": "17:00"
+    "2026-12-30": "17:00"
    },
    "name": {
     "it": "Concerto itinerante della Lake Funk Street Band",
     "de": "Wanderkonzert der Lake Funk Street Band",
     "en": "Roaming concert with the Lake Funk Street Band"
    },
-   "luogo": "Moena"
+   "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/l-aquila-regina-dei-cieli": {
    "f": "2026-12-14",
@@ -843,19 +843,19 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/piu-pericoloso-1": {
-   "f": "2026-12-05",
+   "f": "2026-12-16",
    "d": [
-    "2026-12-05"
+    "2026-12-20"
    ],
    "times": {
-    "2026-12-05": "17:00"
+    "2026-12-20": "16:30"
    },
    "name": {
     "it": "Più Pericoloso!",
     "de": "Più Pericoloso!",
     "en": "Più Pericoloso!"
    },
-   "luogo": "Campitello di Fassa"
+   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/trilly-e-la-magia-del-natale": {
    "f": "2026-12-14",
@@ -947,22 +947,22 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/concerto-itinerante-della-lake-funk-street-band-1": {
-   "f": "2026-12-05",
+   "f": "2026-12-16",
    "d": [
-    "2026-12-30"
+    "2026-12-26"
    ],
    "times": {
-    "2026-12-30": "17:00"
+    "2026-12-26": "17:30"
    },
    "name": {
     "it": "Concerto itinerante della Lake Funk Street Band",
     "de": "Wanderkonzert der Lake Funk Street Band",
     "en": "Roaming concert with the Lake Funk Street Band"
    },
-   "luogo": "Campitello di Fassa"
+   "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/musica-in-movimento-con-banda-storta-1": {
-   "f": "2026-12-06",
+   "f": "2026-12-16",
    "d": [
     "2027-01-02"
    ],
@@ -977,12 +977,12 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/armonie-di-cornamuse-1": {
-   "f": "2026-12-06",
+   "f": "2026-12-16",
    "d": [
-    "2026-12-07"
+    "2026-12-19"
    ],
    "times": {
-    "2026-12-07": "17:00"
+    "2026-12-19": "17:00"
    },
    "name": {
     "it": "Armonie di cornamuse",
@@ -992,12 +992,12 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/tra-note-e-magia": {
-   "f": "2026-12-06",
+   "f": "2026-12-16",
    "d": [
-    "2026-12-07"
+    "2026-12-23"
    ],
    "times": {
-    "2026-12-07": "17:30"
+    "2026-12-23": "17:30"
    },
    "name": {
     "it": "Tra note e magia",
@@ -1007,7 +1007,7 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/i-musici-pastori-trio-1": {
-   "f": "2026-12-06",
+   "f": "2026-12-16",
    "d": [
     "2026-12-19"
    ],
@@ -1022,7 +1022,7 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/gospel-voices-family": {
-   "f": "2026-12-06",
+   "f": "2026-12-16",
    "d": [
     "2026-12-30"
    ],
@@ -1037,7 +1037,7 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/a-due-voci": {
-   "f": "2026-12-06",
+   "f": "2026-12-16",
    "d": [
     "2026-12-24"
    ],
@@ -1052,7 +1052,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/quattroquarti": {
-   "f": "2026-12-06",
+   "f": "2026-12-16",
    "d": [
     "2026-12-22"
    ],
@@ -1067,7 +1067,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/concerto-della-corale-santi-pietro-e-paolo-di-soraga": {
-   "f": "2026-12-06",
+   "f": "2026-12-16",
    "d": [
     "2026-12-27"
    ],
@@ -1125,6 +1125,136 @@
     "en": "A Hunt for Traditions"
    },
    "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
+  },
+  "https://www.fassa.com/it/eventi/aspettando-natale-una-storia-alla-volta": {
+   "f": "2026-12-16",
+   "d": [
+    "2026-12-19"
+   ],
+   "times": {
+    "2026-12-19": "10:00"
+   },
+   "name": {
+    "it": "Aspettando Natale... una storia alla volta"
+   },
+   "luogo": "Moena"
+  },
+  "https://www.fassa.com/it/eventi/mercatino-sociale-di-natale": {
+   "f": "2026-12-16",
+   "d": [
+    "2026-12-16"
+   ],
+   "times": {
+    "2026-12-16": "09:30"
+   },
+   "name": {
+    "it": "Mercatino sociale di Natale"
+   },
+   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
+  },
+  "https://www.fassa.com/it/eventi/burraco-che-passione": {
+   "f": "2026-12-16",
+   "d": [
+    "2026-12-16"
+   ],
+   "times": {
+    "2026-12-16": "20:00"
+   },
+   "name": {
+    "it": "Burraco, che passione!"
+   },
+   "luogo": "Moena"
+  },
+  "https://www.fassa.com/it/eventi/lanterne-d-inverno": {
+   "f": "2026-12-16",
+   "d": [
+    "2026-12-30"
+   ],
+   "times": {
+    "2026-12-30": "16:30"
+   },
+   "name": {
+    "it": "Lanterne d'inverno",
+    "de": "Lanterne d'inverno",
+    "en": "Lanterne d'inverno"
+   },
+   "luogo": "Moena"
+  },
+  "https://www.fassa.com/it/eventi/jukebox-super-hits": {
+   "f": "2026-12-16",
+   "d": [
+    "2026-12-22"
+   ],
+   "times": {
+    "2026-12-22": "20:00"
+   },
+   "name": {
+    "it": "Jukebox Super Hits",
+    "de": "Jukebox Super Hits",
+    "en": "Jukebox Super Hits"
+   },
+   "luogo": "Canazei (Alba - Penia)"
+  },
+  "https://www.fassa.com/it/eventi/nadel-n-viac-e-na-contia": {
+   "f": "2026-12-16",
+   "d": [
+    "2008-11-22",
+    "2026-12-23"
+   ],
+   "times": {
+    "2026-12-23": "20:45"
+   },
+   "name": {
+    "it": "Nadèl, n viac e na contìa",
+    "de": "Nadèl, n viac e na contìa",
+    "en": "Nadèl, n viac e na contìa"
+   },
+   "luogo": "Canazei (Alba - Penia)"
+  },
+  "https://www.fassa.com/it/eventi/piu-pericoloso-2": {
+   "f": "2026-12-16",
+   "d": [
+    "2026-12-22"
+   ],
+   "times": {
+    "2026-12-22": "17:30"
+   },
+   "name": {
+    "it": "Più Pericoloso!",
+    "de": "Più Pericoloso!",
+    "en": "Più Pericoloso!"
+   },
+   "luogo": "Canazei (Alba - Penia)"
+  },
+  "https://www.fassa.com/it/eventi/l-cucarel": {
+   "f": "2026-12-16",
+   "d": [
+    "2026-12-18"
+   ],
+   "times": {
+    "2026-12-18": "20:45"
+   },
+   "name": {
+    "it": "L Cucarel",
+    "de": "L Cucarel",
+    "en": "L Cucarel"
+   },
+   "luogo": "Canazei (Alba - Penia)"
+  },
+  "https://www.fassa.com/it/eventi/quattroquarti-1": {
+   "f": "2026-12-16",
+   "d": [
+    "2027-01-05"
+   ],
+   "times": {
+    "2027-01-05": "17:30"
+   },
+   "name": {
+    "it": "Quattroquarti",
+    "de": "Quattroquarti",
+    "en": "Quattroquarti"
+   },
+   "luogo": "Canazei (Alba - Penia)"
   }
  }
 }
