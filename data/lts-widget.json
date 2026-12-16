@@ -3275,11 +3275,11 @@
   "links": []
  },
  "HOME:https://www.paolina-huette.com/": {
-  "f": "2026-12-08",
+  "f": "2026-12-16",
   "links": []
  },
  "https://www.paolina-huette.com/paol2021/index.php/it/": {
-  "f": "2026-12-08",
+  "f": "2026-12-16",
   "w": false,
   "alt": {
    "it": "https://www.paolina-huette.com/paol/index.php/it/",
@@ -3289,7 +3289,7 @@
   "url": "https://www.paolina-huette.com/paol/index.php/de/"
  },
  "https://www.paolina-huette.com/paol2021/index.php/en/": {
-  "f": "2026-12-08",
+  "f": "2026-12-16",
   "w": false,
   "alt": {
    "it": "https://www.paolina-huette.com/paol/index.php/it/",
@@ -3776,5 +3776,47 @@
    "en": "https://www.sterzing.com/en/events/top-events/lantern-partys.html"
   },
   "url": "https://www.sterzing.com/de/events/highlight-events/sterzinger-laternenpartys.html"
+ },
+ "HOME:https://www.asvlatsch.com/": {
+  "f": "2026-12-16",
+  "links": [
+   "https://www.asvlatsch.com/de/sektionen/fussball/spielkalender/"
+  ]
+ },
+ "https://www.asvlatsch.com/de/sektionen/rodeln/sektionsleitung/": {
+  "f": "2026-12-16",
+  "w": false,
+  "alt": {},
+  "url": "https://www.asvlatsch.com/de/sektionen/rodeln/sektionsleitung/"
+ },
+ "https://www.asvlatsch.com/de/sektionen/fussball/spielkalender/": {
+  "f": "2026-12-16",
+  "w": false,
+  "alt": {},
+  "url": "https://www.asvlatsch.com/de/sektionen/fussball/spielkalender/"
+ },
+ "HOME:https://racines.info/": {
+  "f": "2026-12-16",
+  "links": [
+   "https://www.racines.info/it/attivita-nella-natura/eventi.html",
+   "https://www.racines.info/it/attivita-nella-natura/programma-settimanale-guidato.html",
+   "https://www.racines.info/it/famiglia/programma-per-famiglie.html"
+  ]
+ },
+ "https://www.racines.info/it/attivita-nella-natura/programma-settimanale-guidato.html": {
+  "f": "2026-12-16",
+  "w": false,
+  "alt": {
+   "it": "https://www.racines.info/it/attivita-nella-natura/programma-settimanale-guidato.html"
+  },
+  "url": "https://www.racines.info/it/attivita-nella-natura/programma-settimanale-guidato.html"
+ },
+ "https://www.racines.info/it/famiglia/programma-per-famiglie.html": {
+  "f": "2026-12-16",
+  "w": false,
+  "alt": {
+   "it": "https://www.racines.info/it/famiglia/programma-per-famiglie.html"
+  },
+  "url": "https://www.racines.info/it/famiglia/programma-per-famiglie.html"
  }
 }
