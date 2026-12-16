@@ -131,6 +131,7 @@ export async function fetchTrentino({ from, to, placesCache, log, timeLeft }) {
           ...(it.cost_notes || it.is_accessible_for_free ? { price: { it: it.is_accessible_for_free ? "Ingresso libero" + (it.cost_notes ? " – " + paras(it.cost_notes).join(" ") : "") : paras(it.cost_notes).join(" ") } } : {}),
           ...(addr || place ? { info: { it: { name: place || undefined, addr: addr || undefined } } } : {}),
           when, fonte: `Comune di ${comune} – open data`,
+          _imgRefs: (Array.isArray(it.image) ? it.image : []).slice().sort((a, b) => (a.priority || 9) - (b.priority || 9)).map(x => x?.uri).filter(Boolean).slice(0, 3),
         });
         kept++;
       }

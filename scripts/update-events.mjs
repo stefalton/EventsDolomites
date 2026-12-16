@@ -381,6 +381,38 @@ async function main() {
     }
     // gli eventi trentini presi prima dai siti turistici (scansione AI) che ora arrivano dal Comune non si ripetono
     for (let i = extra.length - 1; i >= 0; i--) if (tnKeys.has(keyOf(extra[i]))) extra.splice(i, 1);
+    // immagini dei Comuni: solo quelle con licenza aperta (CC0 / CC BY / CC BY-SA), con autore e licenza indicati
+    try {
+      const icache = await readJson("data/tn-immagini.json", {}); const iEnd = Date.now() + 3 * 60 * 1000;
+      const OPEN = /(cc0|public domain|pubblico dominio|creative commons attribution(?!.*(non ?commercial|noderiv|non commerciale|no ?deriv))|\bcc[ -]by(?![ -]?(nc|nd))(-sa)?\b)/i;
+      const short = l => /cc0|public domain|pubblico dominio/i.test(l) ? "CC0" : ((l.match(/\b(\d\.\d)\b/) || [])[1] ? `CC BY${/share ?alike|-sa\b/i.test(l) ? "-SA" : ""} ${(l.match(/\b(\d\.\d)\b/) || [])[1]}` : "CC BY");
+      const jobs = new Map(); // host → [uri]
+      for (const [id, d] of tn.details) for (const u of d?._imgRefs || []) { if (icache[u]) continue; let h; try { h = new URL(u).hostname; } catch { continue; } if (!jobs.has(h)) jobs.set(h, []); jobs.get(h).push(u); }
+      await Promise.all([...jobs.values()].map(async list => {
+        for (const u of list) {
+          if (Date.now() > iEnd) return;
+          try {
+            const r = await fetch(u.split("#")[0], { headers: { "User-Agent": "Mozilla/5.0 (compatible; DolomitesEventsBot/1.0)" }, signal: AbortSignal.timeout(15000) });
+            if (r.status === 429) { await sleep(8000); continue; }
+            const j = r.ok ? await r.json() : null;
+            const lic = [].concat(j?.license || []).join(" "), img = j?.image?.uri;
+            icache[u] = j && img && j.is_public !== false && OPEN.test(lic)
+              ? { ok: 1, u: String(img).replace(/^http:/, "https:"), lic: short(lic), a: String(j.author || "").trim(), alt: String(j.name || "") }
+              : { ok: 0 };
+          } catch { icache[u] = { ok: 0, err: 1 }; }
+          await sleep(350);
+        }
+      }));
+      let nImg = 0;
+      for (const [id, d] of tn.details) {
+        const refs = d?._imgRefs || []; delete d._imgRefs; if (!d) continue;
+        const img = refs.map(u => icache[u]).filter(x => x?.ok).map(x => ({ u: x.u, lic: x.lic, c: `${x.a && !/^sconosciut|^unknown/i.test(x.a) ? x.a + " – " : ""}${x.lic}`, alt: x.alt }));
+        if (img.length) { d.img = img; nImg++; }
+      }
+      for (const k of Object.keys(icache)) if (icache[k].err) delete icache[k]; // errori: si riprova al prossimo giro
+      await writeFile(P("data/tn-immagini.json"), JSON.stringify(icache)).catch(() => {});
+      log(`Trentino immagini: ${nImg} eventi con foto a licenza aperta`);
+    } catch (err) { log("Trentino immagini: errore " + (err?.message || err)); }
     stats.trentino = tn.events.length; stats.trentinoReport = tn.report;
     await writeFile(P("data/tn-luoghi.json"), JSON.stringify(placesCache, null, 1)).catch(() => {});
   }
