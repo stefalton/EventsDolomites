@@ -3,6 +3,13 @@
   "nuovi": [
    {
     "d": "2026-12-17",
+    "id": "odh-5B92F1B2",
+    "t": "Mostra speciale – Centro visite Parco naturale Casere",
+    "u": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-5B92F1B2E2BB4C83BE8851F20E1CF030-mostra-speciale-centro-visite-parco-naturale-casere.html?date=2026-12-20",
+    "quando": "2026-12-20"
+   },
+   {
+    "d": "2026-12-17",
     "id": "odh-73D4D211",
     "t": "Toul Yoga - Soft Opening",
     "u": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-73D4D21142964BB5BAEBF0308BFE7FAB-toul-yoga-soft-opening.html?date=2027-01-07",
@@ -74,25 +81,25 @@
   ],
   "ultima": {
    "d": "2026-12-17",
-   "pagine": 27,
-   "trovate": 242,
-   "conCodice": 227,
+   "pagine": 22,
+   "trovate": 241,
+   "conCodice": 226,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 6
+   "errori": 3
   },
   "storico": [
    {
     "d": "2026-12-17",
-    "collegatiOggi": 2,
-    "pagine": 27,
-    "trovate": 242,
-    "conCodice": 227,
+    "collegatiOggi": 3,
+    "pagine": 22,
+    "trovate": 241,
+    "conCodice": 226,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 6
+    "errori": 3
    },
    {
     "d": "2026-12-16",
@@ -784,6 +791,13 @@
  "sterzing.com": {
   "nuovi": [
    {
+    "d": "2026-12-17",
+    "id": "odh-6F37730E",
+    "t": "Presentazione del libro: Dal minerale al patrimonio – L’attività mineraria sul M",
+    "u": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/6F37730EE59640559F564FA8C56C5574-presentazione-del-libro-dal-minerale-al-patrimonio-l-attivita-mineraria-sul-m.html?date=2026-12-17",
+    "quando": "2026-12-17"
+   },
+   {
     "d": "2026-12-16",
     "id": "odh-B9B56C08",
     "t": "Divertimento nei rifugi nel comprensorio sciistico Racines-Giovo",
@@ -849,9 +863,9 @@
   ],
   "ultima": {
    "d": "2026-12-17",
-   "pagine": 27,
-   "trovate": 201,
-   "conCodice": 180,
+   "pagine": 35,
+   "trovate": 267,
+   "conCodice": 246,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -860,10 +874,10 @@
   "storico": [
    {
     "d": "2026-12-17",
-    "collegatiOggi": 0,
-    "pagine": 27,
-    "trovate": 201,
-    "conCodice": 180,
+    "collegatiOggi": 1,
+    "pagine": 35,
+    "trovate": 267,
+    "conCodice": 246,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1029,9 +1043,9 @@
   ],
   "ultima": {
    "d": "2026-12-17",
-   "pagine": 23,
-   "trovate": 111,
-   "conCodice": 111,
+   "pagine": 25,
+   "trovate": 126,
+   "conCodice": 126,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1041,9 +1055,9 @@
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
-    "pagine": 23,
-    "trovate": 111,
-    "conCodice": 111,
+    "pagine": 25,
+    "trovate": 126,
+    "conCodice": 126,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1187,7 +1201,7 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-17",
-   "pagine": 29,
+   "pagine": 22,
    "trovate": 19,
    "conCodice": 0,
    "perTitolo": 0,
@@ -1199,7 +1213,7 @@
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
-    "pagine": 29,
+    "pagine": 22,
     "trovate": 19,
     "conCodice": 0,
     "perTitolo": 0,
@@ -1409,25 +1423,25 @@
   ],
   "ultima": {
    "d": "2026-12-17",
-   "pagine": 12,
-   "trovate": 14,
+   "pagine": 1,
+   "trovate": 0,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 0
+   "errori": 1
   },
   "storico": [
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
-    "pagine": 12,
-    "trovate": 14,
+    "pagine": 1,
+    "trovate": 0,
     "conCodice": 0,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 0
+    "errori": 1
    },
    {
     "d": "2026-12-16",
@@ -1828,7 +1842,7 @@
   ],
   "ultima": {
    "d": "2026-12-17",
-   "pagine": 15,
+   "pagine": 13,
    "trovate": 50,
    "conCodice": 29,
    "perTitolo": 0,
@@ -1840,7 +1854,7 @@
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
-    "pagine": 15,
+    "pagine": 13,
     "trovate": 50,
     "conCodice": 29,
     "perTitolo": 0,
@@ -2057,25 +2071,25 @@
   ],
   "ultima": {
    "d": "2026-12-17",
-   "pagine": 19,
-   "trovate": 47,
-   "conCodice": 36,
+   "pagine": 35,
+   "trovate": 48,
+   "conCodice": 37,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 3
+   "errori": 2
   },
   "storico": [
    {
     "d": "2026-12-17",
     "collegatiOggi": 1,
-    "pagine": 19,
-    "trovate": 47,
-    "conCodice": 36,
+    "pagine": 35,
+    "trovate": 48,
+    "conCodice": 37,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 3
+    "errori": 2
    },
    {
     "d": "2026-12-16",
@@ -2214,6 +2228,13 @@
  "bruneck.com": {
   "nuovi": [
    {
+    "d": "2026-12-17",
+    "id": "odh-8A258FAC",
+    "t": "Skishow a Riscone",
+    "u": "https://www.bruneck.com/it/eventi/skishow-a-riscone_202414",
+    "quando": "2026-12-30"
+   },
+   {
     "d": "2026-12-16",
     "id": "odh-4EAA4D24",
     "t": "Partita di hockey: HC Falkensteiner Pustertal - EC Red Bull Salzburg",
@@ -2328,9 +2349,9 @@
   ],
   "ultima": {
    "d": "2026-12-17",
-   "pagine": 20,
-   "trovate": 16,
-   "conCodice": 15,
+   "pagine": 14,
+   "trovate": 21,
+   "conCodice": 21,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -2339,10 +2360,10 @@
   "storico": [
    {
     "d": "2026-12-17",
-    "collegatiOggi": 0,
-    "pagine": 20,
-    "trovate": 16,
-    "conCodice": 15,
+    "collegatiOggi": 1,
+    "pagine": 14,
+    "trovate": 21,
+    "conCodice": 21,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -2494,25 +2515,25 @@
   ],
   "ultima": {
    "d": "2026-12-17",
-   "pagine": 21,
+   "pagine": 28,
    "trovate": 3,
    "conCodice": 3,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 1
+   "errori": 2
   },
   "storico": [
    {
     "d": "2026-12-17",
     "collegatiOggi": 1,
-    "pagine": 21,
+    "pagine": 28,
     "trovate": 3,
     "conCodice": 3,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 1
+    "errori": 2
    },
    {
     "d": "2026-12-16",
@@ -2846,7 +2867,7 @@
   ],
   "ultima": {
    "d": "2026-12-17",
-   "pagine": 22,
+   "pagine": 7,
    "trovate": 7,
    "conCodice": 7,
    "perTitolo": 0,
@@ -2858,7 +2879,7 @@
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
-    "pagine": 22,
+    "pagine": 7,
     "trovate": 7,
     "conCodice": 7,
     "perTitolo": 0,
@@ -3683,8 +3704,8 @@
   ],
   "ultima": {
    "d": "2026-12-17",
-   "pagine": 35,
-   "trovate": 94,
+   "pagine": 34,
+   "trovate": 84,
    "conCodice": 67,
    "perTitolo": 0,
    "incerti": 0,
@@ -3695,8 +3716,8 @@
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 94,
+    "pagine": 34,
+    "trovate": 84,
     "conCodice": 67,
     "perTitolo": 0,
     "incerti": 0,
@@ -3828,6 +3849,13 @@
  },
  "suedtirols-sueden.info": {
   "nuovi": [
+   {
+    "d": "2026-12-17",
+    "id": "odh-6AFC5A47",
+    "t": "Avvento delle laterne a Magrè",
+    "u": "https://www.suedtirols-sueden.info/en/info/highlights/events/6AFC5A47420A4F53AB2BCE80B5968837-lanterns-christmas-time.html?date=2026-12-17",
+    "quando": "2026-12-17"
+   },
    {
     "d": "2026-12-17",
     "id": "odh-FE6B9283",
@@ -3993,8 +4021,8 @@
   "ultima": {
    "d": "2026-12-17",
    "pagine": 35,
-   "trovate": 55,
-   "conCodice": 55,
+   "trovate": 57,
+   "conCodice": 57,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -4003,10 +4031,10 @@
   "storico": [
    {
     "d": "2026-12-17",
-    "collegatiOggi": 3,
+    "collegatiOggi": 4,
     "pagine": 35,
-    "trovate": 55,
-    "conCodice": 55,
+    "trovate": 57,
+    "conCodice": 57,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -4276,27 +4304,25 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-17",
-   "pagine": 35,
-   "trovate": 23,
+   "pagine": 1,
+   "trovate": 0,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 0,
-   "widget": 1
+   "errori": 1
   },
   "storico": [
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 23,
+    "pagine": 1,
+    "trovate": 0,
     "conCodice": 0,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 0,
-    "widget": 1
+    "errori": 1
    },
    {
     "d": "2026-12-16",
@@ -4822,7 +4848,7 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-17",
-   "pagine": 5,
+   "pagine": 8,
    "trovate": 0,
    "conCodice": 0,
    "perTitolo": 0,
@@ -4834,7 +4860,7 @@
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
-    "pagine": 5,
+    "pagine": 8,
     "trovate": 0,
     "conCodice": 0,
     "perTitolo": 0,
@@ -4947,25 +4973,25 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-17",
-   "pagine": 35,
-   "trovate": 23,
+   "pagine": 1,
+   "trovate": 0,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 0
+   "errori": 1
   },
   "storico": [
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 23,
+    "pagine": 1,
+    "trovate": 0,
     "conCodice": 0,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 0
+    "errori": 1
    },
    {
     "d": "2026-12-16",

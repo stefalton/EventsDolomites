@@ -5580,5 +5580,46 @@
    "en": "https://www.merano-suedtirol.it/en/naturns/info-events/events/events-in-naturno/rid-CCC6DBDE1ADA4E92877E276B2CE5EB45-e-huettenzauber-an-oetzis-lagerfeuer.html"
   },
   "ok": true
+ },
+ "https://www.suedtirols-sueden.info/en/info/highlights/events/6AFC5A47420A4F53AB2BCE80B5968837-lanterns-christmas-time.html?date=2026-12-17": {
+  "f": "2026-12-17",
+  "alt": {
+   "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/6AFC5A47420A4F53AB2BCE80B5968837-margreider-laternenadvent.html",
+   "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/6AFC5A47420A4F53AB2BCE80B5968837-avvento-delle-laterne-a-magre.html",
+   "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/6AFC5A47420A4F53AB2BCE80B5968837-lanterns-christmas-time.html"
+  },
+  "ok": true
+ },
+ "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/6F37730EE59640559F564FA8C56C5574-presentazione-del-libro-dal-minerale-al-patrimonio-l-attivita-mineraria-sul-m.html?date=2026-12-17": {
+  "f": "2026-12-17",
+  "alt": {
+   "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/6F37730EE59640559F564FA8C56C5574-presentazione-del-libro-dal-minerale-al-patrimonio-l-attivita-mineraria-sul-m.html",
+   "de": "https://www.vipiteno.com/de/events/alle-veranstaltungen/veranstaltungskalender.html",
+   "en": "https://www.vipiteno.com/en/events/all-events/event-calendar.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/il-natale-ha-un-posto-in-piu": {
+  "f": "2026-12-17",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.bruneck.com/it/eventi/skishow-a-riscone_202414": {
+  "f": "2026-12-17",
+  "alt": {
+   "de": "https://www.bruneck.com/de/event/skishow-in-reischach_202414",
+   "it": "https://www.bruneck.com/it/eventi/skishow-a-riscone_202414",
+   "en": "https://www.bruneck.com/en/events/ski-show-in-reischach_202414"
+  },
+  "ok": true
+ },
+ "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-5B92F1B2E2BB4C83BE8851F20E1CF030-mostra-speciale-centro-visite-parco-naturale-casere.html?date=2026-12-20": {
+  "f": "2026-12-17",
+  "alt": {
+   "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-5B92F1B2E2BB4C83BE8851F20E1CF030-mostra-speciale-centro-visite-parco-naturale-casere.html?date=2026-12-20",
+   "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-5B92F1B2E2BB4C83BE8851F20E1CF030-mostra-speciale-centro-visite-parco-naturale-casere.html?date=2026-12-20",
+   "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-5B92F1B2E2BB4C83BE8851F20E1CF030-mostra-speciale-centro-visite-parco-naturale-casere.html?date=2026-12-20"
+  },
+  "ok": true
  }
 }
