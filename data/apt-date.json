@@ -1152,19 +1152,6 @@
    },
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
-  "https://www.fassa.com/it/eventi/burraco-che-passione": {
-   "f": "2026-12-16",
-   "d": [
-    "2026-12-16"
-   ],
-   "times": {
-    "2026-12-16": "20:00"
-   },
-   "name": {
-    "it": "Burraco, che passione!"
-   },
-   "luogo": "Moena"
-  },
   "https://www.fassa.com/it/eventi/lanterne-d-inverno": {
    "f": "2026-12-16",
    "d": [
@@ -1255,6 +1242,21 @@
     "en": "Quattroquarti"
    },
    "luogo": "Canazei (Alba - Penia)"
+  },
+  "https://www.fassa.com/it/eventi/penta-natale-in-fassa": {
+   "f": "2026-12-17",
+   "d": [
+    "2026-12-18"
+   ],
+   "times": {
+    "2026-12-18": "18:00"
+   },
+   "name": {
+    "it": "Penta-Natale in Fassa",
+    "de": "Penta-Natale in Fassa",
+    "en": "Penta-Natale in Fassa"
+   },
+   "luogo": "Moena"
   }
  }
 }

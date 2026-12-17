@@ -869,5 +869,17 @@
   "lat": 45.885251,
   "lon": 10.840003,
   "a": "Via Andrea Maffei 16 38066 Riva del Garda"
+ },
+ "https://www.comune.canalsanbovo.tn.it/api/openapi/vivere-il-comune/luoghi/865ac5afb45accadfe6e7d7e48e6c118#Palazzo-del-Municipio": {
+  "n": "Palazzo del Municipio",
+  "lat": 46.156168,
+  "lon": 11.731763,
+  "a": "Via Roma, 58 - 38050 Canal San Bovo (TN)"
+ },
+ "https://www.comune.cles.tn.it/api/openapi/vivere-il-comune/luoghi/6a1e3718abcb78426699d034c8d3bdd5#Chiesa-Arcipretale-di-Santa-Maria-Assunta": {
+  "n": "Chiesa Arcipretale di Santa Maria Assunta",
+  "lat": 46.364919,
+  "lon": 11.035646,
+  "a": "P.za Navarrino, 2 - 38023 Cles (TN)"
  }
 }

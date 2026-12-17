@@ -5543,5 +5543,42 @@
   "f": "2026-12-17",
   "alt": {},
   "ok": false
+ },
+ "https://www.fassa.com/it/eventi/nadel-n-viac-e-na-contia": {
+  "f": "2026-12-17",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-FDA784E4AB454F57B5E81D4DEA5BEAD7-e-musikalische-weihnachtswuensche.html": {
+  "f": "2026-12-17",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-FDA784E4AB454F57B5E81D4DEA5BEAD7-e-musikalische-weihnachtswuensche.html",
+   "it": "https://www.merano-suedtirol.it/it/merano/informazioni-servizi/eventi/mercatini-di-natale-merano/rid-FDA784E4AB454F57B5E81D4DEA5BEAD7-e-musikalische-weihnachtswuensche.html",
+   "en": "https://www.merano-suedtirol.it/en/merano/info-service/events/merano-christmas-market/rid-FDA784E4AB454F57B5E81D4DEA5BEAD7-e-musikalische-weihnachtswuensche.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/veranstaltungen-events-in-partschins/rid-9CE35EDB5749443596F7FA824C228547-e-musik-stammtisch-im-toerggelekeller-gstirnerhof.html": {
+  "f": "2026-12-17",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/partschins-rabland-und-toell/info-service/veranstaltungen/veranstaltungen-events-in-partschins/rid-9CE35EDB5749443596F7FA824C228547-e-musik-stammtisch-im-toerggelekeller-gstirnerhof.html",
+   "it": "https://www.merano-suedtirol.it/it/parcines-rabla-e-tel/informazioni/eventi/eventi-e-manifestazioni-a-parcines/rid-9CE35EDB5749443596F7FA824C228547-e-musik-stammtisch-im-toerggelekeller-gstirnerhof.html",
+   "en": "https://www.merano-suedtirol.it/en/partschins-rabland-und-toell/info/events/events-in-parcines/rid-9CE35EDB5749443596F7FA824C228547-e-musik-stammtisch-im-toerggelekeller-gstirnerhof.html"
+  },
+  "ok": true
+ },
+ "https://www.fassa.com/it/eventi/l-cucarel": {
+  "f": "2026-12-17",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-CCC6DBDE1ADA4E92877E276B2CE5EB45-e-huettenzauber-an-oetzis-lagerfeuer.html": {
+  "f": "2026-12-17",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/naturns/info-events/events/veranstaltungen-in-naturns/rid-CCC6DBDE1ADA4E92877E276B2CE5EB45-e-huettenzauber-an-oetzis-lagerfeuer.html",
+   "it": "https://www.merano-suedtirol.it/it/naturno/informazioni-eventi/eventi/manifestazioni-a-naturno/rid-CCC6DBDE1ADA4E92877E276B2CE5EB45-e-huettenzauber-an-oetzis-lagerfeuer.html",
+   "en": "https://www.merano-suedtirol.it/en/naturns/info-events/events/events-in-naturno/rid-CCC6DBDE1ADA4E92877E276B2CE5EB45-e-huettenzauber-an-oetzis-lagerfeuer.html"
+  },
+  "ok": true
  }
 }
