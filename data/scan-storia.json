@@ -2,6 +2,20 @@
  "ahrntal.com": {
   "nuovi": [
    {
+    "d": "2026-12-17",
+    "id": "odh-73D4D211",
+    "t": "Toul Yoga - Soft Opening",
+    "u": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-73D4D21142964BB5BAEBF0308BFE7FAB-toul-yoga-soft-opening.html?date=2027-01-07",
+    "quando": "2027-01-07"
+   },
+   {
+    "d": "2026-12-17",
+    "id": "odh-B71418C9",
+    "t": "Toul Yoga - Apriti alla vita",
+    "u": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-B71418C9A616432C9344CED5639936BB-toul-yoga-apriti-alla-vita.html?date=2027-01-07",
+    "quando": "2027-01-07"
+   },
+   {
     "d": "2026-12-15",
     "id": "odh-27CA32BE",
     "t": "PASS OSPITE IN EVIDENZA | Visita alla distilleria",
@@ -59,16 +73,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-16",
-   "pagine": 18,
-   "trovate": 215,
-   "conCodice": 200,
+   "d": "2026-12-17",
+   "pagine": 27,
+   "trovate": 242,
+   "conCodice": 227,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 1
+   "errori": 6
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 2,
+    "pagine": 27,
+    "trovate": 242,
+    "conCodice": 227,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 6
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -221,7 +246,7 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-16",
+   "d": "2026-12-17",
    "pagine": 35,
    "trovate": 97,
    "conCodice": 97,
@@ -231,6 +256,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 97,
+    "conCodice": 97,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -368,6 +404,13 @@
  "dreizinnen.com": {
   "nuovi": [
    {
+    "d": "2026-12-17",
+    "id": "odh-17BC70DC",
+    "t": "Escursione con racchette da neve alle Tre Cime con la guida alpina Strobl Luis",
+    "u": "https://www.dreizinnen.com/it/eventi/escursione-con-racchette-da-neve-alle-tre-cime-con-la-guida-alpina-strobl-luis_82875",
+    "quando": "2026-12-17"
+   },
+   {
     "d": "2026-12-16",
     "id": "odh-9FE6AE9B",
     "t": "Recita di Natale CHRISTMAS STAR",
@@ -425,16 +468,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-16",
+   "d": "2026-12-17",
    "pagine": 35,
-   "trovate": 43,
-   "conCodice": 29,
+   "trovate": 42,
+   "conCodice": 28,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 4
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 1,
+    "pagine": 35,
+    "trovate": 42,
+    "conCodice": 28,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 4
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 1,
@@ -572,7 +626,7 @@
  "klausen.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-16",
+   "d": "2026-12-17",
    "pagine": 35,
    "trovate": 18,
    "conCodice": 0,
@@ -582,6 +636,17 @@
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 18,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -783,16 +848,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-16",
-   "pagine": 33,
-   "trovate": 265,
-   "conCodice": 244,
+   "d": "2026-12-17",
+   "pagine": 27,
+   "trovate": 201,
+   "conCodice": 180,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 27,
+    "trovate": 201,
+    "conCodice": 180,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 1,
@@ -952,16 +1028,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-16",
-   "pagine": 35,
-   "trovate": 153,
-   "conCodice": 153,
+   "d": "2026-12-17",
+   "pagine": 23,
+   "trovate": 111,
+   "conCodice": 111,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 23,
+    "trovate": 111,
+    "conCodice": 111,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -1099,8 +1186,8 @@
  "gossensass.org": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-16",
-   "pagine": 19,
+   "d": "2026-12-17",
+   "pagine": 29,
    "trovate": 19,
    "conCodice": 0,
    "perTitolo": 0,
@@ -1109,6 +1196,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 29,
+    "trovate": 19,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -1310,16 +1408,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-16",
-   "pagine": 1,
-   "trovate": 0,
+   "d": "2026-12-17",
+   "pagine": 12,
+   "trovate": 14,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 1
+   "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 12,
+    "trovate": 14,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -1458,6 +1567,13 @@
  "gsieser-tal.com": {
   "nuovi": [
    {
+    "d": "2026-12-17",
+    "id": "odh-297DDE52",
+    "t": "Magia del Natale a Monguelfo",
+    "u": "https://www.gsieser-tal.com/it/eventi/297DDE52C9EE47FE876AEDD9C0691E1C-magia-del-natale-a-monguelfo.html?date=2026-12-19",
+    "quando": "2026-12-19"
+   },
+   {
     "d": "2026-12-15",
     "id": "odh-1F72EFFC",
     "t": "Stand vin brulé prenatalizio a Tesido",
@@ -1494,7 +1610,7 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-16",
+   "d": "2026-12-17",
    "pagine": 35,
    "trovate": 232,
    "conCodice": 231,
@@ -1504,6 +1620,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 1,
+    "pagine": 35,
+    "trovate": 232,
+    "conCodice": 231,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -1700,16 +1827,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-16",
-   "pagine": 13,
-   "trovate": 51,
-   "conCodice": 31,
+   "d": "2026-12-17",
+   "pagine": 15,
+   "trovate": 50,
+   "conCodice": 29,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 15,
+    "trovate": 50,
+    "conCodice": 29,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 1,
@@ -1847,6 +1985,13 @@
  "antholzertal.com": {
   "nuovi": [
    {
+    "d": "2026-12-17",
+    "id": "odh-2B674C89",
+    "t": "Biathlon Coppa Alto Adige",
+    "u": "https://www.antholzertal.com/it/eventi/biathlon-coppa-alto-adige_24991",
+    "quando": "2026-12-19"
+   },
+   {
     "d": "2026-12-16",
     "id": "odh-C394B19F",
     "t": "Degustazione distilleria Walcher",
@@ -1911,16 +2056,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-16",
+   "d": "2026-12-17",
    "pagine": 19,
-   "trovate": 46,
-   "conCodice": 35,
+   "trovate": 47,
+   "conCodice": 36,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 1,
+    "pagine": 19,
+    "trovate": 47,
+    "conCodice": 36,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 1,
@@ -2171,16 +2327,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-16",
-   "pagine": 22,
-   "trovate": 22,
-   "conCodice": 21,
+   "d": "2026-12-17",
+   "pagine": 20,
+   "trovate": 16,
+   "conCodice": 15,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 20,
+    "trovate": 16,
+    "conCodice": 15,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 1,
@@ -2316,18 +2483,37 @@
   ]
  },
  "kiens.bz": {
-  "nuovi": [],
+  "nuovi": [
+   {
+    "d": "2026-12-17",
+    "id": "odh-50BEBCBD",
+    "t": "Concerti natalizi con strumenti a fiato nei 5 paesi del Comune di Chienes",
+    "u": "https://www.kiens.bz/it/eventi/concerti-natalizi-con-strumenti-a-fiato-nei-5-paesi-del-comune-di-chienes_28437",
+    "quando": "2026-12-19"
+   }
+  ],
   "ultima": {
-   "d": "2026-12-16",
-   "pagine": 22,
-   "trovate": 0,
-   "conCodice": 0,
+   "d": "2026-12-17",
+   "pagine": 21,
+   "trovate": 3,
+   "conCodice": 3,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 1,
+    "pagine": 21,
+    "trovate": 3,
+    "conCodice": 3,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -2465,7 +2651,7 @@
  "gitschberg-jochtal.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-16",
+   "d": "2026-12-17",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -2475,6 +2661,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -2750,6 +2947,34 @@
  },
  "merano-suedtirol.it": {
   "nuovi": [
+   {
+    "d": "2026-12-17",
+    "id": "odh-18DF2D0C",
+    "t": "Stand di vin brulè",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-18DF2D0C261A4414B845370356036A6F-e-mulled-wine-stand.html",
+    "quando": "2026-12-18"
+   },
+   {
+    "d": "2026-12-17",
+    "id": "odh-81D07EBD",
+    "t": "Stand di Vino bruleè",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-81D07EBD552741CA892CCF8509DF698F-e-stand-of-mulled-wine.html",
+    "quando": "2026-12-18"
+   },
+   {
+    "d": "2026-12-17",
+    "id": "odh-F068BC3B",
+    "t": "Corso di sci di fondo per principianti (classico)",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-F068BC3BC0E746D095184A56AA69581E-e-cross-country-skiing-course-for-beginners-classic.html",
+    "quando": "2026-12-18"
+   },
+   {
+    "d": "2026-12-17",
+    "id": "odh-3DD362A1",
+    "t": "Cinema: Fjord",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-3DD362A1F8A641C19D7315B63AD6102A-e-movie-in-italian-language-fjord.html",
+    "quando": "2026-12-18"
+   },
    {
     "d": "2026-12-16",
     "id": "odh-860BD5A2",
@@ -3141,47 +3366,30 @@
     "t": "In lingua tedesca: Lettura “guerrilla” all’Urania Merano",
     "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-41184A7FB5084E1CA3D9291945F47BAC-e-in-german-language-guerrilla-reading-at-the-urania-merano.html",
     "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-757C4E69",
-    "t": "Il Convento delle Clarisse ieri e oggi",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-757C4E69972F4F61ACC861148258D946-e-il-convento-delle-clarisse-ieri-e-oggi.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-17D6146C",
-    "t": "Un pomeriggio all’insegna del vino al castel Rametz",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-17D6146C846B4CC683F3A1F2DB5F4130-e-wine-tasting-tour-at-rametz-castle.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-09",
-    "id": "odh-56DF92A9",
-    "t": "lorem ipsum... (Kopie)",
-    "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-56DF92A98B2A47788BDCF4D72D2CBFE8-e-slow-down-yoga-session-fuer-entspannung-regeneration.html",
-    "quando": "2026-12-10"
-   },
-   {
-    "d": "2026-12-09",
-    "id": "odh-C2C8F13E",
-    "t": "Meditazione guidata: Tempo per la quiete, il ritiro e il benessere",
-    "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-C2C8F13E2486413CA622CD09EE0E5285-e-gefuehrte-meditation-zeit-fuer-ruhe-rueckzug-wohlbefinden.html",
-    "quando": "2026-12-09"
    }
   ],
   "ultima": {
-   "d": "2026-12-16",
-   "pagine": 24,
-   "trovate": 99,
-   "conCodice": 99,
+   "d": "2026-12-17",
+   "pagine": 28,
+   "trovate": 123,
+   "conCodice": 123,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 2
+   "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 4,
+    "pagine": 28,
+    "trovate": 123,
+    "conCodice": 123,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 3,
@@ -3463,16 +3671,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-16",
-   "pagine": 25,
-   "trovate": 69,
-   "conCodice": 52,
+   "d": "2026-12-17",
+   "pagine": 35,
+   "trovate": 94,
+   "conCodice": 67,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 94,
+    "conCodice": 67,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -3598,6 +3817,27 @@
  },
  "suedtirols-sueden.info": {
   "nuovi": [
+   {
+    "d": "2026-12-17",
+    "id": "odh-FE6B9283",
+    "t": "Tour guidata: Alla scoperta della storia di Cortaccia",
+    "u": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/FE6B9283D2CC4A5A9CF73975AA890E01-tour-guidata-alla-scoperta-della-storia-di-cortaccia.html?date=2026-12-21",
+    "quando": "2026-12-21"
+   },
+   {
+    "d": "2026-12-17",
+    "id": "odh-B5309B7B",
+    "t": "Visita guidata della chiesa di pellegrinaggio di S. Vigilio a Cortaccia",
+    "u": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/B5309B7BE3CD47B79F9FD433E665EB02-kirchenfuehrung-besichtigung-der-wallfahrtskirche-st-vigilius-in-kurtatsch.html?date=2026-12-21",
+    "quando": "2026-12-21"
+   },
+   {
+    "d": "2026-12-17",
+    "id": "odh-EC89D466",
+    "t": "Presto è Natale – Concerto dei cori di Redagno",
+    "u": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/EC89D4667EB04ECBA1AE84A47A2A4AF5-bald-ist-weihnacht-konzert-der-radeiner-choere.html?date=2026-12-20",
+    "quando": "2026-12-20"
+   },
    {
     "d": "2026-12-16",
     "id": "odh-3A10639E",
@@ -3740,16 +3980,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-16",
+   "d": "2026-12-17",
    "pagine": 35,
-   "trovate": 0,
-   "conCodice": 0,
+   "trovate": 55,
+   "conCodice": 55,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 3,
+    "pagine": 35,
+    "trovate": 55,
+    "conCodice": 55,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 20,
@@ -3876,7 +4127,7 @@
  "brixen.org": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-16",
+   "d": "2026-12-17",
    "pagine": 35,
    "trovate": 3,
    "conCodice": 0,
@@ -3886,6 +4137,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -4002,16 +4264,29 @@
  "ritten.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-16",
+   "d": "2026-12-17",
    "pagine": 35,
    "trovate": 23,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 0
+   "errori": 0,
+   "widget": 1
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 23,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0,
+    "widget": 1
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -4127,7 +4402,7 @@
  "christmasvalley.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-16",
+   "d": "2026-12-17",
    "pagine": 33,
    "trovate": 66,
    "conCodice": 3,
@@ -4137,6 +4412,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 33,
+    "trovate": 66,
+    "conCodice": 3,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -4252,7 +4538,7 @@
  "odlesdolomites.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-16",
+   "d": "2026-12-17",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -4262,6 +4548,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -4377,7 +4674,7 @@
  "kloster-neustift.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-16",
+   "d": "2026-12-17",
    "pagine": 11,
    "trovate": 3,
    "conCodice": 0,
@@ -4387,6 +4684,17 @@
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 11,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
@@ -4502,8 +4810,8 @@
  "hcpustertal.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-16",
-   "pagine": 8,
+   "d": "2026-12-17",
+   "pagine": 5,
    "trovate": 0,
    "conCodice": 0,
    "perTitolo": 0,
@@ -4512,6 +4820,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-17",
+    "collegatiOggi": 0,
+    "pagine": 5,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": true,
+    "errori": 1
+   },
    {
     "d": "2026-12-16",
     "collegatiOggi": 0,
