@@ -723,6 +723,8 @@ async function main() {
 
   // 7) controlli prima di scrivere
   const odhSame = final.filter(e => e.id.startsWith("odh-") && e.t.de === e.t.it).length;
+  // miniatura per la lista: prima foto a licenza aperta della scheda (solo dove c'è)
+  for (const e of final) { const im = details.get(e.id)?.img?.[0]; if (im?.u) e.im = { u: im.u, c: im.c || "" }; else delete e.im; }
   const json = JSON.stringify(final);
   const report = [
     `Data: ${T} (+${DAYS} giorni)`,

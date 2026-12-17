@@ -1,5 +1,5 @@
 // Service worker: l'app si apre anche senza rete con gli ultimi dati scaricati.
-const CACHE = "eventi-v5";
+const CACHE = "eventi-v6";
 const CORE = ["./", "index.html", "mapdata.json", "events.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", e => {
