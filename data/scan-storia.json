@@ -2,6 +2,27 @@
  "ahrntal.com": {
   "nuovi": [
    {
+    "d": "2026-12-18",
+    "id": "odh-90DB286E",
+    "t": "Toul Yoga - Morning Flow",
+    "u": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-90DB286E3299439893BE8CB3F0FEC460-toul-yoga-morning-flow.html?date=2027-01-08",
+    "quando": "2027-01-08"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-9F63266C",
+    "t": "Toul Yoga - Mantra Vibes - Healing Through Sound",
+    "u": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-9F63266CC9FA44C2BF11408BCF847F65-toul-yoga-mantra-vibes-healing-through-sound.html?date=2027-01-08",
+    "quando": "2027-01-08"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-C7B78612",
+    "t": "Toul Yoga - Slow Nature",
+    "u": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-C7B78612DB234B2DB8EDA6EA4DB25FA6-toul-yoga-slow-nature.html?date=2027-01-08",
+    "quando": "2027-01-08"
+   },
+   {
     "d": "2026-12-17",
     "id": "odh-5B92F1B2",
     "t": "Mostra speciale – Centro visite Parco naturale Casere",
@@ -80,16 +101,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
-   "pagine": 22,
-   "trovate": 241,
-   "conCodice": 226,
+   "d": "2026-12-18",
+   "pagine": 28,
+   "trovate": 247,
+   "conCodice": 232,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 3
+   "errori": 6
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 3,
+    "pagine": 28,
+    "trovate": 247,
+    "conCodice": 232,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 6
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 3,
@@ -253,7 +285,7 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "pagine": 35,
    "trovate": 97,
    "conCodice": 97,
@@ -263,6 +295,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 97,
+    "conCodice": 97,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -411,6 +454,13 @@
  "dreizinnen.com": {
   "nuovi": [
    {
+    "d": "2026-12-18",
+    "id": "odh-1DF01D75",
+    "t": "Corso di valanghe  Per principianti e livelli leggermente avanzati",
+    "u": "https://www.dreizinnen.com/it/eventi/corso-di-valanghe-per-principianti-e-livelli-leggermente-avanzati_44442",
+    "quando": "2026-12-18"
+   },
+   {
     "d": "2026-12-17",
     "id": "odh-17BC70DC",
     "t": "Escursione con racchette da neve alle Tre Cime con la guida alpina Strobl Luis",
@@ -475,16 +525,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "pagine": 35,
-   "trovate": 42,
-   "conCodice": 28,
+   "trovate": 40,
+   "conCodice": 26,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 4
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 1,
+    "pagine": 35,
+    "trovate": 40,
+    "conCodice": 26,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 4
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 1,
@@ -633,7 +694,7 @@
  "klausen.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "pagine": 35,
    "trovate": 18,
    "conCodice": 0,
@@ -643,6 +704,17 @@
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 18,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -862,16 +934,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "pagine": 35,
-   "trovate": 267,
-   "conCodice": 246,
+   "trovate": 277,
+   "conCodice": 256,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 277,
+    "conCodice": 256,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 1,
@@ -1042,16 +1125,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "pagine": 25,
-   "trovate": 126,
-   "conCodice": 126,
+   "trovate": 116,
+   "conCodice": 116,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 25,
+    "trovate": 116,
+    "conCodice": 116,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -1200,8 +1294,8 @@
  "gossensass.org": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-17",
-   "pagine": 22,
+   "d": "2026-12-18",
+   "pagine": 29,
    "trovate": 19,
    "conCodice": 0,
    "perTitolo": 0,
@@ -1210,6 +1304,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 29,
+    "trovate": 19,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -1422,16 +1527,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
-   "pagine": 1,
-   "trovate": 0,
+   "d": "2026-12-18",
+   "pagine": 13,
+   "trovate": 13,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 1
+   "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 13,
+    "trovate": 13,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -1581,6 +1697,13 @@
  "gsieser-tal.com": {
   "nuovi": [
    {
+    "d": "2026-12-18",
+    "id": "odh-CF9703DA",
+    "t": "34esima Maratona dei canederli della Val Casies",
+    "u": "https://www.gsieser-tal.com/it/eventi/CF9703DA64524807AA9236A1A87E2FEF-34esima-maratona-dei-canederli-della-val-casies.html?date=2027-01-17",
+    "quando": "2027-01-17"
+   },
+   {
     "d": "2026-12-17",
     "id": "odh-297DDE52",
     "t": "Magia del Natale a Monguelfo",
@@ -1624,16 +1747,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "pagine": 35,
-   "trovate": 232,
-   "conCodice": 231,
+   "trovate": 234,
+   "conCodice": 233,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 1,
+    "pagine": 35,
+    "trovate": 234,
+    "conCodice": 233,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 1,
@@ -1841,16 +1975,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
-   "pagine": 13,
-   "trovate": 50,
-   "conCodice": 29,
+   "d": "2026-12-18",
+   "pagine": 15,
+   "trovate": 49,
+   "conCodice": 26,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 15,
+    "trovate": 49,
+    "conCodice": 26,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -2070,8 +2215,8 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
-   "pagine": 35,
+   "d": "2026-12-18",
+   "pagine": 20,
    "trovate": 48,
    "conCodice": 37,
    "perTitolo": 0,
@@ -2080,6 +2225,17 @@
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 20,
+    "trovate": 48,
+    "conCodice": 37,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 1,
@@ -2348,16 +2504,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
-   "pagine": 14,
-   "trovate": 21,
-   "conCodice": 21,
+   "d": "2026-12-18",
+   "pagine": 31,
+   "trovate": 20,
+   "conCodice": 19,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 31,
+    "trovate": 20,
+    "conCodice": 19,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 1,
@@ -2514,16 +2681,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
-   "pagine": 28,
+   "d": "2026-12-18",
+   "pagine": 22,
    "trovate": 3,
    "conCodice": 3,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 2
+   "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 22,
+    "trovate": 3,
+    "conCodice": 3,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 1,
@@ -2672,7 +2850,7 @@
  "gitschberg-jochtal.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -2682,6 +2860,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -2866,16 +3055,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
-   "pagine": 7,
-   "trovate": 7,
-   "conCodice": 7,
+   "d": "2026-12-18",
+   "pagine": 2,
+   "trovate": 3,
+   "conCodice": 3,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 2,
+    "trovate": 3,
+    "conCodice": 3,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -2979,6 +3179,13 @@
  },
  "merano-suedtirol.it": {
   "nuovi": [
+   {
+    "d": "2026-12-18",
+    "id": "odh-2F33B755",
+    "t": "Cinema in lingua tedesca: Atmoshere",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-2F33B75510E74676A6B5C21D2EEE5176-e-movie-in-german-language-atmoshere.html",
+    "quando": "2026-12-18"
+   },
    {
     "d": "2026-12-17",
     "id": "odh-18DF2D0C",
@@ -3391,26 +3598,30 @@
     "t": "Liechtr'zeit · È Natale a S. Leonardo: Mercatino dell’Avvento & musica dal vivo",
     "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-3B5C4DEBABDA48FC882F1F97FF79AC87-e-liechtr-zeit-advent-market-live-music.html",
     "quando": "2026-12-12"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-41184A7F",
-    "t": "In lingua tedesca: Lettura “guerrilla” all’Urania Merano",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-41184A7FB5084E1CA3D9291945F47BAC-e-in-german-language-guerrilla-reading-at-the-urania-merano.html",
-    "quando": "2026-12-11"
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "pagine": 28,
-   "trovate": 123,
-   "conCodice": 123,
+   "trovate": 131,
+   "conCodice": 131,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 1,
+    "pagine": 28,
+    "trovate": 131,
+    "conCodice": 131,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 4,
@@ -3703,16 +3914,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
-   "pagine": 34,
-   "trovate": 84,
-   "conCodice": 67,
+   "d": "2026-12-18",
+   "pagine": 35,
+   "trovate": 97,
+   "conCodice": 70,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 97,
+    "conCodice": 70,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -3849,6 +4071,13 @@
  },
  "suedtirols-sueden.info": {
   "nuovi": [
+   {
+    "d": "2026-12-18",
+    "id": "odh-48B63A46",
+    "t": "Avventura invernale nel paradiso escursionistico di Anterivo",
+    "u": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/48B63A46D2574C08BF6063726E214A1E-avventura-invernale-nel-paradiso-escursionistico-di-anterivo.html?date=2026-12-29",
+    "quando": "2026-12-29"
+   },
    {
     "d": "2026-12-17",
     "id": "odh-6AFC5A47",
@@ -4019,16 +4248,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "pagine": 35,
-   "trovate": 57,
-   "conCodice": 57,
+   "trovate": 56,
+   "conCodice": 56,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 1,
+    "pagine": 35,
+    "trovate": 56,
+    "conCodice": 56,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 4,
@@ -4166,8 +4406,8 @@
  "brixen.org": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-17",
-   "pagine": 35,
+   "d": "2026-12-18",
+   "pagine": 34,
    "trovate": 3,
    "conCodice": 0,
    "perTitolo": 0,
@@ -4176,6 +4416,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 34,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -4303,16 +4554,27 @@
  "ritten.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-17",
-   "pagine": 1,
-   "trovate": 0,
+   "d": "2026-12-18",
+   "pagine": 35,
+   "trovate": 23,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 1
+   "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 23,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -4439,7 +4701,7 @@
  "christmasvalley.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "pagine": 33,
    "trovate": 66,
    "conCodice": 3,
@@ -4449,6 +4711,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 33,
+    "trovate": 66,
+    "conCodice": 3,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -4575,7 +4848,7 @@
  "odlesdolomites.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -4585,6 +4858,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -4711,7 +4995,7 @@
  "kloster-neustift.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "pagine": 11,
    "trovate": 3,
    "conCodice": 0,
@@ -4721,6 +5005,17 @@
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 11,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -4847,7 +5142,7 @@
  "hcpustertal.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-17",
+   "d": "2026-12-18",
    "pagine": 8,
    "trovate": 0,
    "conCodice": 0,
@@ -4857,6 +5152,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 8,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": true,
+    "errori": 1
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,
@@ -4972,16 +5278,27 @@
  "christbahnl.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-17",
-   "pagine": 1,
-   "trovate": 0,
+   "d": "2026-12-18",
+   "pagine": 35,
+   "trovate": 23,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 1
+   "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-18",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 23,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-17",
     "collegatiOggi": 0,

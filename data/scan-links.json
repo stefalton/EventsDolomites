@@ -4684,7 +4684,9 @@
   },
   "CF9703DA64524807AA9236A1A87E2FEF": {
    "loc": {
-    "it": "https://www.gsieser-tal.com/it/eventi/CF9703DA64524807AA9236A1A87E2FEF-34esima-maratona-dei-canederli-della-val-casies.html?date=2027-01-17"
+    "it": "https://www.gsieser-tal.com/it/eventi/CF9703DA64524807AA9236A1A87E2FEF-34esima-maratona-dei-canederli-della-val-casies.html?date=2027-01-17",
+    "de": "https://www.gsieser-tal.com/de/veranstaltungen/CF9703DA64524807AA9236A1A87E2FEF-34-gsieser-knoedelmarathon.html",
+    "en": "https://www.gsieser-tal.com/en/events/CF9703DA64524807AA9236A1A87E2FEF-34th-the-gsiesertal-valley-dumpling-marathon.html"
    },
    "site": "gsieser-tal.com"
   },
@@ -4837,6 +4839,60 @@
     "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/6AFC5A47420A4F53AB2BCE80B5968837-margreider-laternenadvent.html"
    },
    "site": "suedtirols-sueden.info"
+  },
+  "1DF01D757E1144A49A8332D8550B2089": {
+   "loc": {
+    "it": "https://www.dreizinnen.com/it/eventi/corso-di-valanghe-per-principianti-e-livelli-leggermente-avanzati_44442",
+    "de": "https://www.dreizinnen.com/de/event/skitourencoaching-fr-einsteigerinnen-und-leicht-fortgeschrittene_44442",
+    "en": "https://www.dreizinnen.com/en/events/ski-touring-coaching-for-beginners-and-interm_44442"
+   },
+   "site": "dreizinnen.com"
+  },
+  "90DB286E3299439893BE8CB3F0FEC460": {
+   "loc": {
+    "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-90DB286E3299439893BE8CB3F0FEC460-toul-yoga-morning-flow.html?date=2027-01-08",
+    "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-90DB286E3299439893BE8CB3F0FEC460-toul-yoga-morning-flow.html?date=2027-01-08",
+    "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-90DB286E3299439893BE8CB3F0FEC460-toul-yoga-morning-flow.html?date=2027-01-08"
+   },
+   "site": "ahrntal.com"
+  },
+  "C7B78612DB234B2DB8EDA6EA4DB25FA6": {
+   "loc": {
+    "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-C7B78612DB234B2DB8EDA6EA4DB25FA6-toul-yoga-slow-nature.html?date=2027-01-08",
+    "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-C7B78612DB234B2DB8EDA6EA4DB25FA6-toul-yoga-slow-nature.html?date=2027-01-08",
+    "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-C7B78612DB234B2DB8EDA6EA4DB25FA6-toul-yoga-slow-nature.html?date=2027-01-08"
+   },
+   "site": "ahrntal.com"
+  },
+  "096A6CC9A7A346EDA0299249B39D9713": {
+   "loc": {
+    "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-096A6CC9A7A346EDA0299249B39D9713-klausberg-il-tappeto-bianco.html?date=2027-01-08"
+   },
+   "site": "ahrntal.com"
+  },
+  "9F63266CC9FA44C2BF11408BCF847F65": {
+   "loc": {
+    "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-9F63266CC9FA44C2BF11408BCF847F65-toul-yoga-mantra-vibes-healing-through-sound.html?date=2027-01-08",
+    "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-9F63266CC9FA44C2BF11408BCF847F65-toul-yoga-mantra-vibes-healing-through-sound.html?date=2027-01-08",
+    "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-9F63266CC9FA44C2BF11408BCF847F65-toul-yoga-mantra-vibes-healing-through-sound.html?date=2027-01-08"
+   },
+   "site": "ahrntal.com"
+  },
+  "2F33B75510E74676A6B5C21D2EEE5176": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-2F33B75510E74676A6B5C21D2EEE5176-e-movie-in-german-language-atmoshere.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-2F33B75510E74676A6B5C21D2EEE5176-e-movie-in-german-language-atmoshere.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-2F33B75510E74676A6B5C21D2EEE5176-e-movie-in-german-language-atmoshere.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "48B63A46D2574C08BF6063726E214A1E": {
+   "loc": {
+    "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/48B63A46D2574C08BF6063726E214A1E-avventura-invernale-nel-paradiso-escursionistico-di-anterivo.html?date=2026-12-29",
+    "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/48B63A46D2574C08BF6063726E214A1E-winterabenteuer-im-wanderparadies-altrei.html",
+    "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/48B63A46D2574C08BF6063726E214A1E-winter-adventures-in-the-hiking-paradise-of-altrei.html"
+   },
+   "site": "suedtirols-sueden.info"
   }
  },
  "odh-EC82D387": {
@@ -4848,32 +4904,32 @@
   "d": "2026-12-04"
  },
  "_ultimaScansione": {
-  "natalealana.it": "2026-12-17",
-  "dreizinnen.com": "2026-12-17",
-  "klausen.it": "2026-12-17",
-  "sterzing.com": "2026-12-17",
-  "ratschings.info": "2026-12-17",
-  "gossensass.org": "2026-12-17",
-  "caldaro.info": "2026-12-17",
-  "gsieser-tal.com": "2026-12-17",
+  "natalealana.it": "2026-12-18",
+  "dreizinnen.com": "2026-12-18",
+  "klausen.it": "2026-12-18",
+  "sterzing.com": "2026-12-18",
+  "ratschings.info": "2026-12-18",
+  "gossensass.org": "2026-12-18",
+  "caldaro.info": "2026-12-18",
+  "gsieser-tal.com": "2026-12-18",
   "kastelruth.com": "2026-12-05",
-  "olang.com": "2026-12-17",
-  "antholzertal.com": "2026-12-17",
-  "bruneck.com": "2026-12-17",
-  "kiens.bz": "2026-12-17",
-  "ahrntal.com": "2026-12-17",
-  "gitschberg-jochtal.com": "2026-12-17",
-  "merano-suedtirol.it": "2026-12-17",
-  "suedtirols-sueden.info": "2026-12-17",
-  "lanaregion.it": "2026-12-17",
-  "brixen.org": "2026-12-17",
-  "ritten.com": "2026-12-17",
-  "christmasvalley.it": "2026-12-17",
-  "odlesdolomites.com": "2026-12-17",
-  "kloster-neustift.it": "2026-12-17",
-  "hcpustertal.com": "2026-12-17",
-  "christbahnl.it": "2026-12-17",
-  "sanvigilio.com": "2026-12-17",
+  "olang.com": "2026-12-18",
+  "antholzertal.com": "2026-12-18",
+  "bruneck.com": "2026-12-18",
+  "kiens.bz": "2026-12-18",
+  "ahrntal.com": "2026-12-18",
+  "gitschberg-jochtal.com": "2026-12-18",
+  "merano-suedtirol.it": "2026-12-18",
+  "suedtirols-sueden.info": "2026-12-18",
+  "lanaregion.it": "2026-12-18",
+  "brixen.org": "2026-12-18",
+  "ritten.com": "2026-12-18",
+  "christmasvalley.it": "2026-12-18",
+  "odlesdolomites.com": "2026-12-18",
+  "kloster-neustift.it": "2026-12-18",
+  "hcpustertal.com": "2026-12-18",
+  "christbahnl.it": "2026-12-18",
+  "sanvigilio.com": "2026-12-18",
   "hofburg.it": "2026-12-17",
   "filmclub.it": "2026-12-17",
   "reschensee.com": "2026-12-17",
