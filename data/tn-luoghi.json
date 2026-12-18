@@ -881,5 +881,11 @@
   "lat": 46.364919,
   "lon": 11.035646,
   "a": "P.za Navarrino, 2 - 38023 Cles (TN)"
+ },
+ "https://www.comune.cles.tn.it/api/openapi/vivere-il-comune/luoghi/f4605ce7fe476a9281281ba16fbdea95#Cinema-Teatro-Cles": {
+  "n": "Cinema Teatro Cles",
+  "lat": 46.366242,
+  "lon": 11.036016,
+  "a": "Via Marconi, 26 - 38023 Cles (TN)"
  }
 }

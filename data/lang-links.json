@@ -5683,5 +5683,28 @@
    "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-90DB286E3299439893BE8CB3F0FEC460-toul-yoga-morning-flow.html?date=2027-01-08"
   },
   "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/vietato-annoiarsi": {
+  "f": "2026-12-18",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.dreizinnen.com/it/eventi/capodanno-a-braies_22105": {
+  "f": "2026-12-18",
+  "alt": {
+   "en": "https://www.dreizinnen.com/en/events/pragsbraies-new-years-eve-2026-into-the-new-year-together_22105",
+   "de": "https://www.dreizinnen.com/de/event/pragser-bergsilvester-2026-gemeinsam-ins-neue-jahr_22105"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/concerto-e-premiazione-del-concorso-internazionale-di-composizione-dante-moro": {
+  "f": "2026-12-18",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/il-magico-laboratorio-degli-elfi": {
+  "f": "2026-12-18",
+  "alt": {},
+  "ok": false
  }
 }
