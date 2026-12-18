@@ -186,21 +186,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/visa-fis-snowboard-alpine-worldcup-carezza": {
-   "f": "2026-12-13",
-   "d": [
-    "2026-12-17"
-   ],
-   "times": {
-    "2026-12-17": "09:00"
-   },
-   "name": {
-    "it": "VISA FIS Snowboard Alpine Worldcup Carezza",
-    "de": "VISA FIS Snowboard Alpine Worldcup Carezza",
-    "en": "VISA FIS Snowboard Alpine Worldcup Carezza"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/coppa-europa-di-sci-alpino-maschile": {
    "f": "2026-12-13",
    "d": [
@@ -1257,6 +1242,19 @@
     "en": "Penta-Natale in Fassa"
    },
    "luogo": "Moena"
+  },
+  "https://www.fassa.com/it/eventi/voci-di-enrosadira": {
+   "f": "2026-12-18",
+   "d": [
+    "2026-12-18"
+   ],
+   "times": {
+    "2026-12-18": "18:30"
+   },
+   "name": {
+    "it": "Voci di Enrosadira"
+   },
+   "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   }
  }
 }

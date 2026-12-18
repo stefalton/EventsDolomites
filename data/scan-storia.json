@@ -102,25 +102,25 @@
   ],
   "ultima": {
    "d": "2026-12-18",
-   "pagine": 28,
-   "trovate": 247,
-   "conCodice": 232,
+   "pagine": 11,
+   "trovate": 121,
+   "conCodice": 106,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 6
+   "errori": 1
   },
   "storico": [
    {
     "d": "2026-12-18",
     "collegatiOggi": 3,
-    "pagine": 28,
-    "trovate": 247,
-    "conCodice": 232,
+    "pagine": 11,
+    "trovate": 121,
+    "conCodice": 106,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 6
+    "errori": 1
    },
    {
     "d": "2026-12-17",
@@ -286,9 +286,9 @@
   ],
   "ultima": {
    "d": "2026-12-18",
-   "pagine": 1,
-   "trovate": 0,
-   "conCodice": 0,
+   "pagine": 35,
+   "trovate": 97,
+   "conCodice": 97,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -298,9 +298,9 @@
    {
     "d": "2026-12-18",
     "collegatiOggi": 0,
-    "pagine": 1,
-    "trovate": 0,
-    "conCodice": 0,
+    "pagine": 35,
+    "trovate": 97,
+    "conCodice": 97,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -544,7 +544,7 @@
   "storico": [
    {
     "d": "2026-12-18",
-    "collegatiOggi": 1,
+    "collegatiOggi": 2,
     "pagine": 35,
     "trovate": 40,
     "conCodice": 26,
@@ -703,24 +703,24 @@
   "ultima": {
    "d": "2026-12-18",
    "pagine": 35,
-   "trovate": 18,
+   "trovate": 19,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 3
+   "errori": 0
   },
   "storico": [
    {
     "d": "2026-12-18",
     "collegatiOggi": 0,
     "pagine": 35,
-    "trovate": 18,
+    "trovate": 19,
     "conCodice": 0,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 3
+    "errori": 0
    },
    {
     "d": "2026-12-17",
@@ -1133,9 +1133,9 @@
   ],
   "ultima": {
    "d": "2026-12-18",
-   "pagine": 25,
-   "trovate": 116,
-   "conCodice": 116,
+   "pagine": 15,
+   "trovate": 82,
+   "conCodice": 82,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1145,9 +1145,9 @@
    {
     "d": "2026-12-18",
     "collegatiOggi": 0,
-    "pagine": 25,
-    "trovate": 116,
-    "conCodice": 116,
+    "pagine": 15,
+    "trovate": 82,
+    "conCodice": 82,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1756,8 +1756,8 @@
   "ultima": {
    "d": "2026-12-18",
    "pagine": 35,
-   "trovate": 234,
-   "conCodice": 233,
+   "trovate": 231,
+   "conCodice": 230,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1768,8 +1768,8 @@
     "d": "2026-12-18",
     "collegatiOggi": 1,
     "pagine": 35,
-    "trovate": 234,
-    "conCodice": 233,
+    "trovate": 231,
+    "conCodice": 230,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1983,9 +1983,9 @@
   ],
   "ultima": {
    "d": "2026-12-18",
-   "pagine": 15,
-   "trovate": 49,
-   "conCodice": 26,
+   "pagine": 13,
+   "trovate": 48,
+   "conCodice": 24,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1995,9 +1995,9 @@
    {
     "d": "2026-12-18",
     "collegatiOggi": 0,
-    "pagine": 15,
-    "trovate": 49,
-    "conCodice": 26,
+    "pagine": 13,
+    "trovate": 48,
+    "conCodice": 24,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -2151,6 +2151,13 @@
  "antholzertal.com": {
   "nuovi": [
    {
+    "d": "2026-12-18",
+    "id": "odh-56845AB1",
+    "t": "Biathlon per tutti - tiro al poligono",
+    "u": "https://www.antholzertal.com/it/eventi/biathlon-per-tutti-tiro-al-poligono_40767",
+    "quando": "2026-12-20"
+   },
+   {
     "d": "2026-12-17",
     "id": "odh-2B674C89",
     "t": "Biathlon Coppa Alto Adige",
@@ -2223,9 +2230,9 @@
   ],
   "ultima": {
    "d": "2026-12-18",
-   "pagine": 20,
-   "trovate": 48,
-   "conCodice": 37,
+   "pagine": 21,
+   "trovate": 47,
+   "conCodice": 36,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -2234,10 +2241,10 @@
   "storico": [
    {
     "d": "2026-12-18",
-    "collegatiOggi": 0,
-    "pagine": 20,
-    "trovate": 48,
-    "conCodice": 37,
+    "collegatiOggi": 1,
+    "pagine": 21,
+    "trovate": 47,
+    "conCodice": 36,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -2512,9 +2519,9 @@
   ],
   "ultima": {
    "d": "2026-12-18",
-   "pagine": 31,
-   "trovate": 20,
-   "conCodice": 19,
+   "pagine": 18,
+   "trovate": 21,
+   "conCodice": 21,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -2524,9 +2531,9 @@
    {
     "d": "2026-12-18",
     "collegatiOggi": 0,
-    "pagine": 31,
-    "trovate": 20,
-    "conCodice": 19,
+    "pagine": 18,
+    "trovate": 21,
+    "conCodice": 21,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -2689,25 +2696,25 @@
   ],
   "ultima": {
    "d": "2026-12-18",
-   "pagine": 22,
+   "pagine": 25,
    "trovate": 3,
    "conCodice": 3,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 1
+   "errori": 2
   },
   "storico": [
    {
     "d": "2026-12-18",
     "collegatiOggi": 0,
-    "pagine": 22,
+    "pagine": 25,
     "trovate": 3,
     "conCodice": 3,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 1
+    "errori": 2
    },
    {
     "d": "2026-12-17",
@@ -3188,6 +3195,125 @@
   "nuovi": [
    {
     "d": "2026-12-18",
+    "id": "odh-A7108863",
+    "t": "DJ Armino LIVE",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A7108863F31B46589828B5014A11D89D-e-dj-armino-live.html",
+    "quando": "2027-01-09"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-17A03C69",
+    "t": "Messner Stadele",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-17A03C695D884FA8975A65C716E39910-e-messner-stadele.html",
+    "quando": "2026-12-19"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-9B974BB4",
+    "t": "Vendita di alberi di Natale",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-9B974BB4904A4AC7BF2C224A9852C48C-e-christmas-tree-sale.html",
+    "quando": "2026-12-20"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-9DB9A606",
+    "t": "Sentiero di Avvento fino alla Cappella di Sant’Antonio",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-9DB9A606ECA7475DA170039BC0770D27-e-advent-walk-to-the-antonius-chapel.html",
+    "quando": "2026-12-20"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-F1C3E1A1",
+    "t": "Musica dal vivo: Danima",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-F1C3E1A1608344D68D7C252631935BE5-e-live-music-danima.html",
+    "quando": "2026-12-19"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-544E132B",
+    "t": "Musica dal vivo: Brennet Liab – Ensemble d'ottoni",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-544E132BE44D4BCF80E51D8B5CC24D0B-e-live-music-brennet-liab-brass-ensemble.html",
+    "quando": "2026-12-20"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-3C6687DB",
+    "t": "Laboratorio creativo con il vivaio Unterweger: La magia del Natale da...",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-3C6687DBBE8B4D13ACFAC921E10E4AE5-e-creative-workshop-with-unterweger-gardens-nature-s-christmas-magic.html",
+    "quando": "2026-12-19"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-7EB79475",
+    "t": "Cinema in lingua tedesca: Auf der Suche nach der Weihnachtswerkstatt",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-7EB7947589DB484E879CFE40D5876EAC-e-movie-in-german-language-auf-der-suche-nach-der-weihnachtswerkstatt.html",
+    "quando": "2026-12-20"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-76717EB4",
+    "t": "Liechtr'zeit · Intrattenimento musicale & teatro natalizio",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-76717EB421394E43AB98EAFC252F5B4E-e-liechtr-zeit-brass-music-christmas-theatre.html",
+    "quando": "2026-12-20"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-27B40CF1",
+    "t": "Liechtr'zeit · È Natale a S. Leonardo: concerto & lettura musicale",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-27B40CF1DEB147D7BF25D13F2505CBC6-e-liechtr-zeit-it-s-christmas-in-st-leonhard-concert-musical-reading.html",
+    "quando": "2026-12-19"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-49914133",
+    "t": "Discovering Morricone",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-49914133263341E4B77DAFA314E82071-e-discovering-morricone.html",
+    "quando": "2027-01-09"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-0487CEA2",
+    "t": "Mårtiner Sternstundn · Mercatino, giochi per famiglie e cabaret natalizio",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-0487CEA2ACA14BC2A122437ACA17A5C4-e-m-rtiner-sternstundn-christmas-market-family-games-christmas-cabaret.html",
+    "quando": "2026-12-20"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-B806340C",
+    "t": "\"Mårtiner Sternstundn\" · Mercatino, teatro per bambini e spettacolo natalizio",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-B806340C8CCA47E786028776B73818CF-e--m-rtiner-sternstundn-christmas-market-children-s-theatre-christmas-show.html",
+    "quando": "2026-12-19"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-9C0959E0",
+    "t": "Casetta di Goldy -  Decorazioni per l’albero (stelle)",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-9C0959E080E04145A731AEAB5B76C547-e-goldy-s-house-christmas-tree-decorations-stars.html",
+    "quando": "2026-12-20"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-99FF3759",
+    "t": "Concerto natalizio: Dios està aquì",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-99FF3759A140483481E45539EAD4A349-e-christmas-concert-dios-esta-aqui.html",
+    "quando": "2026-12-19"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-51E38275",
+    "t": "Merano Vitae: disciplina Rio Abierto",
+    "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-51E38275FE694A4596F47A7B7E7957D9-e-merano-vitae-disziplin-rio-abierto.html",
+    "quando": "2026-12-19"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-6AE7CA62",
+    "t": "Concerto d'avvento",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-6AE7CA6288C54D0195EB8E15E186AF87-e-advent-concert.html",
+    "quando": "2026-12-19"
+   },
+   {
+    "d": "2026-12-18",
     "id": "odh-2F33B755",
     "t": "Cinema in lingua tedesca: Atmoshere",
     "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-2F33B75510E74676A6B5C21D2EEE5176-e-movie-in-german-language-atmoshere.html",
@@ -3486,132 +3612,13 @@
     "t": "\"Mårtiner Sternstundn\" · Mercatino, mostra di presepi & programma d’Avvento",
     "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-04F213AD638148FB87D85563A02B6A99-e--m-rtiner-sternstundn-christmas-market-nativity-exhibition-advent-program.html",
     "quando": "2026-12-12"
-   },
-   {
-    "d": "2026-12-12",
-    "id": "odh-712A6FBC",
-    "t": "Casetta di Goldy - Calamite",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-712A6FBC0A6242B1B8D9C602373560FB-e-goldy-s-house-magnets.html",
-    "quando": "2027-01-02"
-   },
-   {
-    "d": "2026-12-12",
-    "id": "odh-CBFB6DA9",
-    "t": "Vendita di alberi di Natale dei Vigili del Fuoco volontari di Narano",
-    "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-CBFB6DA9660C4764BE3C15EC6CCC5E75-e-christbaumverkauf-der-ff-naraun-mit-kleinem-weihnachtsmarkt.html",
-    "quando": "2026-12-13"
-   },
-   {
-    "d": "2026-12-12",
-    "id": "odh-0F2F7AEB",
-    "t": "Liechtr'zeit · Teatro dei burattini con Gernot Nagelschmied",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-0F2F7AEB4E1B4D6E95580735D2B46C7D-e-liechtr-zeit-puppet-theatre-with-gernot-nagelschmied.html",
-    "quando": "2026-12-13"
-   },
-   {
-    "d": "2026-12-12",
-    "id": "odh-2D355EF9",
-    "t": "Concerto in chiesa della banda musicale di Prissiano",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-2D355EF97A5446F2BAF533B0D6D06DFB-e-church-concert-by-the-music-band-of-prissian.html",
-    "quando": "2026-12-12"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-4ABD5C02",
-    "t": "Stand di Vino bruleè",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4ABD5C024C1F48F5ABEF51FA063EF5B8-e-stand-of-mulled-wine.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-C4318337",
-    "t": "Workshop di cucina: preparazione di gnocchi presso il ristorante Kienegg",
-    "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-C43183378FA4405391F7E397FFA0E61A-e-genusswerkstatt-knoedelkochen-im-gasthaus-kienegg.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-BCAC7FDF",
-    "t": "Stand di vin brulè",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-BCAC7FDF412D418BA921BD075F2FF03F-e-mulled-wine-stand.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-2F6C5FC5",
-    "t": "Lunikas Christmas Danceshow",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-2F6C5FC5ED004970991AA22330812615-e-lunikas-christmas-danceshow.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-C4641E3F",
-    "t": "Fascinazione vino: Visita guidata presso la tenuta vinicola Plonerhof",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C4641E3FFAF548B0AA383C98C97085E2-e-the-fascination-of-wine-wine-cellar-tour-at-the-plonerhof-winery.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-477846C9",
-    "t": "Cantina storica Rochele – Una visita guidata unica",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-477846C9D7DB4194937FA92E6787FEC4-e-guided-tour-through-the-rochelehof-adventure-cellar.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-46843556",
-    "t": "Escursione con le lanterne in avvento",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-46843556F0814111B7A22B6BBBB8EBEE-e-guided-excursion-with-lanterns-in-advent.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-FD9501E5",
-    "t": "Mercatino delle pulci Merano via Mainardo",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-FD9501E5BAA1424FB6BBD8E4CC35788A-e-flea-market-merano-via-mainardo.html",
-    "quando": "2026-12-12"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-5BE33947",
-    "t": "Cinema: Il rumore delle cose nuove",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-5BE33947F00949A59A4FAEDDA4FF1CE5-e-movie-in-italian-language-il-rumore-delle-cose-nuove.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-E8D563F5",
-    "t": "Cinema in lingua tedesca: Chopin - Eine Sonate in Paris",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-E8D563F51644455CB37B444D8C73FA03-e-movie-in-german-language-chopin-eine-sonate-in-paris.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-8E9C984C",
-    "t": "Spettacolo teatrale: Eine Weihnachtsgeschichte in lingua tedesca",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-8E9C984C258B4E56874FDFD9CF47FBBB-e-theatre-eine-weihnachtsgeschichte-in-german-language.html",
-    "quando": "2026-12-11"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-3E7ED32F",
-    "t": "Concerto di Capodanno \" Siate abbracciati, milioni!\"",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-3E7ED32F6C1B4A8B8304FC1B0DA7BBB3-e-new-year-s-concert-be-embraced-millions.html",
-    "quando": "2027-01-01"
-   },
-   {
-    "d": "2026-12-11",
-    "id": "odh-3B5C4DEB",
-    "t": "Liechtr'zeit · È Natale a S. Leonardo: Mercatino dell’Avvento & musica dal vivo",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-3B5C4DEBABDA48FC882F1F97FF79AC87-e-liechtr-zeit-advent-market-live-music.html",
-    "quando": "2026-12-12"
    }
   ],
   "ultima": {
    "d": "2026-12-18",
    "pagine": 28,
-   "trovate": 131,
-   "conCodice": 131,
+   "trovate": 134,
+   "conCodice": 134,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -3620,10 +3627,10 @@
   "storico": [
    {
     "d": "2026-12-18",
-    "collegatiOggi": 1,
+    "collegatiOggi": 18,
     "pagine": 28,
-    "trovate": 131,
-    "conCodice": 131,
+    "trovate": 134,
+    "conCodice": 134,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -3922,9 +3929,9 @@
   ],
   "ultima": {
    "d": "2026-12-18",
-   "pagine": 35,
-   "trovate": 97,
-   "conCodice": 70,
+   "pagine": 33,
+   "trovate": 86,
+   "conCodice": 69,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -3934,9 +3941,9 @@
    {
     "d": "2026-12-18",
     "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 97,
-    "conCodice": 70,
+    "pagine": 33,
+    "trovate": 86,
+    "conCodice": 69,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -4078,6 +4085,34 @@
  },
  "suedtirols-sueden.info": {
   "nuovi": [
+   {
+    "d": "2026-12-18",
+    "id": "odh-213D2DA5",
+    "t": "Natale al sentiero Dürer",
+    "u": "https://www.suedtirols-sueden.info/en/info/highlights/events/213D2DA5898548E99EEB5B06B67300EB-christmas-at-the-duerer-trail.html?date=2026-12-19",
+    "quando": "2026-12-19"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-E657F945",
+    "t": "Knödelsonntag",
+    "u": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/E657F9458F4B43189F0BF99350B09237-knoedelsonntag.html?date=2027-01-10",
+    "quando": "2027-01-10"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-D5B1E6FB",
+    "t": "Mercatino delle pulci ad Egna",
+    "u": "https://www.suedtirols-sueden.info/en/info/highlights/events/D5B1E6FBBFF742B2B81C163E8C524815-flea-market-in-neumarkt.html?date=2026-12-19",
+    "quando": "2026-12-19"
+   },
+   {
+    "d": "2026-12-18",
+    "id": "odh-EFB7ADA7",
+    "t": "Magia invernale sulla Malga Cislon",
+    "u": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/EFB7ADA71CA9462E8F70F02FB8E9BBD9-winterzauber-auf-der-cisloner-alm.html?date=2026-12-31",
+    "quando": "2026-12-31"
+   },
    {
     "d": "2026-12-18",
     "id": "odh-48B63A46",
@@ -4257,8 +4292,8 @@
   "ultima": {
    "d": "2026-12-18",
    "pagine": 35,
-   "trovate": 56,
-   "conCodice": 56,
+   "trovate": 57,
+   "conCodice": 57,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -4267,10 +4302,10 @@
   "storico": [
    {
     "d": "2026-12-18",
-    "collegatiOggi": 1,
+    "collegatiOggi": 5,
     "pagine": 35,
-    "trovate": 56,
-    "conCodice": 56,
+    "trovate": 57,
+    "conCodice": 57,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -4414,7 +4449,7 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-18",
-   "pagine": 34,
+   "pagine": 35,
    "trovate": 3,
    "conCodice": 0,
    "perTitolo": 0,
@@ -4426,7 +4461,7 @@
    {
     "d": "2026-12-18",
     "collegatiOggi": 0,
-    "pagine": 34,
+    "pagine": 35,
     "trovate": 3,
     "conCodice": 0,
     "perTitolo": 0,
@@ -5286,8 +5321,8 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-18",
-   "pagine": 35,
-   "trovate": 23,
+   "pagine": 20,
+   "trovate": 9,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -5298,8 +5333,8 @@
    {
     "d": "2026-12-18",
     "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 23,
+    "pagine": 20,
+    "trovate": 9,
     "conCodice": 0,
     "perTitolo": 0,
     "incerti": 0,
