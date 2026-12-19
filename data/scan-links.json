@@ -1314,7 +1314,9 @@
   },
   "CD0943024B3D4FFAB0B7A79F655D7611": {
    "loc": {
-    "it": "https://www.dreizinnen.com/it/eventi/36-dolomites-snow-festival_19464"
+    "it": "https://www.dreizinnen.com/it/eventi/36-dolomites-snow-festival_19464",
+    "de": "https://www.dreizinnen.com/de/event/36-dolomites-snow-festival_19464",
+    "en": "https://www.dreizinnen.com/en/events/36th-dolomites-snow-festival_19464"
    },
    "site": "dreizinnen.com"
   },
@@ -5089,6 +5091,44 @@
     "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/EFB7ADA71CA9462E8F70F02FB8E9BBD9-winter-magic-on-the-cisloner-alm.html"
    },
    "site": "suedtirols-sueden.info"
+  },
+  "1305A54C28864DD2BE09D6C868402A4D": {
+   "loc": {
+    "it": "https://www.dreizinnen.com/it/eventi/mostra-di-presepi-stabinger_21858",
+    "de": "https://www.dreizinnen.com/de/event/krippensammlung-stabinger_21858",
+    "en": "https://www.dreizinnen.com/en/events/nativity-exhibition_21858"
+   },
+   "site": "dreizinnen.com"
+  },
+  "2464B00491CE4293A654D79D61251C41": {
+   "loc": {
+    "it": "https://www.antholzertal.com/it/eventi/ski-alpino-corso-introduttivo-per-bambini-principianti_12486"
+   },
+   "site": "antholzertal.com"
+  },
+  "1D5CA80230FD434CB9A4293D7FDA3511": {
+   "loc": {
+    "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-1D5CA80230FD434CB9A4293D7FDA3511-toul-yoga-inner-glow.html?date=2027-01-09",
+    "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-1D5CA80230FD434CB9A4293D7FDA3511-toul-yoga-inner-glow.html?date=2027-01-09",
+    "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-1D5CA80230FD434CB9A4293D7FDA3511-toul-yoga-inner-glow.html?date=2027-01-09"
+   },
+   "site": "ahrntal.com"
+  },
+  "2700764826064817A839CFD8A418CF3D": {
+   "loc": {
+    "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-2700764826064817A839CFD8A418CF3D-toul-yoga-tantra-movement.html?date=2027-01-09",
+    "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-2700764826064817A839CFD8A418CF3D-toul-yoga-tantra-movement.html?date=2027-01-09",
+    "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-2700764826064817A839CFD8A418CF3D-toul-yoga-tantra-movement.html?date=2027-01-09"
+   },
+   "site": "ahrntal.com"
+  },
+  "0AB15BEDA51E40729E47A403782DB9EA": {
+   "loc": {
+    "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-0AB15BEDA51E40729E47A403782DB9EA-toul-yoga-kundalini-activation.html?date=2027-01-09",
+    "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-0AB15BEDA51E40729E47A403782DB9EA-toul-yoga-kundalini-activation.html?date=2027-01-09",
+    "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-0AB15BEDA51E40729E47A403782DB9EA-toul-yoga-kundalini-activation.html?date=2027-01-09"
+   },
+   "site": "ahrntal.com"
   }
  },
  "odh-EC82D387": {
@@ -5100,31 +5140,31 @@
   "d": "2026-12-04"
  },
  "_ultimaScansione": {
-  "natalealana.it": "2026-12-18",
-  "dreizinnen.com": "2026-12-18",
-  "klausen.it": "2026-12-18",
-  "sterzing.com": "2026-12-18",
-  "ratschings.info": "2026-12-18",
-  "gossensass.org": "2026-12-18",
-  "caldaro.info": "2026-12-18",
-  "gsieser-tal.com": "2026-12-18",
+  "natalealana.it": "2026-12-19",
+  "dreizinnen.com": "2026-12-19",
+  "klausen.it": "2026-12-19",
+  "sterzing.com": "2026-12-19",
+  "ratschings.info": "2026-12-19",
+  "gossensass.org": "2026-12-19",
+  "caldaro.info": "2026-12-19",
+  "gsieser-tal.com": "2026-12-19",
   "kastelruth.com": "2026-12-05",
-  "olang.com": "2026-12-18",
-  "antholzertal.com": "2026-12-18",
-  "bruneck.com": "2026-12-18",
-  "kiens.bz": "2026-12-18",
-  "ahrntal.com": "2026-12-18",
-  "gitschberg-jochtal.com": "2026-12-18",
-  "merano-suedtirol.it": "2026-12-18",
-  "suedtirols-sueden.info": "2026-12-18",
-  "lanaregion.it": "2026-12-18",
-  "brixen.org": "2026-12-18",
-  "ritten.com": "2026-12-18",
-  "christmasvalley.it": "2026-12-18",
-  "odlesdolomites.com": "2026-12-18",
-  "kloster-neustift.it": "2026-12-18",
-  "hcpustertal.com": "2026-12-18",
-  "christbahnl.it": "2026-12-18",
+  "olang.com": "2026-12-19",
+  "antholzertal.com": "2026-12-19",
+  "bruneck.com": "2026-12-19",
+  "kiens.bz": "2026-12-19",
+  "ahrntal.com": "2026-12-19",
+  "gitschberg-jochtal.com": "2026-12-19",
+  "merano-suedtirol.it": "2026-12-19",
+  "suedtirols-sueden.info": "2026-12-19",
+  "lanaregion.it": "2026-12-19",
+  "brixen.org": "2026-12-19",
+  "ritten.com": "2026-12-19",
+  "christmasvalley.it": "2026-12-19",
+  "odlesdolomites.com": "2026-12-19",
+  "kloster-neustift.it": "2026-12-19",
+  "hcpustertal.com": "2026-12-19",
+  "christbahnl.it": "2026-12-19",
   "sanvigilio.com": "2026-12-18",
   "hofburg.it": "2026-12-18",
   "filmclub.it": "2026-12-18",

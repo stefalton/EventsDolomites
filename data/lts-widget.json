@@ -3421,11 +3421,11 @@
   "links": []
  },
  "HOME:https://www.heimatbuehne.it/": {
-  "f": "2026-12-11",
+  "f": "2026-12-19",
   "links": []
  },
  "HOME:https://fossilia-moelten.it/": {
-  "f": "2026-12-11",
+  "f": "2026-12-19",
   "links": []
  },
  "HOME:https://www.weihnachtsradio.it/": {
@@ -3892,5 +3892,17 @@
    "de": "https://www.instagram.com/p/DSkWw63igh7/?hl=de"
   },
   "url": "https://www.instagram.com/p/DSkWw63igh7/"
+ },
+ "HOME:https://www.snow-festival.com/": {
+  "f": "2026-12-19",
+  "links": [
+   "https://www.snow-festival.com/programm.html"
+  ]
+ },
+ "https://www.snow-festival.com/programm.html": {
+  "f": "2026-12-19",
+  "w": false,
+  "alt": {},
+  "url": "https://www.snow-festival.com/programm"
  }
 }
