@@ -9,12 +9,12 @@
   "ok": true
  },
  "https://www.hcpustertal.com/it/intercable-arena-brunico/": {
-  "f": "2026-12-05",
+  "f": "2026-12-20",
   "alt": {},
   "ok": false
  },
  "https://https://www.kloster-neustift.it/en": {
-  "f": "2026-12-05",
+  "f": "2026-12-20",
   "alt": {},
   "ok": false
  },
@@ -104,12 +104,12 @@
   "ok": true
  },
  "https://www.mercatinodinatalebz.it/de/christkindlmarkt-bozen.htm": {
-  "f": "2026-12-05",
+  "f": "2026-12-20",
   "alt": {},
   "ok": false
  },
  "https://visit.kellereibozen.com/de/685bad73329f1df48439c373?lang=de": {
-  "f": "2026-12-05",
+  "f": "2026-12-20",
   "alt": {},
   "ok": false
  },
@@ -347,7 +347,7 @@
   "ok": false
  },
  "https://www.racines.info/it/attivita-nella-natura/programma-settimanale-guidato/rid-5F60C31D7E07486F99A05FC9652BDC0F-e-come-una-volta-una-suggestiva-fiaccolata-natalizia.html": {
-  "f": "2026-12-05",
+  "f": "2026-12-20",
   "alt": {
    "it": "https://www.racines.info/it/attivita-nella-natura/programma-settimanale-guidato/rid-5F60C31D7E07486F99A05FC9652BDC0F-e-come-una-volta-una-suggestiva-fiaccolata-natalizia.html"
   },
@@ -381,9 +381,9 @@
   "ok": true
  },
  "https://www.racines.info/it/attivita-nella-natura/programma-settimanale-guidato/rid-0399E2B0E597404B83B54EC8F00DEBB7-e-al-ritmo-dell-inverno-alla-scoperta-dello-ski-di-fondo-classico.html": {
-  "f": "2026-12-05",
+  "f": "2026-12-20",
   "alt": {
-   "it": "https://www.racines.info/it/attivita-nella-natura/programma-settimanale-guidato/rid-0399E2B0E597404B83B54EC8F00DEBB7-e-al-ritmo-dell-inverno-alla-scoperta-dello-ski-di-fondo-classico.html"
+   "it": "https://www.racines.info/it/attivita-nella-natura/programma-settimanale-guidato/rid-0399e2b0e597404b83b54ec8f00debb7-e-al-ritmo-dell-inverno-alla-scoperta-dello-ski-di-fondo-classico.html"
   },
   "ok": false
  },
@@ -611,14 +611,14 @@
   "ok": true
  },
  "https://www.venosta.net/it/area-all-ortles.html": {
-  "f": "2026-12-05",
+  "f": "2026-12-20",
   "alt": {
    "it": "https://www.venosta.net/it/area-all-ortles.html"
   },
   "ok": false
  },
  "https://www.riopusteria.it/it/area-vacanze-sci-malghe-rio-pusteria.html": {
-  "f": "2026-12-05",
+  "f": "2026-12-20",
   "alt": {
    "it": "https://www.riopusteria.it/it/inverno/rifugi-malghe-inverno"
   },
@@ -5976,5 +5976,77 @@
   "f": "2026-12-19",
   "alt": {},
   "ok": false
+ },
+ "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-089261574B0143298798CE717EAD46D4-toul-yoga-cold-reset.html?date=2027-01-10": {
+  "f": "2026-12-20",
+  "alt": {
+   "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-089261574B0143298798CE717EAD46D4-toul-yoga-cold-reset.html?date=2027-01-10",
+   "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-089261574B0143298798CE717EAD46D4-toul-yoga-cold-reset.html?date=2027-01-10",
+   "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-089261574B0143298798CE717EAD46D4-toul-yoga-cold-reset.html?date=2027-01-10"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-060778917E154F449D87139721B1D1D3-e-concert-of-the-hafling-and-schenna-youth-brass-band.html": {
+  "f": "2026-12-20",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-060778917E154F449D87139721B1D1D3-e-concert-of-the-hafling-and-schenna-youth-brass-band.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-060778917E154F449D87139721B1D1D3-e-concert-of-the-hafling-and-schenna-youth-brass-band.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-060778917E154F449D87139721B1D1D3-e-concert-of-the-hafling-and-schenna-youth-brass-band.html"
+  },
+  "ok": true
+ },
+ "https://www.antholzertal.com/it/eventi/presepe-vivente-della-banda-giovanile-rasant_241278": {
+  "f": "2026-12-20",
+  "alt": {
+   "de": "https://www.antholzertal.com/de/event/krippenspiel-der-jugendkapelle-rasant_241278",
+   "it": "https://www.antholzertal.com/it/eventi/presepe-vivente-della-banda-giovanile-rasant_241278",
+   "en": "https://www.antholzertal.com/en/events/nativity-play-by-the-rasant-youth-band_241278"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-BE4EFB38BE99449F97435FA3C7E71A81-e-creative-workshops-for-adults-making-a-soapstone-amulet.html": {
+  "f": "2026-12-20",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-BE4EFB38BE99449F97435FA3C7E71A81-e-creative-workshops-for-adults-making-a-soapstone-amulet.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-BE4EFB38BE99449F97435FA3C7E71A81-e-creative-workshops-for-adults-making-a-soapstone-amulet.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-BE4EFB38BE99449F97435FA3C7E71A81-e-creative-workshops-for-adults-making-a-soapstone-amulet.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-0DD0E41749424D0BBB8C47A3D1A5A0E7-e--m-rtiner-sternstundn-a-magical-christmas-christmas-tree-toss.html": {
+  "f": "2026-12-20",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-0DD0E41749424D0BBB8C47A3D1A5A0E7-e--m-rtiner-sternstundn-a-magical-christmas-christmas-tree-toss.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-0DD0E41749424D0BBB8C47A3D1A5A0E7-e--m-rtiner-sternstundn-a-magical-christmas-christmas-tree-toss.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-0DD0E41749424D0BBB8C47A3D1A5A0E7-e--m-rtiner-sternstundn-a-magical-christmas-christmas-tree-toss.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-72B60D707A654F17957EA9AF85AC9EDB-e-moving-concert-merano-town-band-youth-band.html": {
+  "f": "2026-12-20",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-72B60D707A654F17957EA9AF85AC9EDB-e-moving-concert-merano-town-band-youth-band.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-72B60D707A654F17957EA9AF85AC9EDB-e-moving-concert-merano-town-band-youth-band.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-72B60D707A654F17957EA9AF85AC9EDB-e-moving-concert-merano-town-band-youth-band.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4591C7C6F3C448EE903392A30E69D594-e-wiener-johann-strauss-konzert-gala.html": {
+  "f": "2026-12-20",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-4591C7C6F3C448EE903392A30E69D594-e-wiener-johann-strauss-konzert-gala.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-4591C7C6F3C448EE903392A30E69D594-e-wiener-johann-strauss-konzert-gala.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4591C7C6F3C448EE903392A30E69D594-e-wiener-johann-strauss-konzert-gala.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-386FD0C735E24A438A7E3D969990F153-e-advent-concert.html": {
+  "f": "2026-12-20",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-386FD0C735E24A438A7E3D969990F153-e-advent-concert.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-386FD0C735E24A438A7E3D969990F153-e-advent-concert.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-386FD0C735E24A438A7E3D969990F153-e-advent-concert.html"
+  },
+  "ok": true
  }
 }
