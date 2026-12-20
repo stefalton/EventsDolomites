@@ -186,21 +186,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/coppa-europa-di-sci-alpino-maschile": {
-   "f": "2026-12-13",
-   "d": [
-    "2026-12-19"
-   ],
-   "times": {
-    "2026-12-19": "09:30"
-   },
-   "name": {
-    "it": "Coppa Europa di sci alpino maschile",
-    "de": "Europacup Slalom Herren",
-    "en": "Men's European Cup Slalom"
-   },
-   "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/scufoneda": {
    "f": "2026-12-13",
    "d": [
@@ -604,21 +589,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/trilly-e-la-magia-del-natale-1": {
-   "f": "2026-12-14",
-   "d": [
-    "2026-12-19"
-   ],
-   "times": {
-    "2026-12-19": "17:00"
-   },
-   "name": {
-    "it": "Trilly e la magia del Natale",
-    "de": "Trilly und der Zauber von Weihnachten",
-    "en": "Trilly and the Magic of Christmas"
-   },
-   "luogo": "Moena"
-  },
   "https://www.fassa.com/it/eventi/mercatino-natalizio-di-beneficienza": {
    "f": "2026-12-14",
    "d": [
@@ -961,21 +931,6 @@
    },
    "luogo": "Campitello di Fassa"
   },
-  "https://www.fassa.com/it/eventi/armonie-di-cornamuse-1": {
-   "f": "2026-12-16",
-   "d": [
-    "2026-12-19"
-   ],
-   "times": {
-    "2026-12-19": "17:00"
-   },
-   "name": {
-    "it": "Armonie di cornamuse",
-    "de": "Klänge der Dudelsäcke",
-    "en": "Harmonies of bagpipes"
-   },
-   "luogo": "Campitello di Fassa"
-  },
   "https://www.fassa.com/it/eventi/tra-note-e-magia": {
    "f": "2026-12-16",
    "d": [
@@ -988,21 +943,6 @@
     "it": "Tra note e magia",
     "de": "Zwischen Klängen und Magie",
     "en": "Between notes and magic"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
-  "https://www.fassa.com/it/eventi/i-musici-pastori-trio-1": {
-   "f": "2026-12-16",
-   "d": [
-    "2026-12-19"
-   ],
-   "times": {
-    "2026-12-19": "17:30"
-   },
-   "name": {
-    "it": "I Musici Pastori Trio",
-    "de": "Der Trio Musici Pastori",
-    "en": "The Musici Pastori trio"
    },
    "luogo": "Canazei (Alba - Penia)"
   },
@@ -1082,7 +1022,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/the-rising-gospel-choir": {
-   "f": "2026-12-12",
+   "f": "2026-12-20",
    "d": [
     "2027-01-03"
    ],
@@ -1097,7 +1037,7 @@
    "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/caccia-alle-tradizioni": {
-   "f": "2026-12-12",
+   "f": "2026-12-20",
    "d": [
     "2026-12-20"
    ],
@@ -1106,23 +1046,10 @@
    },
    "name": {
     "it": "Caccia alle tradizioni",
-    "de": "Auf der Suche nach Traditionen",
-    "en": "A Hunt for Traditions"
+    "de": "Auf Schatzsuche nach Weihnachtstraditionen",
+    "en": "Christmas traditions treasure hunt"
    },
    "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
-  },
-  "https://www.fassa.com/it/eventi/aspettando-natale-una-storia-alla-volta": {
-   "f": "2026-12-16",
-   "d": [
-    "2026-12-19"
-   ],
-   "times": {
-    "2026-12-19": "10:00"
-   },
-   "name": {
-    "it": "Aspettando Natale... una storia alla volta"
-   },
-   "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/mercatino-sociale-di-natale": {
    "f": "2026-12-16",
@@ -1210,6 +1137,37 @@
     "it": "Quattroquarti",
     "de": "Quattroquarti",
     "en": "Quattroquarti"
+   },
+   "luogo": "Canazei (Alba - Penia)"
+  },
+  "https://www.fassa.com/it/eventi/la-volata-velvet-sunrise": {
+   "f": "2026-12-20",
+   "d": [
+    "2027-01-16",
+    "2027-02-09"
+   ],
+   "times": {
+    "2027-01-16": "07:20"
+   },
+   "name": {
+    "it": "La VolatA Velvet Sunrise",
+    "de": "La VolatA Velvet Sunrise",
+    "en": "La VolatA Velvet Sunrise"
+   },
+   "luogo": "Moena"
+  },
+  "https://www.fassa.com/it/eventi/babbo-natale-arriva-a-maitin": {
+   "f": "2026-12-20",
+   "d": [
+    "2026-12-25"
+   ],
+   "times": {
+    "2026-12-25": "17:00"
+   },
+   "name": {
+    "it": "Babbo Natale arriva a Maitin!",
+    "de": "Der Weihnachtsmann kommt nach Maitin!",
+    "en": "Santa Claus comes to Maitin!"
    },
    "luogo": "Canazei (Alba - Penia)"
   }
