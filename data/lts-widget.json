@@ -3950,5 +3950,25 @@
    "it": "https://www.muestair.ch/it/agenda/calendario"
   },
   "url": "https://www.muestair.ch/agenda/kalender/"
+ },
+ "HOME:https://seelsorgeeinheit-graun.it/": {
+  "f": "2026-12-21",
+  "links": []
+ },
+ "HOME:https://www.apsmontipallidi.it/": {
+  "f": "2026-12-21",
+  "links": [
+   "https://www.apsmontipallidi.it/manifestazioni/le-cinquanta-primavere-del-coro-monti-pallidi/"
+  ]
+ },
+ "https://www.apsmontipallidi.it/manifestazioni/le-cinquanta-primavere-del-coro-monti-pallidi/": {
+  "f": "2026-12-21",
+  "w": false,
+  "alt": {},
+  "url": "https://www.apsmontipallidi.it/manifestazioni/le-cinquanta-primavere-del-coro-monti-pallidi/"
+ },
+ "HOME:https://www.gatscher.it/": {
+  "f": "2026-12-21",
+  "links": []
  }
 }

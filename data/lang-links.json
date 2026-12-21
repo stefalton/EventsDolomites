@@ -3481,12 +3481,12 @@
   "ok": false
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/messa-solenne-canto-te-deum-fine-anno": {
-  "f": "2026-12-06",
+  "f": "2026-12-21",
   "alt": {},
   "ok": false
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/cinema-a-cortina": {
-  "f": "2026-12-06",
+  "f": "2026-12-21",
   "alt": {},
   "ok": false
  },
@@ -3501,7 +3501,7 @@
   "ok": false
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/musiche-natalizie-con-la-cornamusa": {
-  "f": "2026-12-06",
+  "f": "2026-12-21",
   "alt": {},
   "ok": false
  },
@@ -3511,7 +3511,7 @@
   "ok": false
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/attento-al-lupo": {
-  "f": "2026-12-06",
+  "f": "2026-12-21",
   "alt": {},
   "ok": false
  },
@@ -6143,6 +6143,47 @@
    "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/34C70AB28F174B9C9A16DE7229B1104C-silvester-in-salurn.html",
    "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/34C70AB28F174B9C9A16DE7229B1104C-capodanno-a-salorno.html",
    "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/34C70AB28F174B9C9A16DE7229B1104C-new-year-s-eve-in-salurn.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/events/rid-C7BBDEC3EDD542108C98043B6B0CA66B-e-familienprogramm-engel-flechten.html": {
+  "f": "2026-12-21",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/events/rid-C7BBDEC3EDD542108C98043B6B0CA66B-e-familienprogramm-engel-flechten.html",
+   "it": "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/eventi/rid-C7BBDEC3EDD542108C98043B6B0CA66B-e-familienprogramm-engel-flechten.html",
+   "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/events/rid-C7BBDEC3EDD542108C98043B6B0CA66B-e-familienprogramm-engel-flechten.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-103455BE43904F7A86FA8D32C6C04715-e-benefit-concert.html": {
+  "f": "2026-12-21",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-103455BE43904F7A86FA8D32C6C04715-e-benefit-concert.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-103455BE43904F7A86FA8D32C6C04715-e-benefit-concert.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-103455BE43904F7A86FA8D32C6C04715-e-benefit-concert.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/oltre-lo-sguardo-l-arte-di-immaginare": {
+  "f": "2026-12-21",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/events/rid-E4275D42DEEF4E2EA63BF6ADE92B1002-e-dorffuehrung-durch-schenna.html": {
+  "f": "2026-12-21",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/events/rid-E4275D42DEEF4E2EA63BF6ADE92B1002-e-dorffuehrung-durch-schenna.html",
+   "it": "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/eventi/rid-E4275D42DEEF4E2EA63BF6ADE92B1002-e-dorffuehrung-durch-schenna.html",
+   "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/events/rid-E4275D42DEEF4E2EA63BF6ADE92B1002-e-dorffuehrung-durch-schenna.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-66A1100EB99D435BB3CE9B18385DBE00-e-musikgruppe-four.html": {
+  "f": "2026-12-21",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-66A1100EB99D435BB3CE9B18385DBE00-e-musikgruppe-four.html",
+   "it": "https://www.merano-suedtirol.it/it/merano/informazioni-servizi/eventi/mercatini-di-natale-merano/rid-66A1100EB99D435BB3CE9B18385DBE00-e-musikgruppe-four.html",
+   "en": "https://www.merano-suedtirol.it/en/merano/info-service/events/merano-christmas-market/rid-66A1100EB99D435BB3CE9B18385DBE00-e-musikgruppe-four.html"
   },
   "ok": true
  }

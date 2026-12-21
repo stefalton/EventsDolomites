@@ -168,7 +168,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/marcialonga-di-fiemme-e-fassa": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2027-01-29",
     "2027-01-30",
@@ -185,7 +185,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/scufoneda": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2027-03-10",
     "2027-03-14"
@@ -201,7 +201,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/skilv-cup-val-di-fassa": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2027-01-11"
    ],
@@ -216,7 +216,7 @@
    "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/sellaronda-skimarathon": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2027-03-19"
    ],
@@ -231,11 +231,8 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/mercatini-di-natale-a-vigo": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
@@ -248,7 +245,7 @@
     "2027-01-04"
    ],
    "times": {
-    "2026-12-19": "15:30"
+    "2026-12-21": "15:30"
    },
    "name": {
     "it": "Mercatini di Natale a Vigo",
@@ -258,12 +255,12 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/la-via-dei-presepi": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
-    "2026-12-20"
+    "2026-12-25"
    ],
    "times": {
-    "2026-12-20": "16:00"
+    "2026-12-25": "16:00"
    },
    "name": {
     "it": "La via dei presepi",
@@ -273,7 +270,7 @@
    "luogo": "Soraga di Fassa"
   },
   "https://www.fassa.com/it/eventi/arriva-la-befana": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2027-01-05"
    ],
@@ -288,7 +285,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/grande-festa-di-capodanno-a-moena": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2026-12-31"
    ],
@@ -303,7 +300,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/concerto-di-natale-dell-ensemble-canticum-novum": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2026-12-28"
    ],
@@ -318,7 +315,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/concerto-della-bohmische-di-vigo": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2026-12-23"
    ],
@@ -333,7 +330,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/presepe-vivente-itinerante": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2026-12-29"
    ],
@@ -348,7 +345,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/arriva-babbo-natale": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2026-12-26"
    ],
@@ -363,7 +360,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/vich-freestyle-show": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2027-01-04"
    ],
@@ -378,7 +375,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/i-canti-della-stella": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2027-01-04"
    ],
@@ -393,7 +390,7 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/nenie-bucoliche-1": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2026-12-28"
    ],
@@ -408,7 +405,7 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/la-musica-della-vigilia": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2026-12-24"
    ],
@@ -423,7 +420,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/babbo-natale-in-piazza-a-campitello": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2026-12-24"
    ],
@@ -438,7 +435,7 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/babbo-natale-arriva-a-pozza": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2026-12-26"
    ],
@@ -453,7 +450,7 @@
    "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/auguri-di-buon-natale": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2026-12-25"
    ],
@@ -1078,21 +1075,6 @@
    },
    "luogo": "Canazei (Alba - Penia)"
   },
-  "https://www.fassa.com/it/eventi/piu-pericoloso-2": {
-   "f": "2026-12-16",
-   "d": [
-    "2026-12-22"
-   ],
-   "times": {
-    "2026-12-22": "17:30"
-   },
-   "name": {
-    "it": "Più Pericoloso!",
-    "de": "Più Pericoloso!",
-    "en": "Più Pericoloso!"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
   "https://www.fassa.com/it/eventi/quattroquarti-1": {
    "f": "2026-12-16",
    "d": [
@@ -1136,6 +1118,36 @@
     "it": "Babbo Natale arriva a Maitin!",
     "de": "Der Weihnachtsmann kommt nach Maitin!",
     "en": "Santa Claus comes to Maitin!"
+   },
+   "luogo": "Canazei (Alba - Penia)"
+  },
+  "https://www.fassa.com/it/eventi/in-attesa-dell-epifania": {
+   "f": "2026-12-21",
+   "d": [
+    "2027-01-04"
+   ],
+   "times": {
+    "2027-01-04": "21:00"
+   },
+   "name": {
+    "it": "In attesa dell'Epifania",
+    "de": "In Erwartung des Dreikönigstags",
+    "en": "Waiting for Epiphany"
+   },
+   "luogo": "Soraga di Fassa"
+  },
+  "https://www.fassa.com/it/eventi/piu-pericoloso-1": {
+   "f": "2026-12-21",
+   "d": [
+    "2026-12-22"
+   ],
+   "times": {
+    "2026-12-22": "17:30"
+   },
+   "name": {
+    "it": "Più Pericoloso!",
+    "de": "Più Pericoloso!",
+    "en": "Più Pericoloso!"
    },
    "luogo": "Canazei (Alba - Penia)"
   }
