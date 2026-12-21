@@ -1,7 +1,7 @@
 {
  "fassa.com": {
   "https://www.fassa.com/it/eventi/hockey-su-ghiaccio-fassa-falcons-vs-alleghe-hockey": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2026-12-27"
    ],
@@ -16,7 +16,7 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/hockey-su-ghiaccio-fassa-falcons-vs-hc-valpellice-bulldogs": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2027-01-02"
    ],
@@ -31,7 +31,7 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/carnevale-ladino": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2027-01-17"
    ],
@@ -46,7 +46,7 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/queen-the-great-show": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2026-12-27"
    ],
@@ -61,15 +61,14 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/maitin-il-mercatino-di-natale-a-canazei": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
-    "2026-12-13",
-    "2026-12-19",
+    "2026-12-21",
     "2026-12-23",
     "2026-12-26"
    ],
    "times": {
-    "2026-12-13": "11:00"
+    "2026-12-21": "11:00"
    },
    "name": {
     "it": "Maitin: Il Mercatino di Natale a Canazei",
@@ -79,16 +78,16 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/mercatini-di-natale-a-campitello": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
-    "2026-12-19",
+    "2026-12-21",
     "2026-12-24",
     "2026-12-28",
     "2026-12-31",
     "2027-01-04"
    ],
    "times": {
-    "2026-12-19": "15:00"
+    "2026-12-21": "15:00"
    },
    "name": {
     "it": "Mercatini di Natale a Campitello",
@@ -98,7 +97,7 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/capodanno-in-piazza-a-campitello": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2026-12-31"
    ],
@@ -113,12 +112,12 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/presepi-sulle-fontane": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
-    "2026-12-13"
+    "2026-12-26"
    ],
    "times": {
-    "2026-12-13": "08:00"
+    "2026-12-26": "08:00"
    },
    "name": {
     "it": "Presepi sulle fontane",
@@ -128,7 +127,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/moena-vintage-ski-revival": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
     "2027-03-19",
     "2027-03-21"
@@ -144,11 +143,9 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/i-mercatini-di-natale-della-fata": {
-   "f": "2026-12-13",
+   "f": "2026-12-21",
    "d": [
-    "2026-12-13",
-    "2026-12-19",
-    "2026-12-20",
+    "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-26",
@@ -157,10 +154,11 @@
     "2026-12-29",
     "2026-12-30",
     "2027-01-02",
+    "2027-01-03",
     "2027-01-05"
    ],
    "times": {
-    "2026-12-13": "11:00"
+    "2026-12-21": "11:00"
    },
    "name": {
     "it": "I mercatini di Natale della Fata",
@@ -451,21 +449,6 @@
     "it": "Babbo Natale arriva a Pozza",
     "de": "Der Weinachtsmann kommt nach Pozza",
     "en": "Santa Claus comeskommt to Pozza"
-   },
-   "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
-  },
-  "https://www.fassa.com/it/eventi/concerto-di-natale": {
-   "f": "2026-12-13",
-   "d": [
-    "2026-12-20"
-   ],
-   "times": {
-    "2026-12-20": "21:00"
-   },
-   "name": {
-    "it": "Concerto di Natale",
-    "de": "Weihnachtskonzert",
-    "en": "Christmas concert"
    },
    "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   },
@@ -796,21 +779,6 @@
     "en": "On the Wings of Wonder"
    },
    "luogo": "Moena"
-  },
-  "https://www.fassa.com/it/eventi/piu-pericoloso-1": {
-   "f": "2026-12-16",
-   "d": [
-    "2026-12-20"
-   ],
-   "times": {
-    "2026-12-20": "16:30"
-   },
-   "name": {
-    "it": "Più Pericoloso!",
-    "de": "Più Pericoloso!",
-    "en": "Più Pericoloso!"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/trilly-e-la-magia-del-natale": {
    "f": "2026-12-14",

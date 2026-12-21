@@ -654,13 +654,17 @@
   },
   "3F5341EB9BBE411A822EB858BEAAA4BB": {
    "loc": {
-    "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/3F5341EB9BBE411A822EB858BEAAA4BB-un-momento-per-respirare-escursione-invernale-in-fondo-valle-a-racines.html?date=2027-01-20"
+    "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/3F5341EB9BBE411A822EB858BEAAA4BB-un-momento-per-respirare-escursione-invernale-in-fondo-valle-a-racines.html?date=2027-01-20",
+    "de": "https://www.vipiteno.com/de/events/alle-veranstaltungen/veranstaltungskalender.html",
+    "en": "https://www.vipiteno.com/en/events/all-events/event-calendar.html"
    },
    "site": "sterzing.com"
   },
   "E54354ACF34E4359B4684A8906C43185": {
    "loc": {
-    "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/E54354ACF34E4359B4684A8906C43185-teatro-stabile-di-bolzano-autoritratto.html?date=2027-01-20"
+    "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/E54354ACF34E4359B4684A8906C43185-teatro-stabile-di-bolzano-autoritratto.html?date=2027-01-20",
+    "de": "https://www.vipiteno.com/de/events/alle-veranstaltungen/veranstaltungskalender.html",
+    "en": "https://www.vipiteno.com/en/events/all-events/event-calendar.html"
    },
    "site": "sterzing.com"
   },
@@ -5199,6 +5203,94 @@
     "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-4591C7C6F3C448EE903392A30E69D594-e-wiener-johann-strauss-konzert-gala.html"
    },
    "site": "merano-suedtirol.it"
+  },
+  "6A6DB77746BC4AC7941B585F1FE5E6C8": {
+   "loc": {
+    "it": "https://www.antholzertal.com/it/eventi/corso-di-prova-di-sci-di-fondo-con-gerold_35617",
+    "de": "https://www.antholzertal.com/de/event/langlauf-schnupperkurs-mit-gerold_35617",
+    "en": "https://www.antholzertal.com/en/events/cross-country-skiing-taster-course-with-gerold_35617"
+   },
+   "site": "antholzertal.com"
+  },
+  "103455BE43904F7A86FA8D32C6C04715": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-103455BE43904F7A86FA8D32C6C04715-e-benefit-concert.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "F1FF21CFE87847CFA22A02841948E170": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-F1FF21CFE87847CFA22A02841948E170-e-film-in-italian-civil-war.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-F1FF21CFE87847CFA22A02841948E170-e-film-in-italian-civil-war.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-F1FF21CFE87847CFA22A02841948E170-e-film-in-italian-civil-war.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "EC30941A70E24ED7BABB9E92F4DDE401": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-EC30941A70E24ED7BABB9E92F4DDE401-e-january-delight-weeks-welcome-drink-in-the-schwemmalm-skiing-area.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-EC30941A70E24ED7BABB9E92F4DDE401-e-january-delight-weeks-welcome-drink-in-the-schwemmalm-skiing-area.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-EC30941A70E24ED7BABB9E92F4DDE401-e-january-delight-weeks-welcome-drink-in-the-schwemmalm-skiing-area.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "16F57CC062FF465B84981C51AD3FAC8C": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-16F57CC062FF465B84981C51AD3FAC8C-e-theatre-play-in-italian-autoritratto.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-16F57CC062FF465B84981C51AD3FAC8C-e-theatre-play-in-italian-autoritratto.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-16F57CC062FF465B84981C51AD3FAC8C-e-theatre-play-in-italian-autoritratto.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "A4D519A02ABA4D80B6B781FA44FF33B5": {
+   "loc": {
+    "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/A4D519A02ABA4D80B6B781FA44FF33B5-christmas-in-the-stable.html?date=2026-12-25",
+    "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/A4D519A02ABA4D80B6B781FA44FF33B5-natale-nella-stalla.html",
+    "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/A4D519A02ABA4D80B6B781FA44FF33B5-weihnachten-im-stall.html"
+   },
+   "site": "suedtirols-sueden.info"
+  },
+  "34C70AB28F174B9C9A16DE7229B1104C": {
+   "loc": {
+    "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/34C70AB28F174B9C9A16DE7229B1104C-new-year-s-eve-in-salurn.html?date=2026-12-31",
+    "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/34C70AB28F174B9C9A16DE7229B1104C-capodanno-a-salorno.html",
+    "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/34C70AB28F174B9C9A16DE7229B1104C-silvester-in-salurn.html"
+   },
+   "site": "suedtirols-sueden.info"
+  },
+  "C33036DE7D434D36A0189F0F963435E8": {
+   "loc": {
+    "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/C33036DE7D434D36A0189F0F963435E8-silvesterparty.html?date=2026-12-31",
+    "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/C33036DE7D434D36A0189F0F963435E8-festa-di-capodanno.html",
+    "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/C33036DE7D434D36A0189F0F963435E8-new-year-s-party.html"
+   },
+   "site": "suedtirols-sueden.info"
+  },
+  "1715F181E79547A6B71152FEE275109E": {
+   "loc": {
+    "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/1715F181E79547A6B71152FEE275109E-nuijohrs-kliaber-fete.html?date=2026-12-31",
+    "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/1715F181E79547A6B71152FEE275109E-festa-capodanno-kliaber.html",
+    "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/1715F181E79547A6B71152FEE275109E-nuijohrs-kliaber-party.html"
+   },
+   "site": "suedtirols-sueden.info"
+  },
+  "FCCC5A6FB7F84AB49E97B78C334444E3": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/rid-FCCC5A6FB7F84AB49E97B78C334444E3-e-weinerlebnis-fuer-gruppen-exklusive-kellerfuehrung-mit-individueller-verkostung.html"
+   },
+   "site": "lanaregion.it"
+  },
+  "A97E8DDAA3674AE39767715CBD895949": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/rid-A97E8DDAA3674AE39767715CBD895949-e-weinverkostung-mit-360-aussicht-in-der-panorama-oenothek-der-kellerei-meran.html"
+   },
+   "site": "lanaregion.it"
+  },
+  "9AE135754EAA49A292CBD8152242C3DB": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/rid-9AE135754EAA49A292CBD8152242C3DB-e-weinverkostung-im-zentrum-von-meran-city-vinothek-der-kellerei-meran.html"
+   },
+   "site": "lanaregion.it"
   }
  },
  "odh-EC82D387": {
@@ -5210,30 +5302,30 @@
   "d": "2026-12-04"
  },
  "_ultimaScansione": {
-  "natalealana.it": "2026-12-20",
-  "dreizinnen.com": "2026-12-20",
-  "klausen.it": "2026-12-20",
-  "sterzing.com": "2026-12-20",
-  "ratschings.info": "2026-12-20",
-  "gossensass.org": "2026-12-20",
-  "caldaro.info": "2026-12-20",
-  "gsieser-tal.com": "2026-12-20",
+  "natalealana.it": "2026-12-21",
+  "dreizinnen.com": "2026-12-21",
+  "klausen.it": "2026-12-21",
+  "sterzing.com": "2026-12-21",
+  "ratschings.info": "2026-12-21",
+  "gossensass.org": "2026-12-21",
+  "caldaro.info": "2026-12-21",
+  "gsieser-tal.com": "2026-12-21",
   "kastelruth.com": "2026-12-05",
-  "olang.com": "2026-12-20",
-  "antholzertal.com": "2026-12-20",
-  "bruneck.com": "2026-12-20",
-  "kiens.bz": "2026-12-20",
-  "ahrntal.com": "2026-12-20",
-  "gitschberg-jochtal.com": "2026-12-20",
-  "merano-suedtirol.it": "2026-12-20",
-  "suedtirols-sueden.info": "2026-12-20",
-  "lanaregion.it": "2026-12-20",
-  "brixen.org": "2026-12-20",
-  "ritten.com": "2026-12-20",
-  "christmasvalley.it": "2026-12-20",
-  "odlesdolomites.com": "2026-12-20",
-  "kloster-neustift.it": "2026-12-20",
-  "hcpustertal.com": "2026-12-20",
+  "olang.com": "2026-12-21",
+  "antholzertal.com": "2026-12-21",
+  "bruneck.com": "2026-12-21",
+  "kiens.bz": "2026-12-21",
+  "ahrntal.com": "2026-12-21",
+  "gitschberg-jochtal.com": "2026-12-21",
+  "merano-suedtirol.it": "2026-12-21",
+  "suedtirols-sueden.info": "2026-12-21",
+  "lanaregion.it": "2026-12-21",
+  "brixen.org": "2026-12-21",
+  "ritten.com": "2026-12-21",
+  "christmasvalley.it": "2026-12-21",
+  "odlesdolomites.com": "2026-12-21",
+  "kloster-neustift.it": "2026-12-21",
+  "hcpustertal.com": "2026-12-21",
   "christbahnl.it": "2026-12-20",
   "sanvigilio.com": "2026-12-20",
   "hofburg.it": "2026-12-20",

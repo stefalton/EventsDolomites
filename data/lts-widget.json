@@ -721,7 +721,7 @@
   "links": []
  },
  "HOME:https://www.kellerei-kurtatsch.it/": {
-  "f": "2026-12-06",
+  "f": "2026-12-21",
   "links": []
  },
  "HOME:https://www.alpenadvent.sarntal.com/": {
@@ -1566,7 +1566,7 @@
   "links": []
  },
  "HOME:https://www.kulturinstitut.org/": {
-  "f": "2026-12-06",
+  "f": "2026-12-21",
   "links": [
    "https://www.kulturinstitut.org/de/alle-veranstaltungen/",
    "https://www.kulturinstitut.org/de/jukibuz/veranstaltungen/",
@@ -1574,7 +1574,7 @@
   ]
  },
  "https://www.kulturinstitut.org/de/alle-veranstaltungen/": {
-  "f": "2026-12-06",
+  "f": "2026-12-21",
   "w": false,
   "alt": {
    "de": "https://www.kulturinstitut.org/de/alle-veranstaltungen/"
@@ -1590,7 +1590,7 @@
   "links": []
  },
  "https://www.kulturinstitut.org/de/jukibuz/veranstaltungen/": {
-  "f": "2026-12-06",
+  "f": "2026-12-21",
   "w": false,
   "alt": {
    "de": "https://www.kulturinstitut.org/de/jukibuz/veranstaltungen/"
@@ -1598,7 +1598,7 @@
   "url": "https://www.kulturinstitut.org/de/jukibuz/veranstaltungen/"
  },
  "https://www.kulturinstitut.org/de/sprachstelle/veranstaltungen/": {
-  "f": "2026-12-06",
+  "f": "2026-12-21",
   "w": false,
   "alt": {
    "de": "https://www.kulturinstitut.org/de/sprachstelle/veranstaltungen/"
@@ -3467,17 +3467,17 @@
   "url": "https://www.alpinschule-dreizinnen.com/2024/04/04/neu-wochenprogramme-2024-25/"
  },
  "HOME:https://goldknopf.com/": {
-  "f": "2026-12-13",
+  "f": "2026-12-21",
   "links": []
  },
  "HOME:https://www.teatro-bolzano.it/": {
-  "f": "2026-12-13",
+  "f": "2026-12-21",
   "links": [
    "https://www.teatro-bolzano.it/calendario"
   ]
  },
  "https://www.teatro-bolzano.it/calendario": {
-  "f": "2026-12-13",
+  "f": "2026-12-21",
   "w": false,
   "alt": {},
   "url": "https://www.teatro-bolzano.it/calendario"
@@ -3904,5 +3904,51 @@
   "w": false,
   "alt": {},
   "url": "https://www.snow-festival.com/programm"
+ },
+ "HOME:https://www.muestair.ch/": {
+  "f": "2026-12-21",
+  "links": [
+   "https://www.muestair.ch/agenda/veranstaltungen",
+   "https://www.muestair.ch/agenda/kalender",
+   "https://www.muestair.ch/agenda/kalender/"
+  ]
+ },
+ "HOME:https://muestair.ch/": {
+  "f": "2026-12-21",
+  "links": [
+   "https://www.muestair.ch/agenda/veranstaltungen",
+   "https://www.muestair.ch/agenda/kalender",
+   "https://www.muestair.ch/agenda/kalender/"
+  ]
+ },
+ "https://www.muestair.ch/agenda/veranstaltungen": {
+  "f": "2026-12-21",
+  "w": false,
+  "alt": {
+   "de": "https://www.muestair.ch/agenda/veranstaltungen",
+   "en": "https://www.muestair.ch/en/agenda/events",
+   "it": "https://www.muestair.ch/it/agenda/eventi"
+  },
+  "url": "https://www.muestair.ch/agenda/veranstaltungen"
+ },
+ "https://www.muestair.ch/agenda/kalender": {
+  "f": "2026-12-21",
+  "w": false,
+  "alt": {
+   "de": "https://www.muestair.ch/agenda/kalender",
+   "en": "https://www.muestair.ch/en/agenda/calendar",
+   "it": "https://www.muestair.ch/it/agenda/calendario"
+  },
+  "url": "https://www.muestair.ch/agenda/kalender"
+ },
+ "https://www.muestair.ch/agenda/kalender/": {
+  "f": "2026-12-21",
+  "w": false,
+  "alt": {
+   "de": "https://www.muestair.ch/agenda/kalender",
+   "en": "https://www.muestair.ch/en/agenda/calendar",
+   "it": "https://www.muestair.ch/it/agenda/calendario"
+  },
+  "url": "https://www.muestair.ch/agenda/kalender/"
  }
 }
