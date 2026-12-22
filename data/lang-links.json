@@ -6245,5 +6245,23 @@
    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C2038745F2E745EEA37441D40B73D380-e-band-the-clocks.html"
   },
   "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/scena/info-service/events/day-trips/rid-7DD7F2B319CA4A5997E4FD88AF9FB92C-e-snowshoe-hike-in-videgg-hirzer-area.html": {
+  "f": "2026-12-22",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/tagesausfluege/rid-7DD7F2B319CA4A5997E4FD88AF9FB92C-e-snowshoe-hike-in-videgg-hirzer-area.html",
+   "it": "https://www.merano-suedtirol.it/it/scena/informazioni-servizi/eventi/gite-giornaliere/rid-7DD7F2B319CA4A5997E4FD88AF9FB92C-e-snowshoe-hike-in-videgg-hirzer-area.html",
+   "en": "https://www.merano-suedtirol.it/en/scena/info-service/events/day-trips/rid-7DD7F2B319CA4A5997E4FD88AF9FB92C-e-snowshoe-hike-in-videgg-hirzer-area.html"
+  },
+  "ok": true
+ },
+ "https://www.meran2000.com/de/infos/events/2027-sunrise-skiing/": {
+  "f": "2026-12-22",
+  "alt": {
+   "de": "https://www.meran2000.com/de/infos/events/2027-sunrise-skiing/",
+   "it": "https://www.meran2000.com/it/info/eventi/2027-sunrise-skiing/",
+   "en": "https://www.meran2000.com/en/info/events/2027-sunrise-skiing/"
+  },
+  "ok": true
  }
 }

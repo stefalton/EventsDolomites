@@ -279,9 +279,9 @@
   ],
   "ultima": {
    "d": "2026-12-22",
-   "pagine": 35,
-   "trovate": 79,
-   "conCodice": 79,
+   "pagine": 19,
+   "trovate": 48,
+   "conCodice": 48,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -291,9 +291,9 @@
    {
     "d": "2026-12-22",
     "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 79,
-    "conCodice": 79,
+    "pagine": 19,
+    "trovate": 48,
+    "conCodice": 48,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -2885,7 +2885,7 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 22,
    "trovate": 7,
    "conCodice": 7,
@@ -2895,6 +2895,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 22,
+    "trovate": 7,
+    "conCodice": 7,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -4747,7 +4758,7 @@
  "odlesdolomites.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -4757,6 +4768,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -4899,24 +4921,13 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 0
-   },
-   {
-    "d": "2026-12-06",
-    "collegatiOggi": 0,
-    "pagine": 1,
-    "trovate": 0,
-    "conCodice": 0,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
  "kloster-neustift.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 11,
    "trovate": 3,
    "conCodice": 0,
@@ -4926,6 +4937,17 @@
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 11,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -5068,25 +5090,14 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 2
-   },
-   {
-    "d": "2026-12-06",
-    "collegatiOggi": 0,
-    "pagine": 11,
-    "trovate": 3,
-    "conCodice": 0,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 2
    }
   ]
  },
  "hcpustertal.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
-   "pagine": 3,
+   "d": "2026-12-22",
+   "pagine": 8,
    "trovate": 0,
    "conCodice": 0,
    "perTitolo": 0,
@@ -5095,6 +5106,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 8,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": true,
+    "errori": 1
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -5237,24 +5259,13 @@
     "incerti": 0,
     "bloccato": true,
     "errori": 1
-   },
-   {
-    "d": "2026-12-05",
-    "collegatiOggi": 0,
-    "pagine": 8,
-    "trovate": 0,
-    "conCodice": 0,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": true,
-    "errori": 1
    }
   ]
  },
  "christbahnl.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 35,
    "trovate": 23,
    "conCodice": 0,
@@ -5264,6 +5275,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 23,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -5406,17 +5428,6 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 0
-   },
-   {
-    "d": "2026-12-05",
-    "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 23,
-    "conCodice": 0,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
@@ -5431,9 +5442,9 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 35,
-   "trovate": 148,
+   "trovate": 149,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -5441,6 +5452,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 149,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -5567,9 +5589,9 @@
  "jukas.net": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
-   "pagine": 31,
-   "trovate": 1554,
+   "d": "2026-12-22",
+   "pagine": 29,
+   "trovate": 1553,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -5577,6 +5599,17 @@
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 29,
+    "trovate": 1553,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -5703,8 +5736,8 @@
  "hofburg.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
-   "pagine": 3,
+   "d": "2026-12-22",
+   "pagine": 2,
    "trovate": 3,
    "conCodice": 0,
    "perTitolo": 0,
@@ -5713,6 +5746,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 2,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -5850,7 +5894,7 @@
  "waaghaus.eu": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 16,
    "trovate": 113,
    "conCodice": 0,
@@ -5860,6 +5904,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 16,
+    "trovate": 113,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -5986,7 +6041,7 @@
  "fondazioneantoniodallenogare.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 14,
    "trovate": 57,
    "conCodice": 0,
@@ -5996,6 +6051,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 14,
+    "trovate": 57,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -6122,7 +6188,7 @@
  "museion.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 35,
    "trovate": 152,
    "conCodice": 0,
@@ -6132,6 +6198,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 152,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 1,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -6258,6 +6335,13 @@
  "schenna.com": {
   "nuovi": [
    {
+    "d": "2026-12-22",
+    "id": "odh-7DD7F2B3",
+    "t": "Escursione con le ciaspole a Videgg / Hirzer",
+    "u": "https://www.merano-suedtirol.it/en/scena/info-service/events/day-trips/rid-7DD7F2B319CA4A5997E4FD88AF9FB92C-e-snowshoe-hike-in-videgg-hirzer-area.html",
+    "quando": "2026-12-30"
+   },
+   {
     "d": "2026-12-21",
     "id": "odh-E4275D42",
     "t": "Visita guidata del villaggio di Schenna",
@@ -6315,16 +6399,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 35,
-   "trovate": 115,
-   "conCodice": 97,
+   "trovate": 121,
+   "conCodice": 103,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 1,
+    "pagine": 35,
+    "trovate": 121,
+    "conCodice": 103,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 2,
@@ -6550,16 +6645,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-21",
-   "pagine": 32,
-   "trovate": 71,
-   "conCodice": 59,
+   "d": "2026-12-22",
+   "pagine": 35,
+   "trovate": 74,
+   "conCodice": 62,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 4
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 74,
+    "conCodice": 62,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 4
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 1,
@@ -6708,7 +6814,7 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 35,
    "trovate": 83,
    "conCodice": 44,
@@ -6718,6 +6824,17 @@
    "errori": 4
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 83,
+    "conCodice": 44,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 4
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -6859,9 +6976,9 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 14,
-   "trovate": 54,
+   "trovate": 58,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -6869,6 +6986,17 @@
    "errori": 7
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 14,
+    "trovate": 58,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 7
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -7006,7 +7134,7 @@
  "reschensee.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -7016,6 +7144,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -7143,7 +7282,7 @@
  "waltherpark.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -7153,6 +7292,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -7279,7 +7429,7 @@
  "valsenales.cc": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 13,
    "trovate": 15,
    "conCodice": 15,
@@ -7289,6 +7439,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 13,
+    "trovate": 15,
+    "conCodice": 15,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -7404,7 +7565,7 @@
  "vinschgau.net": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 14,
    "trovate": 0,
    "conCodice": 0,
@@ -7414,6 +7575,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 14,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -7529,7 +7701,7 @@
  "prad.info": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 24,
    "trovate": 25,
    "conCodice": 24,
@@ -7539,6 +7711,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 24,
+    "trovate": 25,
+    "conCodice": 24,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -7654,8 +7837,8 @@
  "roterhahn.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
-   "pagine": 25,
+   "d": "2026-12-22",
+   "pagine": 35,
    "trovate": 58,
    "conCodice": 0,
    "perTitolo": 0,
@@ -7664,6 +7847,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 58,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -7779,7 +7973,7 @@
  "carambolage.org": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 1,
    "trovate": 20,
    "conCodice": 0,
@@ -7789,6 +7983,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 20,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -7904,7 +8109,7 @@
  "feverup.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 35,
    "trovate": 6,
    "conCodice": 0,
@@ -7914,6 +8119,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 6,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -8029,7 +8245,7 @@
  "bolzano-bozen.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 21,
    "trovate": 0,
    "conCodice": 0,
@@ -8039,6 +8255,17 @@
    "errori": 8
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 21,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 8
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -8154,7 +8381,7 @@
  "schoeneben.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 2,
    "trovate": 0,
    "conCodice": 0,
@@ -8164,6 +8391,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 2,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -8279,16 +8517,27 @@
  "sarntal.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
-   "pagine": 31,
+   "d": "2026-12-22",
+   "pagine": 35,
    "trovate": 41,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 29
+   "errori": 33
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 41,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 33
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -8404,8 +8653,8 @@
  "natura.museum": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
-   "pagine": 31,
+   "d": "2026-12-22",
+   "pagine": 34,
    "trovate": 4,
    "conCodice": 0,
    "perTitolo": 0,
@@ -8414,6 +8663,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 34,
+    "trovate": 4,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -8529,7 +8789,7 @@
  "skiworldahrntal.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 7,
    "trovate": 9,
    "conCodice": 0,
@@ -8539,6 +8799,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 7,
+    "trovate": 9,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -8654,7 +8925,7 @@
  "steineggerhof.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 24,
    "trovate": 0,
    "conCodice": 0,
@@ -8664,6 +8935,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 24,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -8779,7 +9061,7 @@
  "kulturzentrum-toblach.eu": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 1,
    "trovate": 3,
    "conCodice": 0,
@@ -8789,6 +9071,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -8904,7 +9197,7 @@
  "kellereimeran.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -8914,6 +9207,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -9029,7 +9333,7 @@
  "parchi-naturali.provincia.bz.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -9039,6 +9343,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -9202,7 +9517,7 @@
  "rittnerbuam.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 4,
    "trovate": 0,
    "conCodice": 0,
@@ -9212,6 +9527,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 4,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -9327,7 +9653,7 @@
  "rittenarena.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 35,
    "trovate": 0,
    "conCodice": 0,
@@ -9337,6 +9663,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -9452,7 +9789,7 @@
  "tramin.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 35,
    "trovate": 228,
    "conCodice": 0,
@@ -9462,6 +9799,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 228,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -9577,7 +9925,7 @@
  "kronplatzevents.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 35,
    "trovate": 72,
    "conCodice": 0,
@@ -9587,6 +9935,17 @@
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 72,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -9702,7 +10061,7 @@
  "natz-schabs.info": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 35,
    "trovate": 10,
    "conCodice": 0,
@@ -9712,6 +10071,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 10,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -9835,7 +10205,7 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-21",
+   "d": "2026-12-22",
    "pagine": 9,
    "trovate": 10,
    "conCodice": 0,
@@ -9845,6 +10215,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 9,
+    "trovate": 10,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,
@@ -9960,9 +10341,9 @@
  "fassa.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-21",
-   "pagine": 9,
-   "trovate": 12,
+   "d": "2026-12-22",
+   "pagine": 17,
+   "trovate": 79,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -9970,6 +10351,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-22",
+    "collegatiOggi": 0,
+    "pagine": 17,
+    "trovate": 79,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-21",
     "collegatiOggi": 0,

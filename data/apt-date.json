@@ -614,7 +614,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/capodanno-a-canazei": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-31"
    ],
@@ -629,7 +629,7 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/seguendo-la-stella": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-28"
    ],
@@ -644,7 +644,7 @@
    "luogo": "Soraga di Fassa"
   },
   "https://www.fassa.com/it/eventi/musica-natalizia-in-compagnia-della-gnuco-alpen-sgnapa-band": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-28"
    ],
@@ -659,7 +659,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/rusty-bucks-in-concerto": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-30"
    ],
@@ -689,7 +689,7 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/l-aquila-regina-dei-cieli": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2027-01-13"
    ],
@@ -702,7 +702,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/piu-pericoloso": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-26"
    ],
@@ -717,7 +717,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/il-volo-dei-kerubini": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-30"
    ],
@@ -732,7 +732,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/christmas-time": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-22"
    ],
@@ -747,7 +747,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/sulle-ali-della-meraviglia": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-23"
    ],
@@ -762,7 +762,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/trilly-e-la-magia-del-natale": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-22"
    ],
@@ -777,7 +777,7 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/armonie-di-cornamuse": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2027-01-02"
    ],
@@ -792,12 +792,12 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/emozioni-in-musica": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
-    "2026-12-20"
+    "2027-01-03"
    ],
    "times": {
-    "2026-12-20": "17:00"
+    "2027-01-03": "17:00"
    },
    "name": {
     "it": "Emozioni in musica",
@@ -807,7 +807,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/the-cart-of-dreams": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-28"
    ],
@@ -822,7 +822,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/sulle-ali-della-meraviglia-1": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-29"
    ],
@@ -837,7 +837,7 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/the-cart-of-dreams-1": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-27"
    ],
@@ -846,7 +846,8 @@
    },
    "name": {
     "it": "The Cart of Dreams",
-    "de": "The Cart of Dreams"
+    "de": "The Cart of Dreams",
+    "en": "The Cart of Dreams"
    },
    "luogo": "Campitello di Fassa"
   },
