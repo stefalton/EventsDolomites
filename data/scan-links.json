@@ -5323,6 +5323,66 @@
     "en": "https://www.merano-suedtirol.it/en/merano/info-service/events/merano-christmas-market/rid-66A1100EB99D435BB3CE9B18385DBE00-e-musikgruppe-four.html"
    },
    "site": "partschins.com"
+  },
+  "8305C38CEE94494193323DEC76074BB8": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-8305C38CEE94494193323DEC76074BB8-e-deejay-patex-christmas-aperitivo.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-8305C38CEE94494193323DEC76074BB8-e-deejay-patex-christmas-aperitivo.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-8305C38CEE94494193323DEC76074BB8-e-deejay-patex-christmas-aperitivo.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "CF38D25762E74DC7953BA3AB252F16A1": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-CF38D25762E74DC7953BA3AB252F16A1-e-goldie-s-house-christmas-party.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-CF38D25762E74DC7953BA3AB252F16A1-e-goldie-s-house-christmas-party.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-CF38D25762E74DC7953BA3AB252F16A1-e-goldie-s-house-christmas-party.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "C2038745F2E745EEA37441D40B73D380": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C2038745F2E745EEA37441D40B73D380-e-band-the-clocks.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-C2038745F2E745EEA37441D40B73D380-e-band-the-clocks.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-C2038745F2E745EEA37441D40B73D380-e-band-the-clocks.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "59E1B63EDC404AB2B994E3978D83C4B9": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-59E1B63EDC404AB2B994E3978D83C4B9-e-live-music-jack-frezone-band.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-59E1B63EDC404AB2B994E3978D83C4B9-e-live-music-jack-frezone-band.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-59E1B63EDC404AB2B994E3978D83C4B9-e-live-music-jack-frezone-band.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "3D08AD4CD3604DFFBAE01E42706C1AC5": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-3D08AD4CD3604DFFBAE01E42706C1AC5-e-gefuehrte-winterwanderungen-auf-meran-2000.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "16C446CE86914178998D02BACDFE63B6": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-16C446CE86914178998D02BACDFE63B6-e-weinwerkstatt-verkoste-meran-vinschgau-blind-eine-reise-durch-das-terroir.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "277D7E61F3D441BF9093F6973D5F6A8D": {
+   "loc": {
+    "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/277D7E61F3D441BF9093F6973D5F6A8D-advent-and-new-year-s-eve-at-tiefenbrunner-winery.html?date=2026-12-28",
+    "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/277D7E61F3D441BF9093F6973D5F6A8D-avvento-e-capodanno-nella-cantina-tiefenbrunner.html",
+    "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/277D7E61F3D441BF9093F6973D5F6A8D-advent-und-silvester-im-weingut-tiefenbrunner.html"
+   },
+   "site": "suedtirols-sueden.info"
+  },
+  "EAE9D5D733184309AB6CA54081F6A2D8": {
+   "loc": {
+    "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/EAE9D5D733184309AB6CA54081F6A2D8-new-year-s-eve-party-of-the-kurtatsch-fire-brigade.html?date=2026-12-31",
+    "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/EAE9D5D733184309AB6CA54081F6A2D8-festa-di-capodanno-dei-vigili-del-fuoco-di-cortaccia.html",
+    "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/EAE9D5D733184309AB6CA54081F6A2D8-silvesterstandl-der-feuerwehr-kurtatsch.html"
+   },
+   "site": "suedtirols-sueden.info"
   }
  },
  "odh-EC82D387": {
@@ -5334,27 +5394,27 @@
   "d": "2026-12-04"
  },
  "_ultimaScansione": {
-  "natalealana.it": "2026-12-21",
-  "dreizinnen.com": "2026-12-21",
-  "klausen.it": "2026-12-21",
-  "sterzing.com": "2026-12-21",
-  "ratschings.info": "2026-12-21",
-  "gossensass.org": "2026-12-21",
-  "caldaro.info": "2026-12-21",
-  "gsieser-tal.com": "2026-12-21",
+  "natalealana.it": "2026-12-22",
+  "dreizinnen.com": "2026-12-22",
+  "klausen.it": "2026-12-22",
+  "sterzing.com": "2026-12-22",
+  "ratschings.info": "2026-12-22",
+  "gossensass.org": "2026-12-22",
+  "caldaro.info": "2026-12-22",
+  "gsieser-tal.com": "2026-12-22",
   "kastelruth.com": "2026-12-05",
-  "olang.com": "2026-12-21",
-  "antholzertal.com": "2026-12-21",
-  "bruneck.com": "2026-12-21",
-  "kiens.bz": "2026-12-21",
-  "ahrntal.com": "2026-12-21",
-  "gitschberg-jochtal.com": "2026-12-21",
-  "merano-suedtirol.it": "2026-12-21",
-  "suedtirols-sueden.info": "2026-12-21",
-  "lanaregion.it": "2026-12-21",
-  "brixen.org": "2026-12-21",
-  "ritten.com": "2026-12-21",
-  "christmasvalley.it": "2026-12-21",
+  "olang.com": "2026-12-22",
+  "antholzertal.com": "2026-12-22",
+  "bruneck.com": "2026-12-22",
+  "kiens.bz": "2026-12-22",
+  "ahrntal.com": "2026-12-22",
+  "gitschberg-jochtal.com": "2026-12-22",
+  "merano-suedtirol.it": "2026-12-22",
+  "suedtirols-sueden.info": "2026-12-22",
+  "lanaregion.it": "2026-12-22",
+  "brixen.org": "2026-12-22",
+  "ritten.com": "2026-12-22",
+  "christmasvalley.it": "2026-12-22",
   "odlesdolomites.com": "2026-12-21",
   "kloster-neustift.it": "2026-12-21",
   "hcpustertal.com": "2026-12-21",

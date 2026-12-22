@@ -3506,7 +3506,7 @@
   "ok": false
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/babbo-natale-a-dozza": {
-  "f": "2026-12-06",
+  "f": "2026-12-22",
   "alt": {},
   "ok": false
  },
@@ -6184,6 +6184,65 @@
    "de": "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-66A1100EB99D435BB3CE9B18385DBE00-e-musikgruppe-four.html",
    "it": "https://www.merano-suedtirol.it/it/merano/informazioni-servizi/eventi/mercatini-di-natale-merano/rid-66A1100EB99D435BB3CE9B18385DBE00-e-musikgruppe-four.html",
    "en": "https://www.merano-suedtirol.it/en/merano/info-service/events/merano-christmas-market/rid-66A1100EB99D435BB3CE9B18385DBE00-e-musikgruppe-four.html"
+  },
+  "ok": true
+ },
+ "https://www.suedtirols-sueden.info/en/info/highlights/events/EAE9D5D733184309AB6CA54081F6A2D8-new-year-s-eve-party-of-the-kurtatsch-fire-brigade.html?date=2026-12-31": {
+  "f": "2026-12-22",
+  "alt": {
+   "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/EAE9D5D733184309AB6CA54081F6A2D8-silvesterstandl-der-feuerwehr-kurtatsch.html",
+   "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/EAE9D5D733184309AB6CA54081F6A2D8-festa-di-capodanno-dei-vigili-del-fuoco-di-cortaccia.html",
+   "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/EAE9D5D733184309AB6CA54081F6A2D8-new-year-s-eve-party-of-the-kurtatsch-fire-brigade.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-59E1B63EDC404AB2B994E3978D83C4B9-e-live-music-jack-frezone-band.html": {
+  "f": "2026-12-22",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-59E1B63EDC404AB2B994E3978D83C4B9-e-live-music-jack-frezone-band.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-59E1B63EDC404AB2B994E3978D83C4B9-e-live-music-jack-frezone-band.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-59E1B63EDC404AB2B994E3978D83C4B9-e-live-music-jack-frezone-band.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-CF38D25762E74DC7953BA3AB252F16A1-e-goldie-s-house-christmas-party.html": {
+  "f": "2026-12-22",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-CF38D25762E74DC7953BA3AB252F16A1-e-goldie-s-house-christmas-party.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-CF38D25762E74DC7953BA3AB252F16A1-e-goldie-s-house-christmas-party.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-CF38D25762E74DC7953BA3AB252F16A1-e-goldie-s-house-christmas-party.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/arriva-la-befana-3": {
+  "f": "2026-12-22",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.suedtirols-sueden.info/en/info/highlights/events/277D7E61F3D441BF9093F6973D5F6A8D-advent-and-new-year-s-eve-at-tiefenbrunner-winery.html?date=2026-12-28": {
+  "f": "2026-12-22",
+  "alt": {
+   "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/277D7E61F3D441BF9093F6973D5F6A8D-advent-und-silvester-im-weingut-tiefenbrunner.html",
+   "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/277D7E61F3D441BF9093F6973D5F6A8D-avvento-e-capodanno-nella-cantina-tiefenbrunner.html",
+   "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/277D7E61F3D441BF9093F6973D5F6A8D-advent-and-new-year-s-eve-at-tiefenbrunner-winery.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-8305C38CEE94494193323DEC76074BB8-e-deejay-patex-christmas-aperitivo.html": {
+  "f": "2026-12-22",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-8305C38CEE94494193323DEC76074BB8-e-deejay-patex-christmas-aperitivo.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-8305C38CEE94494193323DEC76074BB8-e-deejay-patex-christmas-aperitivo.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-8305C38CEE94494193323DEC76074BB8-e-deejay-patex-christmas-aperitivo.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C2038745F2E745EEA37441D40B73D380-e-band-the-clocks.html": {
+  "f": "2026-12-22",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-C2038745F2E745EEA37441D40B73D380-e-band-the-clocks.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-C2038745F2E745EEA37441D40B73D380-e-band-the-clocks.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C2038745F2E745EEA37441D40B73D380-e-band-the-clocks.html"
   },
   "ok": true
  }

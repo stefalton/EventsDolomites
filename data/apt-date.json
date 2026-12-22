@@ -465,7 +465,7 @@
    "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/visita-guidata-al-museo-ladino-di-fassa": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-23"
    ],
@@ -480,12 +480,12 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/giramuseo": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
-    "2026-12-14"
+    "2026-12-22"
    ],
    "times": {
-    "2026-12-14": "16:00"
+    "2026-12-22": "16:00"
    },
    "name": {
     "it": "Giramuseo",
@@ -495,7 +495,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/concerto-di-capodanno": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2027-01-02"
    ],
@@ -510,7 +510,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/musica-in-movimento-con-banda-storta": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-27"
    ],
@@ -525,7 +525,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/concerto-natalizio-di-corni-alpini": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-29"
    ],
@@ -540,7 +540,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/fiaccolata-di-fine-anno-al-passo-san-pellegrino": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-31"
    ],
@@ -555,7 +555,7 @@
    "luogo": "Passo San Pellegrino"
   },
   "https://www.fassa.com/it/eventi/nenie-bucoliche": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-29"
    ],
@@ -570,12 +570,12 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/mercatino-natalizio-di-beneficienza": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
-    "2026-12-19"
+    "2026-12-22"
    ],
    "times": {
-    "2026-12-19": "15:30"
+    "2026-12-22": "15:30"
    },
    "name": {
     "it": "Mercatino natalizio di beneficienza",
@@ -585,7 +585,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/carezza-snow-night": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2026-12-29"
    ],
@@ -600,7 +600,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/fis-coppa-del-mondo-telemark": {
-   "f": "2026-12-14",
+   "f": "2026-12-22",
    "d": [
     "2027-01-14"
    ],
@@ -609,8 +609,7 @@
    },
    "name": {
     "it": "FIS Coppa del Mondo Telemark",
-    "de": "FIS Telemark Weltcup",
-    "en": "FIS Telemark World Cup"
+    "de": "FIS Telemark Weltcup"
    },
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
@@ -643,21 +642,6 @@
     "en": "Following the comet"
    },
    "luogo": "Soraga di Fassa"
-  },
-  "https://www.fassa.com/it/eventi/museganc-da-zacan": {
-   "f": "2026-12-14",
-   "d": [
-    "2026-12-21"
-   ],
-   "times": {
-    "2026-12-21": "16:30"
-   },
-   "name": {
-    "it": "Museganc da zacan",
-    "de": "Musikanten von früher",
-    "en": "Musicians of Old Times"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/musica-natalizia-in-compagnia-della-gnuco-alpen-sgnapa-band": {
    "f": "2026-12-14",
