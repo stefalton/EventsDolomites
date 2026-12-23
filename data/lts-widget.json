@@ -4161,5 +4161,19 @@
   "w": false,
   "alt": {},
   "url": "https://nature-parks.province.bz.it/en/sonderausstellungen"
+ },
+ "https://www.haydn.it/de/veranstaltungen/neujahrkonzert-2": {
+  "f": "2026-12-23",
+  "w": false,
+  "alt": {
+   "it": "https://www.haydn.it/eventi/concerto-di-capodanno-18",
+   "de": "https://www.haydn.it/de/veranstaltungen/neujahrkonzert-2",
+   "en": "https://www.haydn.it/en/events/new-years-concert-7"
+  },
+  "url": "https://www.haydn.it/de/veranstaltungen/neujahrkonzert-2"
+ },
+ "HOME:https://www.arena.restaurant/": {
+  "f": "2026-12-23",
+  "links": []
  }
 }

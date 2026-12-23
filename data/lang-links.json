@@ -6467,5 +6467,37 @@
   "f": "2026-12-23",
   "alt": {},
   "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/spettacolo-la-luce-di-tiziano": {
+  "f": "2026-12-23",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.antholzertal.com/it/eventi/stand-di-vin-brul-dopo-la-vigilia-di-natale-a-rasun-di-sotto-e-rasun-di-sopra_243827": {
+  "f": "2026-12-23",
+  "alt": {
+   "de": "https://www.antholzertal.com/de/event/glhweinstand-nach-der-christmette-on-niederrasen-oberrasen_243827",
+   "it": "https://www.antholzertal.com/it/eventi/stand-di-vin-brul-dopo-la-vigilia-di-natale-a-rasun-di-sotto-e-rasun-di-sopra_243827",
+   "en": "https://www.antholzertal.com/en/events/mulled-wine-stand-after-holy-mass-in-niederrasen-and-oberrasen_243827"
+  },
+  "ok": true
+ },
+ "https://www.haydn.it/eventi/concerto-di-capodanno-18": {
+  "f": "2026-12-23",
+  "alt": {
+   "it": "https://www.haydn.it/eventi/concerto-di-capodanno-18",
+   "de": "https://www.haydn.it/de/veranstaltungen/neujahrkonzert-2",
+   "en": "https://www.haydn.it/en/events/new-years-concert-7"
+  },
+  "ok": true
+ },
+ "https://www.olang.com/it/eventi/kids-area-by-night_243795": {
+  "f": "2026-12-23",
+  "alt": {
+   "de": "https://www.olang.com/de/event/kids-area-by-night_243795",
+   "it": "https://www.olang.com/it/eventi/kids-area-by-night_243795",
+   "en": "https://www.olang.com/en/events/kids-area-by-night_243795"
+  },
+  "ok": true
  }
 }

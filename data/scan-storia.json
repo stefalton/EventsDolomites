@@ -96,8 +96,8 @@
   "ultima": {
    "d": "2026-12-23",
    "pagine": 35,
-   "trovate": 280,
-   "conCodice": 254,
+   "trovate": 285,
+   "conCodice": 259,
    "perTitolo": 0,
    "incerti": 1,
    "bloccato": false,
@@ -108,8 +108,8 @@
     "d": "2026-12-23",
     "collegatiOggi": 0,
     "pagine": 35,
-    "trovate": 280,
-    "conCodice": 254,
+    "trovate": 285,
+    "conCodice": 259,
     "perTitolo": 0,
     "incerti": 1,
     "bloccato": false,
@@ -513,8 +513,8 @@
   "ultima": {
    "d": "2026-12-23",
    "pagine": 35,
-   "trovate": 41,
-   "conCodice": 27,
+   "trovate": 42,
+   "conCodice": 28,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -525,8 +525,8 @@
     "d": "2026-12-23",
     "collegatiOggi": 1,
     "pagine": 35,
-    "trovate": 41,
-    "conCodice": 27,
+    "trovate": 42,
+    "conCodice": 28,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -908,8 +908,8 @@
   "ultima": {
    "d": "2026-12-23",
    "pagine": 35,
-   "trovate": 256,
-   "conCodice": 233,
+   "trovate": 254,
+   "conCodice": 231,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -920,8 +920,8 @@
     "d": "2026-12-23",
     "collegatiOggi": 1,
     "pagine": 35,
-    "trovate": 256,
-    "conCodice": 233,
+    "trovate": 254,
+    "conCodice": 231,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1091,7 +1091,7 @@
   ],
   "ultima": {
    "d": "2026-12-23",
-   "pagine": 33,
+   "pagine": 35,
    "trovate": 142,
    "conCodice": 142,
    "perTitolo": 0,
@@ -1103,7 +1103,7 @@
    {
     "d": "2026-12-23",
     "collegatiOggi": 0,
-    "pagine": 33,
+    "pagine": 35,
     "trovate": 142,
     "conCodice": 142,
     "perTitolo": 0,
@@ -1642,8 +1642,8 @@
   "ultima": {
    "d": "2026-12-23",
    "pagine": 35,
-   "trovate": 223,
-   "conCodice": 222,
+   "trovate": 224,
+   "conCodice": 223,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1654,8 +1654,8 @@
     "d": "2026-12-23",
     "collegatiOggi": 0,
     "pagine": 35,
-    "trovate": 223,
-    "conCodice": 222,
+    "trovate": 224,
+    "conCodice": 223,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1846,6 +1846,13 @@
  "olang.com": {
   "nuovi": [
    {
+    "d": "2026-12-23",
+    "id": "odh-EA1F7731",
+    "t": "Kids Area by night",
+    "u": "https://www.olang.com/it/eventi/kids-area-by-night_243795",
+    "quando": "2026-12-23"
+   },
+   {
     "d": "2026-12-16",
     "id": "odh-899B19AC",
     "t": "Concerto di Natale della Banda musicale Peter Sigmair",
@@ -1855,9 +1862,9 @@
   ],
   "ultima": {
    "d": "2026-12-23",
-   "pagine": 15,
-   "trovate": 53,
-   "conCodice": 32,
+   "pagine": 14,
+   "trovate": 56,
+   "conCodice": 35,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1866,10 +1873,10 @@
   "storico": [
    {
     "d": "2026-12-23",
-    "collegatiOggi": 0,
-    "pagine": 15,
-    "trovate": 53,
-    "conCodice": 32,
+    "collegatiOggi": 1,
+    "pagine": 14,
+    "trovate": 56,
+    "conCodice": 35,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -2024,6 +2031,13 @@
   "nuovi": [
    {
     "d": "2026-12-23",
+    "id": "odh-AA01F6C8",
+    "t": "Stand di vin brulé dopo la Vigilia di Natale a Rasun di Sotto e Rasun di Sopra",
+    "u": "https://www.antholzertal.com/it/eventi/stand-di-vin-brul-dopo-la-vigilia-di-natale-a-rasun-di-sotto-e-rasun-di-sopra_243827",
+    "quando": "2026-12-24"
+   },
+   {
+    "d": "2026-12-23",
     "id": "odh-B6368DF2",
     "t": "Giro invernale in carrozza trainata da cavalli ad Anterselva di Mezzo",
     "u": "https://www.antholzertal.com/it/eventi/giro-invernale-in-carrozza-trainata-da-cavalli-ad-anterselva-di-mezzo_100075",
@@ -2088,7 +2102,7 @@
   ],
   "ultima": {
    "d": "2026-12-23",
-   "pagine": 19,
+   "pagine": 18,
    "trovate": 39,
    "conCodice": 28,
    "perTitolo": 0,
@@ -2099,8 +2113,8 @@
   "storico": [
    {
     "d": "2026-12-23",
-    "collegatiOggi": 2,
-    "pagine": 19,
+    "collegatiOggi": 3,
+    "pagine": 18,
     "trovate": 39,
     "conCodice": 28,
     "perTitolo": 0,
@@ -2363,7 +2377,7 @@
   ],
   "ultima": {
    "d": "2026-12-23",
-   "pagine": 18,
+   "pagine": 16,
    "trovate": 21,
    "conCodice": 21,
    "perTitolo": 0,
@@ -2375,7 +2389,7 @@
    {
     "d": "2026-12-23",
     "collegatiOggi": 2,
-    "pagine": 18,
+    "pagine": 16,
     "trovate": 21,
     "conCodice": 21,
     "perTitolo": 0,
@@ -2886,7 +2900,7 @@
   ],
   "ultima": {
    "d": "2026-12-23",
-   "pagine": 22,
+   "pagine": 11,
    "trovate": 7,
    "conCodice": 7,
    "perTitolo": 0,
@@ -2898,7 +2912,7 @@
    {
     "d": "2026-12-23",
     "collegatiOggi": 0,
-    "pagine": 22,
+    "pagine": 11,
     "trovate": 7,
     "conCodice": 7,
     "perTitolo": 0,
@@ -3476,9 +3490,9 @@
   ],
   "ultima": {
    "d": "2026-12-23",
-   "pagine": 32,
-   "trovate": 140,
-   "conCodice": 140,
+   "pagine": 30,
+   "trovate": 124,
+   "conCodice": 124,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -3488,9 +3502,9 @@
    {
     "d": "2026-12-23",
     "collegatiOggi": 10,
-    "pagine": 32,
-    "trovate": 140,
-    "conCodice": 140,
+    "pagine": 30,
+    "trovate": 124,
+    "conCodice": 124,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -10689,9 +10703,9 @@
  "fassa.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-22",
-   "pagine": 17,
-   "trovate": 79,
+   "d": "2026-12-23",
+   "pagine": 16,
+   "trovate": 71,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -10699,6 +10713,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-23",
+    "collegatiOggi": 0,
+    "pagine": 16,
+    "trovate": 71,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-22",
     "collegatiOggi": 0,

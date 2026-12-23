@@ -5569,6 +5569,22 @@
     "en": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/rid-1AC358CDECD34028BF8B7D1CE1352A70-e-friday-market-in-lana.html"
    },
    "site": "lanaregion.it"
+  },
+  "EA1F773106D94FD3A4D3049389058A14": {
+   "loc": {
+    "it": "https://www.olang.com/it/eventi/kids-area-by-night_243795",
+    "de": "https://www.olang.com/de/event/kids-area-by-night_243795",
+    "en": "https://www.olang.com/en/events/kids-area-by-night_243795"
+   },
+   "site": "olang.com"
+  },
+  "AA01F6C8EE4C4D0F963BB45F4AE4D8A2": {
+   "loc": {
+    "it": "https://www.antholzertal.com/it/eventi/stand-di-vin-brul-dopo-la-vigilia-di-natale-a-rasun-di-sotto-e-rasun-di-sopra_243827",
+    "de": "https://www.antholzertal.com/de/event/glhweinstand-nach-der-christmette-on-niederrasen-oberrasen_243827",
+    "en": "https://www.antholzertal.com/en/events/mulled-wine-stand-after-holy-mass-in-niederrasen-and-oberrasen_243827"
+   },
+   "site": "antholzertal.com"
   }
  },
  "odh-EC82D387": {
@@ -5640,7 +5656,7 @@
   "kronplatzevents.com": "2026-12-23",
   "natz-schabs.info": "2026-12-23",
   "meran2000.com": "2026-12-23",
-  "fassa.com": "2026-12-22"
+  "fassa.com": "2026-12-23"
  },
  "odh-377152C8": {
   "loc": {

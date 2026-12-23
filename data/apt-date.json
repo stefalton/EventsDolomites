@@ -1032,6 +1032,51 @@
     "en": "Waiting for Epiphany"
    },
    "luogo": "Soraga di Fassa"
+  },
+  "https://www.fassa.com/it/eventi/letture-di-natale": {
+   "f": "2026-12-23",
+   "d": [
+    "2026-12-28"
+   ],
+   "times": {
+    "2026-12-28": "14:30"
+   },
+   "name": {
+    "it": "Letture di Natale",
+    "de": "Letture di Natale",
+    "en": "Letture di Natale"
+   },
+   "luogo": "Moena"
+  },
+  "https://www.fassa.com/it/eventi/laboratorio-natalizio": {
+   "f": "2026-12-23",
+   "d": [
+    "2026-12-25"
+   ],
+   "times": {
+    "2026-12-25": "11:00"
+   },
+   "name": {
+    "it": "Laboratorio natalizio",
+    "de": "Laboratorio natalizio",
+    "en": "Laboratorio natalizio"
+   },
+   "luogo": "Moena"
+  },
+  "https://www.fassa.com/it/eventi/meet-greet-con-federica-brignone": {
+   "f": "2026-12-23",
+   "d": [
+    "2027-01-09"
+   ],
+   "times": {
+    "2027-01-09": "16:00"
+   },
+   "name": {
+    "it": "Meet & greet con Federica Brignone",
+    "de": "Federica Brignone trifft ihre Fans in Moena",
+    "en": "Federica Brignone meets her fans in Moena"
+   },
+   "luogo": "Moena"
   }
  }
 }
