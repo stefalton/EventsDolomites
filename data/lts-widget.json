@@ -4137,5 +4137,29 @@
    "en": "https://www.rosskopf.com/en/events/top-events/first-tracks-at-rosskopf.html"
   },
   "url": "https://www.rosskopf.com/de/events/highlight-events/erste-schwuenge-am-rosskopf.html"
+ },
+ "HOME:https://www.theater-feldthurns.com/": {
+  "f": "2026-12-23",
+  "links": [
+   "https://www.theater-feldthurns.com/news-events/"
+  ]
+ },
+ "https://www.theater-feldthurns.com/news-events/": {
+  "f": "2026-12-23",
+  "w": false,
+  "alt": {
+   "de": "https://www.theater-feldthurns.com/news-events/"
+  },
+  "url": "https://www.theater-feldthurns.com/news-events/"
+ },
+ "HOME:https://nature-parks.province.bz.it/": {
+  "f": "2026-12-23",
+  "links": []
+ },
+ "https://nature-parks.province.bz.it/en/sonderausstellungen": {
+  "f": "2026-12-23",
+  "w": false,
+  "alt": {},
+  "url": "https://nature-parks.province.bz.it/en/sonderausstellungen"
  }
 }
