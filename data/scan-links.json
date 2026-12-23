@@ -706,7 +706,9 @@
   },
   "8287C9193ABE4AE28DF1EFE979FAD4A8": {
    "loc": {
-    "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/8287C9193ABE4AE28DF1EFE979FAD4A8-spettacolo-teatrale-frida-viva-la-vida.html?date=2027-01-22"
+    "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/8287C9193ABE4AE28DF1EFE979FAD4A8-spettacolo-teatrale-frida-viva-la-vida.html?date=2027-01-22",
+    "de": "https://www.vipiteno.com/de/events/alle-veranstaltungen/veranstaltungskalender.html",
+    "en": "https://www.vipiteno.com/en/events/all-events/event-calendar.html"
    },
    "site": "sterzing.com"
   },
@@ -5391,6 +5393,182 @@
     "de": "https://www.merano-suedtirol.it/de/schenna/info-service/veranstaltungen/tagesausfluege/rid-7DD7F2B319CA4A5997E4FD88AF9FB92C-e-snowshoe-hike-in-videgg-hirzer-area.html"
    },
    "site": "schenna.com"
+  },
+  "ACEB61DC65B6479780879DF3B6685FCA": {
+   "loc": {
+    "it": "https://www.dreizinnen.com/it/eventi/giro-delle-cime-guidato_25516"
+   },
+   "site": "dreizinnen.com"
+  },
+  "DB3E2F8E638A4B43B8E5D9BF644FA1C6": {
+   "loc": {
+    "it": "https://www.dreizinnen.com/it/eventi/sci-di-fondo-in-san-candido-dolomiti-nordic-ski_77654"
+   },
+   "site": "dreizinnen.com"
+  },
+  "0942E1DE25FE44AFACC58C7F932D2CE0": {
+   "loc": {
+    "it": "https://www.dreizinnen.com/it/eventi/escursione-con-le-ciaspole-di-media-difficolt-in-gruppo_84118",
+    "de": "https://www.dreizinnen.com/de/event/mittelschwere-schneeschuhwanderung-in-der-gruppe_84118",
+    "en": "https://www.dreizinnen.com/en/events/moderate-difficulty-group-snowshoe-hike_84118"
+   },
+   "site": "dreizinnen.com"
+  },
+  "9D1DC7891DAE468BBDAF3F6162C8B15A": {
+   "loc": {
+    "it": "https://www.antholzertal.com/it/eventi/melodie-natalizie-dopo-la-vigilia-di-natale_214402",
+    "de": "https://www.antholzertal.com/de/event/weihnachtsmelodien-nach-der-christmette_214402",
+    "en": "https://www.antholzertal.com/en/events/christmas-melodies-after-the-christmas-mass_214402"
+   },
+   "site": "antholzertal.com"
+  },
+  "B6368DF2E30E4D3E93305E05B708A5DC": {
+   "loc": {
+    "it": "https://www.antholzertal.com/it/eventi/giro-invernale-in-carrozza-trainata-da-cavalli-ad-anterselva-di-mezzo_100075",
+    "de": "https://www.antholzertal.com/de/event/winterliche-pferdekutschfahrt-durch-antholz-mittertal_100075",
+    "en": "https://www.antholzertal.com/en/events/winter-horse-drawn-carriage-ride-through-antholz-mittertal_100075"
+   },
+   "site": "antholzertal.com"
+  },
+  "5AA0BF67626449EEBAF561FE55F30CEB": {
+   "loc": {
+    "it": "https://www.bruneck.com/it/eventi/pattinaggio-in-notturna-a-riscone_17801",
+    "de": "https://www.bruneck.com/de/event/eislaufen-am-abend-in-reischach_17801",
+    "en": "https://www.bruneck.com/en/events/ice-skating-in-the-evening-in-reischach_17801"
+   },
+   "site": "bruneck.com"
+  },
+  "413CA54160484499810E1E7435014B71": {
+   "loc": {
+    "it": "https://www.bruneck.com/it/eventi/escursione-invernale-verso-lalpe-di-rodengo_82404",
+    "de": "https://www.bruneck.com/de/event/winterwanderung-auf-die-rodenecker-alm_82404",
+    "en": "https://www.bruneck.com/en/events/guided-tour-to-rodenecker-alp-hut_82404"
+   },
+   "site": "bruneck.com"
+  },
+  "3C10440EE7AA42C5B8F4FBA32FF34ADF": {
+   "loc": {
+    "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-3C10440EE7AA42C5B8F4FBA32FF34ADF-laboratorio-natura-di-daksy-nel-centro-visite-del-parco-naturale.html?date=2027-01-13"
+   },
+   "site": "ahrntal.com"
+  },
+  "B0F49B929B364ACF980EC49585E69043": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-B0F49B929B364ACF980EC49585E69043-e-children-s-christmas-celebration.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-B0F49B929B364ACF980EC49585E69043-e-children-s-christmas-celebration.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-B0F49B929B364ACF980EC49585E69043-e-children-s-christmas-celebration.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "4B1A67FCC8FF4BEA98C30ADD483B6B67": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4B1A67FCC8FF4BEA98C30ADD483B6B67-e-liechtr-zeit-opening-of-the-christmas-nativity-scene.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-4B1A67FCC8FF4BEA98C30ADD483B6B67-e-liechtr-zeit-opening-of-the-christmas-nativity-scene.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-4B1A67FCC8FF4BEA98C30ADD483B6B67-e-liechtr-zeit-opening-of-the-christmas-nativity-scene.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "53AD0CC0BE454ED1AC2D430958C046D6": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-53AD0CC0BE454ED1AC2D430958C046D6-e-guided-ice-climbing-for-beginners.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-53AD0CC0BE454ED1AC2D430958C046D6-e-guided-ice-climbing-for-beginners.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-53AD0CC0BE454ED1AC2D430958C046D6-e-guided-ice-climbing-for-beginners.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "823236502255450BB2BAB40EC6288781": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-823236502255450BB2BAB40EC6288781-e-a-light-has-been-born-unto-us-holy-christmas-mass-at-capuchin-church.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-823236502255450BB2BAB40EC6288781-e-a-light-has-been-born-unto-us-holy-christmas-mass-at-capuchin-church.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-823236502255450BB2BAB40EC6288781-e-a-light-has-been-born-unto-us-holy-christmas-mass-at-capuchin-church.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "6C915898FE2645E886A2524F45A09262": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-6C915898FE2645E886A2524F45A09262-e-mooser-advent-christmas-tunes-by-the-young-musicians-of-pfelderer-boehmischen.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-6C915898FE2645E886A2524F45A09262-e-mooser-advent-christmas-tunes-by-the-young-musicians-of-pfelderer-boehmischen.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-6C915898FE2645E886A2524F45A09262-e-mooser-advent-christmas-tunes-by-the-young-musicians-of-pfelderer-boehmischen.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "06A323B47B9D4920B593E6CAD3721F29": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-06A323B47B9D4920B593E6CAD3721F29-e-movie-in-italian-language-succedera-questa-notte.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-06A323B47B9D4920B593E6CAD3721F29-e-movie-in-italian-language-succedera-questa-notte.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-06A323B47B9D4920B593E6CAD3721F29-e-movie-in-italian-language-succedera-questa-notte.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "8D6290619DB74A10BC65031179089BB1": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-8D6290619DB74A10BC65031179089BB1-e-skiing-at-sunrise.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-8D6290619DB74A10BC65031179089BB1-e-skiing-at-sunrise.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-8D6290619DB74A10BC65031179089BB1-e-skiing-at-sunrise.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "E9EF3E37BFC54FB69F0C2BF08D9224A3": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-E9EF3E37BFC54FB69F0C2BF08D9224A3-e-film-in-italian-gatto-nero-gatto-bianco.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-E9EF3E37BFC54FB69F0C2BF08D9224A3-e-film-in-italian-gatto-nero-gatto-bianco.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-E9EF3E37BFC54FB69F0C2BF08D9224A3-e-film-in-italian-gatto-nero-gatto-bianco.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "F072F096EBE540B69636E64125AFD7A8": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-F072F096EBE540B69636E64125AFD7A8-e-januar-genusswochen-gaudi-schiessen.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-F072F096EBE540B69636E64125AFD7A8-e-januar-genusswochen-gaudi-schiessen.html",
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-F072F096EBE540B69636E64125AFD7A8-e-januar-genusswochen-gaudi-schiessen.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "07322846F53F4BA5BFA6842049E50920": {
+   "loc": {
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-07322846F53F4BA5BFA6842049E50920-e-visita-guidata-a-lume-di-lanterna.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-07322846F53F4BA5BFA6842049E50920-e-visita-guidata-a-lume-di-lanterna.html",
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-07322846F53F4BA5BFA6842049E50920-e-visita-guidata-a-lume-di-lanterna.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "59682F4669F441FD9EF56ADB7DD2EE6F": {
+   "loc": {
+    "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/59682F4669F441FD9EF56ADB7DD2EE6F-chrismas-aperitivo.html?date=2026-12-24",
+    "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/59682F4669F441FD9EF56ADB7DD2EE6F-aperitivo-di-natale-in-cantina-kurtatsch.html",
+    "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/59682F4669F441FD9EF56ADB7DD2EE6F-weihnachtsaperitiv.html"
+   },
+   "site": "suedtirols-sueden.info"
+  },
+  "82E42BDB817A454B898F65011FE101C3": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/rid-82E42BDB817A454B898F65011FE101C3-e-farmer-s-market-mitterlana.html",
+    "it": "https://www.merano-suedtirol.it/it/lana-e-dintorni/natura-cultura/eventi/rid-82E42BDB817A454B898F65011FE101C3-e-farmer-s-market-mitterlana.html",
+    "de": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/rid-82E42BDB817A454B898F65011FE101C3-e-farmer-s-market-mitterlana.html"
+   },
+   "site": "lanaregion.it"
+  },
+  "743EC591C69F4F04895E6B04436BD8B2": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/rid-743EC591C69F4F04895E6B04436BD8B2-e-farmer-s-market-in-oberlana.html",
+    "it": "https://www.merano-suedtirol.it/it/lana-e-dintorni/natura-cultura/eventi/rid-743EC591C69F4F04895E6B04436BD8B2-e-farmer-s-market-in-oberlana.html",
+    "de": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/rid-743EC591C69F4F04895E6B04436BD8B2-e-farmer-s-market-in-oberlana.html"
+   },
+   "site": "lanaregion.it"
+  },
+  "80769D8A117F4E4A9D7D963E526DF307": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/rid-80769D8A117F4E4A9D7D963E526DF307-e-market-of-epiphany-oberlana.html",
+    "it": "https://www.merano-suedtirol.it/it/lana-e-dintorni/natura-cultura/eventi/rid-80769D8A117F4E4A9D7D963E526DF307-e-market-of-epiphany-oberlana.html",
+    "de": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/rid-80769D8A117F4E4A9D7D963E526DF307-e-market-of-epiphany-oberlana.html"
+   },
+   "site": "lanaregion.it"
+  },
+  "1AC358CDECD34028BF8B7D1CE1352A70": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/rid-1AC358CDECD34028BF8B7D1CE1352A70-e-friday-market-in-lana.html"
+   },
+   "site": "lanaregion.it"
   }
  },
  "odh-EC82D387": {
@@ -5402,34 +5580,34 @@
   "d": "2026-12-04"
  },
  "_ultimaScansione": {
-  "natalealana.it": "2026-12-22",
-  "dreizinnen.com": "2026-12-22",
-  "klausen.it": "2026-12-22",
-  "sterzing.com": "2026-12-22",
-  "ratschings.info": "2026-12-22",
-  "gossensass.org": "2026-12-22",
-  "caldaro.info": "2026-12-22",
-  "gsieser-tal.com": "2026-12-22",
+  "natalealana.it": "2026-12-23",
+  "dreizinnen.com": "2026-12-23",
+  "klausen.it": "2026-12-23",
+  "sterzing.com": "2026-12-23",
+  "ratschings.info": "2026-12-23",
+  "gossensass.org": "2026-12-23",
+  "caldaro.info": "2026-12-23",
+  "gsieser-tal.com": "2026-12-23",
   "kastelruth.com": "2026-12-05",
-  "olang.com": "2026-12-22",
-  "antholzertal.com": "2026-12-22",
-  "bruneck.com": "2026-12-22",
-  "kiens.bz": "2026-12-22",
-  "ahrntal.com": "2026-12-22",
-  "gitschberg-jochtal.com": "2026-12-22",
-  "merano-suedtirol.it": "2026-12-22",
-  "suedtirols-sueden.info": "2026-12-22",
-  "lanaregion.it": "2026-12-22",
-  "brixen.org": "2026-12-22",
-  "ritten.com": "2026-12-22",
-  "christmasvalley.it": "2026-12-22",
-  "odlesdolomites.com": "2026-12-22",
-  "kloster-neustift.it": "2026-12-22",
-  "hcpustertal.com": "2026-12-22",
-  "christbahnl.it": "2026-12-22",
-  "sanvigilio.com": "2026-12-22",
-  "hofburg.it": "2026-12-22",
-  "filmclub.it": "2026-12-22",
+  "olang.com": "2026-12-23",
+  "antholzertal.com": "2026-12-23",
+  "bruneck.com": "2026-12-23",
+  "kiens.bz": "2026-12-23",
+  "ahrntal.com": "2026-12-23",
+  "gitschberg-jochtal.com": "2026-12-23",
+  "merano-suedtirol.it": "2026-12-23",
+  "suedtirols-sueden.info": "2026-12-23",
+  "lanaregion.it": "2026-12-23",
+  "brixen.org": "2026-12-23",
+  "ritten.com": "2026-12-23",
+  "christmasvalley.it": "2026-12-23",
+  "odlesdolomites.com": "2026-12-23",
+  "kloster-neustift.it": "2026-12-23",
+  "hcpustertal.com": "2026-12-23",
+  "christbahnl.it": "2026-12-23",
+  "sanvigilio.com": "2026-12-23",
+  "hofburg.it": "2026-12-23",
+  "filmclub.it": "2026-12-23",
   "reschensee.com": "2026-12-22",
   "waltherpark.com": "2026-12-22",
   "waaghaus.eu": "2026-12-22",

@@ -887,5 +887,11 @@
   "lat": 46.366242,
   "lon": 11.036016,
   "a": "Via Marconi, 26 - 38023 Cles (TN)"
+ },
+ "https://www.comune.pergine.tn.it/api/openapi/vivere-il-comune/luoghi/95943b8c4def5eb0503b551dd1855c56#Piazza-Eraldo-Fruet": {
+  "n": "Piazza Eraldo Fruet",
+  "lat": 46.06069,
+  "lon": 11.24085,
+  "a": "Piazza Fruet - 38057 Pergine Valsugana (TN)"
  }
 }

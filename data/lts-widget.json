@@ -1136,13 +1136,13 @@
   "url": "https://www.teatrofilolaives.it/chi-e-dove-in-scena/calendario"
  },
  "HOME:https://www.laivescultura.it/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "links": [
    "https://www.laivescultura.it/eventi/"
   ]
  },
  "https://www.laivescultura.it/eventi/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {},
   "url": "https://www.laivescultura.it/eventi/"
@@ -2044,7 +2044,7 @@
   "url": "https://www.kraenzelhof.it/de/events"
  },
  "HOME:https://www.jmgconcert.it/": {
-  "f": "2026-12-06",
+  "f": "2026-12-23",
   "links": []
  },
  "https://www.haydn.it/eventi/area/concerti": {
@@ -3174,7 +3174,7 @@
   "url": "https://weinakademie.it/wp-content/uploads/2025/12/swa_programmfolder_2026_fin-screen.pdf"
  },
  "HOME:https://www.ballonfestival.it/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "links": [
    "https://www.balloonfestival.it/programm/",
    "https://www.balloonfestival.it/piloten/programm_piloten/",
@@ -3182,25 +3182,25 @@
   ]
  },
  "https://www.balloonfestival.it/programm/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {},
   "url": "https://www.balloonfestival.it/programm/"
  },
  "https://www.balloonfestival.it/piloten/programm_piloten/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {},
   "url": "https://www.balloonfestival.it/piloten/programm_piloten/"
  },
  "https://www.balloonfestival.it/weitere_events/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {},
   "url": "https://www.balloonfestival.it/weitere_events/"
  },
  "HOME:https://www.balloonfestival.it/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "links": [
    "https://www.balloonfestival.it/programm/",
    "https://www.balloonfestival.it/piloten/programm_piloten/",
@@ -3208,19 +3208,19 @@
   ]
  },
  "https://www.balloonfestival.it/it/programma.aspx": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {},
   "url": "https://www.balloonfestival.it/it/programma/"
  },
  "https://www.balloonfestival.it/en/program.aspx": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {},
   "url": "https://www.balloonfestival.it/en/program/"
  },
  "HOME:https://www.nationalpark-stelvio.it/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "links": [
    "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-aquaprad.html",
    "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-avimundus.html",
@@ -3228,7 +3228,7 @@
   ]
  },
  "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-aquaprad.html": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {
    "de": "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-aquaprad.html"
@@ -3236,7 +3236,7 @@
   "url": "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-aquaprad.html"
  },
  "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-avimundus.html": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {
    "de": "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-avimundus.html"
@@ -3244,7 +3244,7 @@
   "url": "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-avimundus.html"
  },
  "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-culturamartell.html": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {
    "de": "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-culturamartell.html"
@@ -3264,7 +3264,7 @@
   "url": "https://www.salzgrottebrixen.net/eventi.html"
  },
  "HOME:https://broncos.it/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "links": []
  },
  "HOME:https://www.prantner.it/": {
@@ -3280,7 +3280,7 @@
   "url": "https://www.prantner.it/Events/"
  },
  "HOME:https://bergwerk.it/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "links": []
  },
  "HOME:https://www.paolina-huette.com/": {
@@ -3673,13 +3673,13 @@
   "url": "https://www.sportmals.net/veranstaltungen/"
  },
  "HOME:https://www.biathlon-antholz.it/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "links": [
    "https://www.biathlon-antholz.it/en/world-cup-2027/how-to-arrive-at-the-event/18-0.html"
   ]
  },
  "https://www.biathlon-antholz.it/en/world-cup-2027/how-to-arrive-at-the-event/18-0.html": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {
    "de": "https://www.biathlon-antholz.it/de/weltcup-2027/der-weg-zum-event/18-0.html",
@@ -3689,14 +3689,14 @@
   "url": "https://www.biathlon-antholz.it/en/world-cup-2027/how-to-arrive-at-the-event/18-0.html"
  },
  "HOME:https://carezza.it/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "links": [
    "https://carezza.it/en/lift-systems/lift-systems/events",
    "https://carezza.it/en/lift-systems/ski-area/events"
   ]
  },
  "https://carezza.it/it/impianti-di-risalita/sciare-a-carezza/eventi": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {
    "de": "https://carezza.it/de/bergbahnen/skigebiet/events",
@@ -3709,11 +3709,11 @@
   "links": []
  },
  "HOME:https://www.scuolascicorvara.it/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "links": []
  },
  "HOME:https://montecavallo.com/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "links": [
    "https://www.montecavallo.com/it/eventi/eventi-principali/i-nostri-highlight.html",
    "https://www.montecavallo.com/it/eventi/eventi-principali/feste-delle-lanterne.html",
@@ -3721,23 +3721,23 @@
   ]
  },
  "HOME:https://www.rosskopf.com/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "links": [
    "https://www.rosskopf.com/de/events/highlight-events/unsere-highlights.html",
-   "https://www.rosskopf.com/de/events/highlight-events/sterzinger-laternenpartys.html",
-   "https://www.rosskopf.com/de/events/highlight-events/sterzinger-yogurt-summer.html"
+   "https://www.rosskopf.com/de/events/highlight-events/erste-schwuenge-am-rosskopf.html",
+   "https://www.rosskopf.com/de/events/highlight-events/sterzinger-laternenpartys.html"
   ]
  },
  "HOME:https://rosskopf.com/": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "links": [
    "https://www.rosskopf.com/de/events/highlight-events/unsere-highlights.html",
-   "https://www.rosskopf.com/de/events/highlight-events/sterzinger-laternenpartys.html",
-   "https://www.rosskopf.com/de/events/highlight-events/sterzinger-yogurt-summer.html"
+   "https://www.rosskopf.com/de/events/highlight-events/erste-schwuenge-am-rosskopf.html",
+   "https://www.rosskopf.com/de/events/highlight-events/sterzinger-laternenpartys.html"
   ]
  },
  "https://www.montecavallo.com/it/eventi/eventi-principali/i-nostri-highlight.html": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {
    "it": "https://www.vipiteno.com/it/eventi/eventi-principali/i-nostri-highlight.html",
@@ -3747,7 +3747,7 @@
   "url": "https://www.vipiteno.com/it/eventi/eventi-principali/i-nostri-highlight.html"
  },
  "https://www.montecavallo.com/it/eventi/eventi-principali/feste-delle-lanterne.html": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {
    "it": "https://www.vipiteno.com/it/eventi/eventi-principali/feste-delle-lanterne.html",
@@ -3757,7 +3757,7 @@
   "url": "https://www.vipiteno.com/it/eventi/eventi-principali/feste-delle-lanterne.html"
  },
  "https://www.montecavallo.com/it/eventi/eventi-principali/giornate-dello-yogurt.html": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {
    "it": "https://www.vipiteno.com/it/eventi/eventi-principali/giornate-dello-yogurt.html",
@@ -3767,7 +3767,7 @@
   "url": "https://www.vipiteno.com/it/eventi/eventi-principali/giornate-dello-yogurt.html"
  },
  "https://www.rosskopf.com/de/events/highlight-events/unsere-highlights.html": {
-  "f": "2026-12-15",
+  "f": "2026-12-23",
   "w": false,
   "alt": {
    "de": "https://www.sterzing.com/de/events/highlight-events/unsere-highlights.html",
@@ -4080,5 +4080,62 @@
  "HOME:https://www.langlaufzentrum.it/": {
   "f": "2026-12-22",
   "links": []
+ },
+ "HOME:https://www.moonlightclassic.info/": {
+  "f": "2026-12-23",
+  "links": [
+   "https://www.moonlightclassic.info/de/renninfos/rahmenprogramm.html",
+   "https://www.moonlightclassic.info/de/anmeldung-ergebnisse/event-app.html",
+   "https://www.moonlightclassic.info/de/seiser-alm/veranstaltungen.html"
+  ]
+ },
+ "https://www.moonlightclassic.info/it/benvenuti.html": {
+  "f": "2026-12-23",
+  "w": false,
+  "alt": {
+   "de": "https://www.moonlightclassic.info/de/willkommen.html",
+   "it": "https://www.moonlightclassic.info/it/benvenuti.html",
+   "en": "https://www.moonlightclassic.info/en/welcome.html"
+  },
+  "url": "https://www.moonlightclassic.info/it/benvenuti.html"
+ },
+ "https://www.moonlightclassic.info/de/renninfos/rahmenprogramm.html": {
+  "f": "2026-12-23",
+  "w": false,
+  "alt": {
+   "de": "https://www.moonlightclassic.info/de/renninfos/rahmenprogramm.html",
+   "it": "https://www.moonlightclassic.info/it/informazioni/programma.html",
+   "en": "https://www.moonlightclassic.info/en/information/program.html"
+  },
+  "url": "https://www.moonlightclassic.info/de/renninfos/rahmenprogramm.html"
+ },
+ "https://www.moonlightclassic.info/de/anmeldung-ergebnisse/event-app.html": {
+  "f": "2026-12-23",
+  "w": false,
+  "alt": {
+   "de": "https://www.moonlightclassic.info/de/anmeldung-ergebnisse/event-app.html",
+   "it": "https://www.moonlightclassic.info/it/iscrizioni-risultati/event-app.html",
+   "en": "https://www.moonlightclassic.info/en/registration-results/event-app.html"
+  },
+  "url": "https://www.moonlightclassic.info/de/anmeldung-ergebnisse/event-app.html"
+ },
+ "https://www.moonlightclassic.info/de/seiser-alm/veranstaltungen.html": {
+  "f": "2026-12-23",
+  "w": true,
+  "alt": {
+   "de": "https://www.moonlightclassic.info/de/seiser-alm/veranstaltungen.html",
+   "it": "https://www.moonlightclassic.info/it/alpe-di-siusi/eventi.html",
+   "en": "https://www.moonlightclassic.info/en/alpe-di-siusi/events.html"
+  },
+  "url": "https://www.moonlightclassic.info/de/seiser-alm/veranstaltungen.html"
+ },
+ "https://www.rosskopf.com/de/events/highlight-events/erste-schwuenge-am-rosskopf.html": {
+  "f": "2026-12-23",
+  "w": false,
+  "alt": {
+   "de": "https://www.rosskopf.com/de/events/highlight-events/erste-schwuenge-am-rosskopf.html",
+   "en": "https://www.rosskopf.com/en/events/top-events/first-tracks-at-rosskopf.html"
+  },
+  "url": "https://www.rosskopf.com/de/events/highlight-events/erste-schwuenge-am-rosskopf.html"
  }
 }

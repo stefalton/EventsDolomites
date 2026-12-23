@@ -569,21 +569,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/mercatino-natalizio-di-beneficienza": {
-   "f": "2026-12-22",
-   "d": [
-    "2026-12-22"
-   ],
-   "times": {
-    "2026-12-22": "15:30"
-   },
-   "name": {
-    "it": "Mercatino natalizio di beneficienza",
-    "de": "Weihnachts-Wohltätigkeitsmarkt",
-    "en": "Charity Christmas market"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/carezza-snow-night": {
    "f": "2026-12-22",
    "d": [
@@ -731,21 +716,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/christmas-time": {
-   "f": "2026-12-22",
-   "d": [
-    "2026-12-22"
-   ],
-   "times": {
-    "2026-12-22": "17:00"
-   },
-   "name": {
-    "it": "Christmas Time",
-    "de": "Christmas Time",
-    "en": "Christmas Time"
-   },
-   "luogo": "Moena"
-  },
   "https://www.fassa.com/it/eventi/sulle-ali-della-meraviglia": {
    "f": "2026-12-22",
    "d": [
@@ -760,21 +730,6 @@
     "en": "On the Wings of Wonder"
    },
    "luogo": "Moena"
-  },
-  "https://www.fassa.com/it/eventi/trilly-e-la-magia-del-natale": {
-   "f": "2026-12-22",
-   "d": [
-    "2026-12-22"
-   ],
-   "times": {
-    "2026-12-22": "17:00"
-   },
-   "name": {
-    "it": "Trilly e la magia del Natale",
-    "de": "Trilly und der Zauber von Weihnachten",
-    "en": "Trilly and the Magic of Christmas"
-   },
-   "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/armonie-di-cornamuse": {
    "f": "2026-12-22",
@@ -926,21 +881,6 @@
    },
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
-  "https://www.fassa.com/it/eventi/quattroquarti": {
-   "f": "2026-12-16",
-   "d": [
-    "2026-12-22"
-   ],
-   "times": {
-    "2026-12-22": "16:30"
-   },
-   "name": {
-    "it": "Quattroquarti",
-    "de": "Quattroquarti",
-    "en": "Quattroquarti"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/concerto-della-corale-santi-pietro-e-paolo-di-soraga": {
    "f": "2026-12-16",
    "d": [
@@ -1001,19 +941,6 @@
    },
    "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   },
-  "https://www.fassa.com/it/eventi/mercatino-sociale-di-natale": {
-   "f": "2026-12-16",
-   "d": [
-    "2026-12-16"
-   ],
-   "times": {
-    "2026-12-16": "09:30"
-   },
-   "name": {
-    "it": "Mercatino sociale di Natale"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/lanterne-d-inverno": {
    "f": "2026-12-16",
    "d": [
@@ -1028,21 +955,6 @@
     "en": "Lanterne d'inverno"
    },
    "luogo": "Moena"
-  },
-  "https://www.fassa.com/it/eventi/jukebox-super-hits": {
-   "f": "2026-12-16",
-   "d": [
-    "2026-12-22"
-   ],
-   "times": {
-    "2026-12-22": "20:00"
-   },
-   "name": {
-    "it": "Jukebox Super Hits",
-    "de": "Jukebox Super Hits",
-    "en": "Jukebox Super Hits"
-   },
-   "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/nadel-n-viac-e-na-contia": {
    "f": "2026-12-16",
@@ -1120,21 +1032,6 @@
     "en": "Waiting for Epiphany"
    },
    "luogo": "Soraga di Fassa"
-  },
-  "https://www.fassa.com/it/eventi/piu-pericoloso-1": {
-   "f": "2026-12-21",
-   "d": [
-    "2026-12-22"
-   ],
-   "times": {
-    "2026-12-22": "17:30"
-   },
-   "name": {
-    "it": "Più Pericoloso!",
-    "de": "Più Pericoloso!",
-    "en": "Più Pericoloso!"
-   },
-   "luogo": "Canazei (Alba - Penia)"
   }
  }
 }
