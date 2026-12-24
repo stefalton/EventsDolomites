@@ -3621,7 +3621,7 @@
   "ok": true
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/passeggiare-tra-i-presepi-di-col-e-pagogna": {
-  "f": "2026-12-07",
+  "f": "2026-12-24",
   "alt": {},
   "ok": false
  },
@@ -6682,6 +6682,29 @@
   "ok": false
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/mercatino-di-natale-a-costalissoio": {
+  "f": "2026-12-24",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.gsieser-tal.com/it/eventi/169F774E58DD42658E14CD2C80C06832-the-last-dance-capodanno-al-bar-sporthitte-di-s-martino-val-casies.html?date=2026-12-31": {
+  "f": "2026-12-24",
+  "alt": {
+   "de": "https://www.gsieser-tal.com/de/veranstaltungen/169F774E58DD42658E14CD2C80C06832-the-last-dance-silvester-in-der-sporthitte-in-st-martin-gsies.html",
+   "it": "https://www.gsieser-tal.com/it/eventi/169F774E58DD42658E14CD2C80C06832-the-last-dance-capodanno-al-bar-sporthitte-di-s-martino-val-casies.html",
+   "en": "https://www.gsieser-tal.com/en/events/169F774E58DD42658E14CD2C80C06832-the-last-dance-new-year-s-eve-at-the-sporthitte-in-st-martin-gsiesertal-valley.html"
+  },
+  "ok": true
+ },
+ "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-73149B1D8C1B407D9AE38A8F8868B8B2-speikboden-l-alba-sui-2400m.html?date=2026-12-31": {
+  "f": "2026-12-24",
+  "alt": {
+   "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-73149B1D8C1B407D9AE38A8F8868B8B2-speikboden-l-alba-sui-2400m.html?date=2026-12-31",
+   "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-73149B1D8C1B407D9AE38A8F8868B8B2-speikboden-l-alba-sui-2400m.html?date=2026-12-31",
+   "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-73149B1D8C1B407D9AE38A8F8868B8B2-speikboden-l-alba-sui-2400m.html?date=2026-12-31"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/ciaspolata-con-cena-al-rifugio-lunelli": {
   "f": "2026-12-24",
   "alt": {},
   "ok": false

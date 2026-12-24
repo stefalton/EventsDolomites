@@ -2,6 +2,13 @@
  "ahrntal.com": {
   "nuovi": [
    {
+    "d": "2026-12-24",
+    "id": "odh-73149B1D",
+    "t": "SPEIKBODEN | L'alba sui 2400m",
+    "u": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-73149B1D8C1B407D9AE38A8F8868B8B2-speikboden-l-alba-sui-2400m.html?date=2026-12-31",
+    "quando": "2026-12-31"
+   },
+   {
     "d": "2026-12-20",
     "id": "odh-08926157",
     "t": "Toul Yoga - Cold Reset",
@@ -95,25 +102,25 @@
   ],
   "ultima": {
    "d": "2026-12-24",
-   "pagine": 20,
-   "trovate": 226,
-   "conCodice": 211,
+   "pagine": 35,
+   "trovate": 289,
+   "conCodice": 263,
    "perTitolo": 0,
    "incerti": 1,
    "bloccato": false,
-   "errori": 1
+   "errori": 6
   },
   "storico": [
    {
     "d": "2026-12-24",
-    "collegatiOggi": 0,
-    "pagine": 20,
-    "trovate": 226,
-    "conCodice": 211,
+    "collegatiOggi": 1,
+    "pagine": 35,
+    "trovate": 289,
+    "conCodice": 263,
     "perTitolo": 0,
     "incerti": 1,
     "bloccato": false,
-    "errori": 1
+    "errori": 6
    },
    {
     "d": "2026-12-23",
@@ -264,9 +271,9 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-24",
-   "pagine": 23,
-   "trovate": 54,
-   "conCodice": 54,
+   "pagine": 35,
+   "trovate": 79,
+   "conCodice": 79,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -276,9 +283,9 @@
    {
     "d": "2026-12-24",
     "collegatiOggi": 0,
-    "pagine": 23,
-    "trovate": 54,
-    "conCodice": 54,
+    "pagine": 35,
+    "trovate": 79,
+    "conCodice": 79,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1076,9 +1083,9 @@
   ],
   "ultima": {
    "d": "2026-12-24",
-   "pagine": 34,
-   "trovate": 135,
-   "conCodice": 135,
+   "pagine": 30,
+   "trovate": 116,
+   "conCodice": 116,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1088,9 +1095,9 @@
    {
     "d": "2026-12-24",
     "collegatiOggi": 0,
-    "pagine": 34,
-    "trovate": 135,
-    "conCodice": 135,
+    "pagine": 30,
+    "trovate": 116,
+    "conCodice": 116,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1582,6 +1589,13 @@
  "gsieser-tal.com": {
   "nuovi": [
    {
+    "d": "2026-12-24",
+    "id": "odh-169F774E",
+    "t": "The Last Dance – Capodanno al Bar Sporthitte di S. Martino/Val Casies",
+    "u": "https://www.gsieser-tal.com/it/eventi/169F774E58DD42658E14CD2C80C06832-the-last-dance-capodanno-al-bar-sporthitte-di-s-martino-val-casies.html?date=2026-12-31",
+    "quando": "2026-12-31"
+   },
+   {
     "d": "2026-12-18",
     "id": "odh-CF9703DA",
     "t": "34esima Maratona dei canederli della Val Casies",
@@ -1627,8 +1641,8 @@
   "ultima": {
    "d": "2026-12-24",
    "pagine": 35,
-   "trovate": 234,
-   "conCodice": 233,
+   "trovate": 235,
+   "conCodice": 234,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1637,10 +1651,10 @@
   "storico": [
    {
     "d": "2026-12-24",
-    "collegatiOggi": 0,
+    "collegatiOggi": 1,
     "pagine": 35,
-    "trovate": 234,
-    "conCodice": 233,
+    "trovate": 235,
+    "conCodice": 234,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1847,8 +1861,8 @@
   ],
   "ultima": {
    "d": "2026-12-24",
-   "pagine": 11,
-   "trovate": 41,
+   "pagine": 16,
+   "trovate": 51,
    "conCodice": 28,
    "perTitolo": 0,
    "incerti": 0,
@@ -1859,8 +1873,8 @@
    {
     "d": "2026-12-24",
     "collegatiOggi": 0,
-    "pagine": 11,
-    "trovate": 41,
+    "pagine": 16,
+    "trovate": 51,
     "conCodice": 28,
     "perTitolo": 0,
     "incerti": 0,
@@ -2539,25 +2553,25 @@
   ],
   "ultima": {
    "d": "2026-12-24",
-   "pagine": 24,
+   "pagine": 27,
    "trovate": 3,
    "conCodice": 3,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 3
+   "errori": 2
   },
   "storico": [
    {
     "d": "2026-12-24",
     "collegatiOggi": 1,
-    "pagine": 24,
+    "pagine": 27,
     "trovate": 3,
     "conCodice": 3,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 3
+    "errori": 2
    },
    {
     "d": "2026-12-23",
@@ -2885,7 +2899,7 @@
   ],
   "ultima": {
    "d": "2026-12-24",
-   "pagine": 22,
+   "pagine": 19,
    "trovate": 7,
    "conCodice": 7,
    "perTitolo": 0,
@@ -2897,7 +2911,7 @@
    {
     "d": "2026-12-24",
     "collegatiOggi": 0,
-    "pagine": 22,
+    "pagine": 19,
     "trovate": 7,
     "conCodice": 7,
     "perTitolo": 0,
@@ -3475,9 +3489,9 @@
   ],
   "ultima": {
    "d": "2026-12-24",
-   "pagine": 35,
-   "trovate": 163,
-   "conCodice": 163,
+   "pagine": 29,
+   "trovate": 126,
+   "conCodice": 126,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -3487,9 +3501,9 @@
    {
     "d": "2026-12-24",
     "collegatiOggi": 4,
-    "pagine": 35,
-    "trovate": 163,
-    "conCodice": 163,
+    "pagine": 29,
+    "trovate": 126,
+    "conCodice": 126,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
