@@ -893,5 +893,11 @@
   "lat": 46.06069,
   "lon": 11.24085,
   "a": "Piazza Fruet - 38057 Pergine Valsugana (TN)"
+ },
+ "https://www.comune.canazei.tn.it/api/openapi/vivere-il-comune/luoghi/servizio%3A1992%3Aplace#Sede-Biblioteca": {
+  "n": "Sede Biblioteca",
+  "lat": 46.464069,
+  "lon": 11.715965,
+  "a": "Via Dolomites, 179 - 38032 Canazei (TN)"
  }
 }
