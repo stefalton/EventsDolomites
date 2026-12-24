@@ -899,5 +899,11 @@
   "lat": 46.464069,
   "lon": 11.715965,
   "a": "Via Dolomites, 179 - 38032 Canazei (TN)"
+ },
+ "https://www.comune.cles.tn.it/api/openapi/vivere-il-comune/luoghi/ufficio%3A4006%3Aplace#Sede-Biblioteca": {
+  "n": "Sede Biblioteca",
+  "lat": 46.364944,
+  "lon": 11.036285,
+  "a": "Via Marco da Cles, 1 - 38023 Cles (TN)"
  }
 }

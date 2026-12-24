@@ -389,36 +389,6 @@
    },
    "luogo": "Campitello di Fassa"
   },
-  "https://www.fassa.com/it/eventi/la-musica-della-vigilia": {
-   "f": "2026-12-21",
-   "d": [
-    "2026-12-24"
-   ],
-   "times": {
-    "2026-12-24": "21:00"
-   },
-   "name": {
-    "it": "La Musica della Vigilia",
-    "de": "Musik am Vorweihnachtstag",
-    "en": "Music on Christmas Eve"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
-  "https://www.fassa.com/it/eventi/babbo-natale-in-piazza-a-campitello": {
-   "f": "2026-12-21",
-   "d": [
-    "2026-12-24"
-   ],
-   "times": {
-    "2026-12-24": "17:00"
-   },
-   "name": {
-    "it": "Babbo Natale in piazza a Campitello",
-    "de": "Der Weihnachtsmann kommt nach Campitello",
-    "en": "Santa Claus arrives in Campitello"
-   },
-   "luogo": "Campitello di Fassa"
-  },
   "https://www.fassa.com/it/eventi/babbo-natale-arriva-a-pozza": {
    "f": "2026-12-21",
    "d": [
@@ -820,21 +790,6 @@
     "en": "Gospel Voices Family"
    },
    "luogo": "Canazei (Alba - Penia)"
-  },
-  "https://www.fassa.com/it/eventi/a-due-voci": {
-   "f": "2026-12-24",
-   "d": [
-    "2026-12-24"
-   ],
-   "times": {
-    "2026-12-24": "16:30"
-   },
-   "name": {
-    "it": "A due voci",
-    "de": "In zwei Stimmen",
-    "en": "In two voices"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/concerto-della-corale-santi-pietro-e-paolo-di-soraga": {
    "f": "2026-12-24",
