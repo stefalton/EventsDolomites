@@ -3284,11 +3284,11 @@
   "links": []
  },
  "HOME:https://www.paolina-huette.com/": {
-  "f": "2026-12-16",
+  "f": "2026-12-24",
   "links": []
  },
  "https://www.paolina-huette.com/paol2021/index.php/it/": {
-  "f": "2026-12-16",
+  "f": "2026-12-24",
   "w": false,
   "alt": {
    "it": "https://www.paolina-huette.com/paol/index.php/it/",
@@ -3298,7 +3298,7 @@
   "url": "https://www.paolina-huette.com/paol/index.php/de/"
  },
  "https://www.paolina-huette.com/paol2021/index.php/en/": {
-  "f": "2026-12-16",
+  "f": "2026-12-24",
   "w": false,
   "alt": {
    "it": "https://www.paolina-huette.com/paol/index.php/it/",
@@ -3785,25 +3785,25 @@
   "url": "https://www.sterzing.com/de/events/highlight-events/sterzinger-laternenpartys.html"
  },
  "HOME:https://www.asvlatsch.com/": {
-  "f": "2026-12-16",
+  "f": "2026-12-24",
   "links": [
    "https://www.asvlatsch.com/de/sektionen/fussball/spielkalender/"
   ]
  },
  "https://www.asvlatsch.com/de/sektionen/rodeln/sektionsleitung/": {
-  "f": "2026-12-16",
+  "f": "2026-12-24",
   "w": false,
   "alt": {},
   "url": "https://www.asvlatsch.com/de/sektionen/rodeln/sektionsleitung/"
  },
  "https://www.asvlatsch.com/de/sektionen/fussball/spielkalender/": {
-  "f": "2026-12-16",
+  "f": "2026-12-24",
   "w": false,
   "alt": {},
   "url": "https://www.asvlatsch.com/de/sektionen/fussball/spielkalender/"
  },
  "HOME:https://racines.info/": {
-  "f": "2026-12-16",
+  "f": "2026-12-24",
   "links": [
    "https://www.racines.info/it/attivita-nella-natura/eventi.html",
    "https://www.racines.info/it/attivita-nella-natura/programma-settimanale-guidato.html",
@@ -3811,7 +3811,7 @@
   ]
  },
  "https://www.racines.info/it/attivita-nella-natura/programma-settimanale-guidato.html": {
-  "f": "2026-12-16",
+  "f": "2026-12-24",
   "w": false,
   "alt": {
    "it": "https://www.racines.info/it/attivita-nella-natura/programma-settimanale-guidato.html"
@@ -3819,7 +3819,7 @@
   "url": "https://www.racines.info/it/attivita-nella-natura/programma-settimanale-guidato.html"
  },
  "https://www.racines.info/it/famiglia/programma-per-famiglie.html": {
-  "f": "2026-12-16",
+  "f": "2026-12-24",
   "w": false,
   "alt": {
    "it": "https://www.racines.info/it/famiglia/programma-per-famiglie.html"
@@ -3827,7 +3827,7 @@
   "url": "https://www.racines.info/it/famiglia/programma-per-famiglie.html"
  },
  "HOME:https://www.hbtschengls.com/": {
-  "f": "2026-12-16",
+  "f": "2026-12-24",
   "links": []
  },
  "HOME:https://www.vigiljoch.com/": {
@@ -4175,5 +4175,79 @@
  "HOME:https://www.arena.restaurant/": {
   "f": "2026-12-23",
   "links": []
+ },
+ "HOME:https://www.winternightrun.it/": {
+  "f": "2026-12-24",
+  "links": [
+   "https://www.winternightrun.it/programma/"
+  ]
+ },
+ "https://www.winternightrun.it/programma/": {
+  "f": "2026-12-24",
+  "w": false,
+  "alt": {
+   "it": "https://www.winternightrun.it/programma/",
+   "en": "https://www.winternightrun.it/en/program/",
+   "de": "https://www.winternightrun.it/de/programm/"
+  },
+  "url": "https://www.winternightrun.it/programma/"
+ },
+ "HOME:https://www.naz-sciaves.info/": {
+  "f": "2026-12-24",
+  "links": [
+   "https://www.natz-schabs.info/de/entdecken-aktiv/veranstaltungen.html"
+  ]
+ },
+ "https://www.natz-schabs.info/de/entdecken-aktiv/veranstaltungen.html": {
+  "f": "2026-12-24",
+  "w": true,
+  "alt": {
+   "de": "https://www.natz-schabs.info/de/entdecken-aktiv/veranstaltungen.html",
+   "it": "https://www.natz-schabs.info/it/luogo-di-scoperta/eventi.html",
+   "en": "https://www.natz-schabs.info/en/discovery-location/events.html"
+  },
+  "url": "https://www.natz-schabs.info/de/entdecken-aktiv/veranstaltungen.html"
+ },
+ "HOME:https://www.reinswald.com/": {
+  "f": "2026-12-24",
+  "links": [
+   "https://www.reinswald.com/events-winter",
+   "https://www.reinswald.com/events-sommer"
+  ]
+ },
+ "https://www.reinswald.com/events-winter": {
+  "f": "2026-12-24",
+  "w": false,
+  "alt": {
+   "de": "https://www.reinswald.com/events-winter",
+   "en": "https://www.reinswald.com/en/events-winte",
+   "it": "https://www.reinswald.com/it/events-inverno"
+  },
+  "url": "https://www.reinswald.com/events-winter"
+ },
+ "https://www.reinswald.com/events-sommer": {
+  "f": "2026-12-24",
+  "w": false,
+  "alt": {
+   "de": "https://www.reinswald.com/events-sommer",
+   "en": "https://www.reinswald.com/en/events-summer-en",
+   "it": "https://www.reinswald.com/it/events-summer-it"
+  },
+  "url": "https://www.reinswald.com/events-sommer"
+ },
+ "HOME:https://snowpark.latemar.it/": {
+  "f": "2026-12-24",
+  "links": [
+   "https://snowpark.latemar.it/de/events/"
+  ]
+ },
+ "https://snowpark.latemar.it/de/events/": {
+  "f": "2026-12-24",
+  "w": false,
+  "alt": {
+   "de": "https://snowpark.latemar.it/de/events/",
+   "it": "https://snowpark.latemar.it/it/events/"
+  },
+  "url": "https://snowpark.latemar.it/de/events/"
  }
 }

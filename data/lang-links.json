@@ -4012,7 +4012,7 @@
   "ok": true
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/fiaccolata-di-capodanno-seggiovia-monte-burz": {
-  "f": "2026-12-09",
+  "f": "2026-12-24",
   "alt": {},
   "ok": false
  },
@@ -6499,5 +6499,136 @@
    "en": "https://www.olang.com/en/events/kids-area-by-night_243795"
   },
   "ok": true
+ },
+ "https://www.kiens.bz/it/eventi/escursione-guidata-ad-anello-con-panorama-dolomitico_237615": {
+  "f": "2026-12-24",
+  "alt": {
+   "de": "https://www.kiens.bz/de/event/gefhrte-rundwanderung-mit-dolomitenpanorama_237615",
+   "it": "https://www.kiens.bz/it/eventi/escursione-guidata-ad-anello-con-panorama-dolomitico_237615",
+   "en": "https://www.kiens.bz/en/events/guided-circular-hike-with-panoramic-views-of-the-dolomites_237615"
+  },
+  "ok": true
+ },
+ "https://www.dreizinnen.com/it/eventi/escursione-guidata-con-le-ciaspole-alle-tre-cime-livello-facile_84122": {
+  "f": "2026-12-24",
+  "alt": {
+   "en": "https://www.dreizinnen.com/en/events/guided-snowshoe-hike-to-the-three-peaks-easy_84122",
+   "de": "https://www.dreizinnen.com/de/event/gefhrte-schneeschuhwanderung-zu-den-drei-zinnen-leicht_84122"
+  },
+  "ok": true
+ },
+ "https://www.suedtirols-sueden.info/en/info/highlights/events/D44D955A2C3B4CEBB8D8BEC86C1EB578-stephansball.html?date=2026-12-26": {
+  "f": "2026-12-24",
+  "alt": {
+   "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/D44D955A2C3B4CEBB8D8BEC86C1EB578-stephansball.html",
+   "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/D44D955A2C3B4CEBB8D8BEC86C1EB578-ballo-santo-stefano.html",
+   "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/D44D955A2C3B4CEBB8D8BEC86C1EB578-stephansball.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-0B037C8B66D0411D84D6DD7144C1EC5F-e-concert-frederic-chopin-balladen-und-scherzi.html": {
+  "f": "2026-12-24",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-0B037C8B66D0411D84D6DD7144C1EC5F-e-concert-frederic-chopin-balladen-und-scherzi.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-0B037C8B66D0411D84D6DD7144C1EC5F-e-concert-frederic-chopin-balladen-und-scherzi.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-0B037C8B66D0411D84D6DD7144C1EC5F-e-concert-frederic-chopin-balladen-und-scherzi.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/chi-governa-la-guerra": {
+  "f": "2026-12-24",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-9DD4C6825210472AA039262A05EF136C-e-pat-wallis-duo-live-at-piazza-terme.html": {
+  "f": "2026-12-24",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-9DD4C6825210472AA039262A05EF136C-e-pat-wallis-duo-live-at-piazza-terme.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-9DD4C6825210472AA039262A05EF136C-e-pat-wallis-duo-live-at-piazza-terme.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-9DD4C6825210472AA039262A05EF136C-e-pat-wallis-duo-live-at-piazza-terme.html"
+  },
+  "ok": true
+ },
+ "https://www.bruneck.com/it/eventi/partita-di-hockey-hc-falkensteiner-pustertal-ec-idm-wrmepumpen-vsv_35314": {
+  "f": "2026-12-24",
+  "alt": {
+   "de": "https://www.bruneck.com/de/event/eishockeyspiel-hc-falkensteiner-pustertal-ec-idm-wrmepumpen-vsv_35314",
+   "it": "https://www.bruneck.com/it/eventi/partita-di-hockey-hc-falkensteiner-pustertal-ec-idm-wrmepumpen-vsv_35314",
+   "en": "https://www.bruneck.com/en/events/ice-hockey-match-hc-falkensteiner-pustertal-ec-idm-wrmepumpen-vsv_35314"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/33-anni-in-bilico": {
+  "f": "2026-12-24",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-39702B0A008D48CFA9C2242E0388C277-e-january-delight-weeks-aperitivo-lungooo.html": {
+  "f": "2026-12-24",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-39702B0A008D48CFA9C2242E0388C277-e-january-delight-weeks-aperitivo-lungooo.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-39702B0A008D48CFA9C2242E0388C277-e-january-delight-weeks-aperitivo-lungooo.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-39702B0A008D48CFA9C2242E0388C277-e-january-delight-weeks-aperitivo-lungooo.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-D5E72823414E439E9B7B0F9F8B09213E-e-gaudi-n-snow-schwemmalm.html": {
+  "f": "2026-12-24",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-D5E72823414E439E9B7B0F9F8B09213E-e-gaudi-n-snow-schwemmalm.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-D5E72823414E439E9B7B0F9F8B09213E-e-gaudi-n-snow-schwemmalm.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-D5E72823414E439E9B7B0F9F8B09213E-e-gaudi-n-snow-schwemmalm.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/arrivo-di-babbo-natale": {
+  "f": "2026-12-24",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/giornata-gratuita-teorico-pratica-utilizzo-dell-attrezzatura-da-autosoccorso": {
+  "f": "2026-12-24",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/giornata-gratuita-di-avvicinamento-allo-sci-d-alpinismo": {
+  "f": "2026-12-24",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/breathwalk-digestivo": {
+  "f": "2026-12-24",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/incanto-una-voce": {
+  "f": "2026-12-24",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/ri-accendere": {
+  "f": "2026-12-24",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/detox-lab-di-respirazione": {
+  "f": "2026-12-24",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/con-cludere": {
+  "f": "2026-12-24",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/presepi-amo": {
+  "f": "2026-12-24",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/natal-letture": {
+  "f": "2026-12-24",
+  "alt": {},
+  "ok": false
  }
 }

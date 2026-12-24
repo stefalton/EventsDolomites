@@ -314,21 +314,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/concerto-della-bohmische-di-vigo": {
-   "f": "2026-12-21",
-   "d": [
-    "2026-12-23"
-   ],
-   "times": {
-    "2026-12-23": "16:30"
-   },
-   "name": {
-    "it": "Concerto della Böhmische di Vigo",
-    "de": "Konzert der Böhmischen von Vigo",
-    "en": "The Böhmische from Vigo in concert"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/presepe-vivente-itinerante": {
    "f": "2026-12-21",
    "d": [
@@ -659,7 +644,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/concerto-itinerante-della-lake-funk-street-band": {
-   "f": "2026-12-16",
+   "f": "2026-12-24",
    "d": [
     "2026-12-30"
    ],
@@ -713,21 +698,6 @@
     "it": "Il volo dei Kerubini",
     "de": "Der Flug der Cherubim",
     "en": "The Flight of the Cherubs"
-   },
-   "luogo": "Moena"
-  },
-  "https://www.fassa.com/it/eventi/sulle-ali-della-meraviglia": {
-   "f": "2026-12-22",
-   "d": [
-    "2026-12-23"
-   ],
-   "times": {
-    "2026-12-23": "17:00"
-   },
-   "name": {
-    "it": "Sulle ali della meraviglia",
-    "de": "Auf den Flügeln des Staunens",
-    "en": "On the Wings of Wonder"
    },
    "luogo": "Moena"
   },
@@ -807,7 +777,7 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/concerto-itinerante-della-lake-funk-street-band-1": {
-   "f": "2026-12-16",
+   "f": "2026-12-24",
    "d": [
     "2026-12-26"
    ],
@@ -822,7 +792,7 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/musica-in-movimento-con-banda-storta-1": {
-   "f": "2026-12-16",
+   "f": "2026-12-24",
    "d": [
     "2027-01-02"
    ],
@@ -836,23 +806,8 @@
    },
    "luogo": "Campitello di Fassa"
   },
-  "https://www.fassa.com/it/eventi/tra-note-e-magia": {
-   "f": "2026-12-16",
-   "d": [
-    "2026-12-23"
-   ],
-   "times": {
-    "2026-12-23": "17:30"
-   },
-   "name": {
-    "it": "Tra note e magia",
-    "de": "Zwischen Klängen und Magie",
-    "en": "Between notes and magic"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
   "https://www.fassa.com/it/eventi/gospel-voices-family": {
-   "f": "2026-12-16",
+   "f": "2026-12-24",
    "d": [
     "2026-12-30"
    ],
@@ -867,7 +822,7 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/a-due-voci": {
-   "f": "2026-12-16",
+   "f": "2026-12-24",
    "d": [
     "2026-12-24"
    ],
@@ -882,7 +837,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/concerto-della-corale-santi-pietro-e-paolo-di-soraga": {
-   "f": "2026-12-16",
+   "f": "2026-12-24",
    "d": [
     "2026-12-27"
    ],
@@ -942,7 +897,7 @@
    "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/lanterne-d-inverno": {
-   "f": "2026-12-16",
+   "f": "2026-12-24",
    "d": [
     "2026-12-30"
    ],
@@ -956,24 +911,8 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/nadel-n-viac-e-na-contia": {
-   "f": "2026-12-16",
-   "d": [
-    "2008-11-22",
-    "2026-12-23"
-   ],
-   "times": {
-    "2026-12-23": "20:45"
-   },
-   "name": {
-    "it": "Nadèl, n viac e na contìa",
-    "de": "Nadèl, n viac e na contìa",
-    "en": "Nadèl, n viac e na contìa"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
   "https://www.fassa.com/it/eventi/quattroquarti-1": {
-   "f": "2026-12-16",
+   "f": "2026-12-24",
    "d": [
     "2027-01-05"
    ],
