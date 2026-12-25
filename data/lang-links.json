@@ -4174,7 +4174,7 @@
   "ok": true
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/c-era-una-volta-e-poi-ci-sei-tu": {
-  "f": "2026-12-11",
+  "f": "2026-12-26",
   "alt": {},
   "ok": false
  },
@@ -4206,9 +4206,12 @@
   "ok": true
  },
  "https://www.dreizinnen.com/it/eventi/sci-alpinismo-nelle-dolomiti-con-la-guida-alpina-strobl-luis_82877": {
-  "f": "2026-12-11",
-  "alt": {},
-  "ok": false
+  "f": "2026-12-26",
+  "alt": {
+   "en": "https://www.dreizinnen.com/en/events/ski-touring-in-the-dolomites-with-the-guide-luis-strobl_82877",
+   "de": "https://www.dreizinnen.com/de/event/skitour-in-den-dolomiten-mit-bergfhrer-strobl-luis_82877"
+  },
+  "ok": true
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/non-sfidare-la-neve-impara-a-leggerla": {
   "f": "2026-12-11",
@@ -4239,9 +4242,12 @@
   "ok": true
  },
  "https://www.dreizinnen.com/it/eventi/escursione-guidata-con-le-ciaspole-alle-tre-cime-livello-avanzato_84116": {
-  "f": "2026-12-11",
-  "alt": {},
-  "ok": false
+  "f": "2026-12-26",
+  "alt": {
+   "en": "https://www.dreizinnen.com/en/events/guided-snowshoe-hike-to-the-three-peaks-advanced_84116",
+   "de": "https://www.dreizinnen.com/de/event/gefhrte-schneeschuhwanderung-zu-den-drei-zinnen-fortgeschritten_84116"
+  },
+  "ok": true
  },
  "https://www.merano-suedtirol.it/de/meran/info-service/veranstaltungen/meraner-weihnacht/rid-7EAF5CDAD1154F899F678DBBCD3F83BC-e-goldy-s-haeuschen-memoryspiel-selbstgemacht.html": {
   "f": "2026-12-11",
@@ -6807,6 +6813,95 @@
    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-FE93324F90054B2296B67B5058778DA6-e-creative-workshop-with-anna-andreatta-craft-fun-for-little-christmaas-elves.html",
    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-FE93324F90054B2296B67B5058778DA6-e-creative-workshop-with-anna-andreatta-craft-fun-for-little-christmaas-elves.html",
    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-FE93324F90054B2296B67B5058778DA6-e-creative-workshop-with-anna-andreatta-craft-fun-for-little-christmaas-elves.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1EC44F8BE58A4340880B51A2CB5B0F75-e-goldy-s-house-rudolph-the-little-reindeer.html": {
+  "f": "2026-12-26",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-1EC44F8BE58A4340880B51A2CB5B0F75-e-goldy-s-house-rudolph-the-little-reindeer.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-1EC44F8BE58A4340880B51A2CB5B0F75-e-goldy-s-house-rudolph-the-little-reindeer.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1EC44F8BE58A4340880B51A2CB5B0F75-e-goldy-s-house-rudolph-the-little-reindeer.html"
+  },
+  "ok": true
+ },
+ "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-718A088BBE924800A97A56EC59B2DC79-toul-yoga-forest-freedom.html?date=2027-01-16": {
+  "f": "2026-12-26",
+  "alt": {
+   "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-718A088BBE924800A97A56EC59B2DC79-toul-yoga-forest-freedom.html?date=2027-01-16",
+   "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-718A088BBE924800A97A56EC59B2DC79-toul-yoga-forest-freedom.html?date=2027-01-16",
+   "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-718A088BBE924800A97A56EC59B2DC79-toul-yoga-forest-freedom.html?date=2027-01-16"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-29E5CB10CE0548A8AAF3B71429E711EA-e-visita-guidata-classica-di-merano.html": {
+  "f": "2026-12-26",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-29E5CB10CE0548A8AAF3B71429E711EA-e-visita-guidata-classica-di-merano.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-29E5CB10CE0548A8AAF3B71429E711EA-e-visita-guidata-classica-di-merano.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-29E5CB10CE0548A8AAF3B71429E711EA-e-visita-guidata-classica-di-merano.html"
+  },
+  "ok": true
+ },
+ "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-45F1F6A94BCD45B4809015F1301AC7CD-toul-yoga-power-pilates.html?date=2027-01-16": {
+  "f": "2026-12-26",
+  "alt": {
+   "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-45F1F6A94BCD45B4809015F1301AC7CD-toul-yoga-power-pilates.html?date=2027-01-16",
+   "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-45F1F6A94BCD45B4809015F1301AC7CD-toul-yoga-power-pilates.html?date=2027-01-16",
+   "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-45F1F6A94BCD45B4809015F1301AC7CD-toul-yoga-power-pilates.html?date=2027-01-16"
+  },
+  "ok": true
+ },
+ "https://www.dreizinnen.com/it/eventi/sport-sesto-50-anniversario-del-campo-da-tennis-di-sesto_74503": {
+  "f": "2026-12-26",
+  "alt": {
+   "en": "https://www.dreizinnen.com/en/events/sport-in-sexten-50th-anniversary-of-the-tennis-centre-in-sexten_74503",
+   "de": "https://www.dreizinnen.com/de/event/sport-sexten-50-jhriges-jubilum-der-tennishalle-in-sexten_74503"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-9187F48DCEA4446998FA151BE24440B3-e-ice-skating-first-steps.html": {
+  "f": "2026-12-26",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-9187F48DCEA4446998FA151BE24440B3-e-ice-skating-first-steps.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-9187F48DCEA4446998FA151BE24440B3-e-ice-skating-first-steps.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-9187F48DCEA4446998FA151BE24440B3-e-ice-skating-first-steps.html"
+  },
+  "ok": true
+ },
+ "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-9F1920A4B7504396839651A6CC6C2673-toul-yoga-breath-body-beat.html?date=2027-01-16": {
+  "f": "2026-12-26",
+  "alt": {
+   "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-9F1920A4B7504396839651A6CC6C2673-toul-yoga-breath-body-beat.html?date=2027-01-16",
+   "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-9F1920A4B7504396839651A6CC6C2673-toul-yoga-breath-body-beat.html?date=2027-01-16",
+   "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-9F1920A4B7504396839651A6CC6C2673-toul-yoga-breath-body-beat.html?date=2027-01-16"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/rid-ED3F85F7ADD4457A889446EAC9A0575D-e-winterfestspiele-vigiljoch-die-beschwoerung.html": {
+  "f": "2026-12-26",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/rid-ED3F85F7ADD4457A889446EAC9A0575D-e-winterfestspiele-vigiljoch-die-beschwoerung.html",
+   "it": "https://www.merano-suedtirol.it/it/lana-e-dintorni/natura-cultura/eventi/rid-ED3F85F7ADD4457A889446EAC9A0575D-e-winterfestspiele-vigiljoch-die-beschwoerung.html",
+   "en": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/rid-ED3F85F7ADD4457A889446EAC9A0575D-e-winterfestspiele-vigiljoch-die-beschwoerung.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-D4A1CB6EF7E64C74A6CAAB5DD958ACD9-e-watten-tourney.html": {
+  "f": "2026-12-26",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-D4A1CB6EF7E64C74A6CAAB5DD958ACD9-e-watten-tourney.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-D4A1CB6EF7E64C74A6CAAB5DD958ACD9-e-watten-tourney.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-D4A1CB6EF7E64C74A6CAAB5DD958ACD9-e-watten-tourney.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-C1ECD54803B14F7BAB9BD676E95B12A2-e-schwemmalm-brass.html": {
+  "f": "2026-12-26",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-C1ECD54803B14F7BAB9BD676E95B12A2-e-schwemmalm-brass.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-C1ECD54803B14F7BAB9BD676E95B12A2-e-schwemmalm-brass.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-C1ECD54803B14F7BAB9BD676E95B12A2-e-schwemmalm-brass.html"
   },
   "ok": true
  }

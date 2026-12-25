@@ -2483,7 +2483,7 @@
   "links": []
  },
  "HOME:https://www.teatrodellemusepineta.it/": {
-  "f": "2026-12-18",
+  "f": "2026-12-26",
   "links": [
    "https://www.teatrodellemusepineta.it/calendario.html",
    "https://www.teatrodellemusepineta.it/news/670/Calendario_concerti_Live_Muse______2026_27.html"
@@ -2535,13 +2535,13 @@
   "links": []
  },
  "https://www.teatrodellemusepineta.it/calendario.html": {
-  "f": "2026-12-18",
+  "f": "2026-12-26",
   "w": false,
   "alt": {},
   "url": "https://www.teatrodellemusepineta.it/calendario.html"
  },
  "https://www.teatrodellemusepineta.it/news/670/Calendario_concerti_Live_Muse______2026_27.html": {
-  "f": "2026-12-18",
+  "f": "2026-12-26",
   "w": false,
   "alt": {},
   "url": "https://www.teatrodellemusepineta.it/news/670/Calendario_concerti_Live_Muse______2026_27.html"
@@ -3412,11 +3412,13 @@
   "links": []
  },
  "HOME:https://www.ski-marathon.com/": {
-  "f": "2026-12-18",
-  "links": []
+  "f": "2026-12-26",
+  "links": [
+   "https://www.ski-marathon.com/programm/"
+  ]
  },
  "https://www.ski-marathon.com/programm/": {
-  "f": "2026-12-10",
+  "f": "2026-12-26",
   "w": false,
   "alt": {
    "de": "https://www.ski-marathon.com/programm/",
@@ -3426,7 +3428,7 @@
   "url": "https://www.ski-marathon.com/programm/"
  },
  "HOME:https://www.rescheralm.com/": {
-  "f": "2026-12-18",
+  "f": "2026-12-26",
   "links": []
  },
  "HOME:https://www.heimatbuehne.it/": {
@@ -3839,23 +3841,23 @@
   "links": []
  },
  "HOME:https://www.knoedelmarathon.com/": {
-  "f": "2026-12-18",
+  "f": "2026-12-26",
   "links": []
  },
  "HOME:https://www.mk-kurtatsch.it/": {
-  "f": "2026-12-18",
+  "f": "2026-12-26",
   "links": [
    "https://www.mk-kurtatsch.it/termine.php"
   ]
  },
  "https://www.mk-kurtatsch.it/termine.php": {
-  "f": "2026-12-18",
+  "f": "2026-12-26",
   "w": false,
   "alt": {},
   "url": "https://www.mk-kurtatsch.it/termine.php"
  },
  "HOME:https://www.skiworldcup-kronplatz.com/": {
-  "f": "2026-12-18",
+  "f": "2026-12-26",
   "links": [
    "https://www.kronplatzevents.com/en/events/audi-fis-ski-world-cup",
    "https://www.kronplatzevents.com/it/events/audi-fis-ski-world-cup",
@@ -3863,7 +3865,7 @@
   ]
  },
  "https://www.kronplatzevents.com/en/events/audi-fis-ski-world-cup": {
-  "f": "2026-12-18",
+  "f": "2026-12-26",
   "w": false,
   "alt": {
    "de": "https://www.kronplatzevents.com/de/events/audi-fis-ski-world-cup",
@@ -3873,7 +3875,7 @@
   "url": "https://www.kronplatzevents.com/en/events/audi-fis-ski-world-cup"
  },
  "https://www.kronplatzevents.com/it/events/audi-fis-ski-world-cup": {
-  "f": "2026-12-18",
+  "f": "2026-12-26",
   "w": false,
   "alt": {
    "de": "https://www.kronplatzevents.com/de/events/audi-fis-ski-world-cup",
@@ -3883,7 +3885,7 @@
   "url": "https://www.kronplatzevents.com/it/events/audi-fis-ski-world-cup"
  },
  "https://www.kronplatzevents.com/de/events": {
-  "f": "2026-12-18",
+  "f": "2026-12-26",
   "w": false,
   "alt": {
    "de": "https://www.kronplatzevents.com/de/events",

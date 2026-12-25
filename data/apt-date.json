@@ -404,21 +404,6 @@
    },
    "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   },
-  "https://www.fassa.com/it/eventi/auguri-di-buon-natale": {
-   "f": "2026-12-21",
-   "d": [
-    "2026-12-25"
-   ],
-   "times": {
-    "2026-12-25": "01:00"
-   },
-   "name": {
-    "it": "Auguri di Buon Natale",
-    "de": "Frohe Weihnachten wünschen",
-    "en": "Merry Christmas wishes"
-   },
-   "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/visita-guidata-al-museo-ladino-di-fassa": {
    "f": "2026-12-22",
    "d": [
@@ -897,21 +882,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/babbo-natale-arriva-a-maitin": {
-   "f": "2026-12-20",
-   "d": [
-    "2026-12-25"
-   ],
-   "times": {
-    "2026-12-25": "17:00"
-   },
-   "name": {
-    "it": "Babbo Natale arriva a Maitin!",
-    "de": "Der Weihnachtsmann kommt nach Maitin!",
-    "en": "Santa Claus comes to Maitin!"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
   "https://www.fassa.com/it/eventi/in-attesa-dell-epifania": {
    "f": "2026-12-21",
    "d": [
@@ -942,21 +912,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/laboratorio-natalizio": {
-   "f": "2026-12-23",
-   "d": [
-    "2026-12-25"
-   ],
-   "times": {
-    "2026-12-25": "11:00"
-   },
-   "name": {
-    "it": "Laboratorio natalizio",
-    "de": "Laboratorio natalizio",
-    "en": "Laboratorio natalizio"
-   },
-   "luogo": "Moena"
-  },
   "https://www.fassa.com/it/eventi/meet-greet-con-federica-brignone": {
    "f": "2026-12-23",
    "d": [
@@ -969,21 +924,6 @@
     "it": "Meet & greet con Federica Brignone",
     "de": "Federica Brignone trifft ihre Fans in Moena",
     "en": "Federica Brignone meets her fans in Moena"
-   },
-   "luogo": "Moena"
-  },
-  "https://www.fassa.com/it/eventi/santa-messa-di-natale": {
-   "f": "2026-12-24",
-   "d": [
-    "2026-12-25"
-   ],
-   "times": {
-    "2026-12-25": "08:00"
-   },
-   "name": {
-    "it": "Santa Messa di Natale",
-    "de": "Weihnachtsmesse",
-    "en": "Holy Christmas Mass"
    },
    "luogo": "Moena"
   }
