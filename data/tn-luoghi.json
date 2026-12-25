@@ -905,5 +905,11 @@
   "lat": 46.364944,
   "lon": 11.036285,
   "a": "Via Marco da Cles, 1 - 38023 Cles (TN)"
+ },
+ "https://www.comune.sangiovannidifassasenjan.tn.it/api/openapi/vivere-il-comune/luoghi/organo_politico%3A8386%3Aplace#Sede-Consiglio-Comunale": {
+  "n": "Sede Consiglio Comunale",
+  "lat": 46.430252,
+  "lon": 11.686734,
+  "a": "Piaza de Comun, 1 - 38036 San Giovanni di Fassa-Sèn Jan (TN)"
  }
 }
