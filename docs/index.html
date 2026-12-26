@@ -66,12 +66,12 @@ main{padding:12px max(3vw,12px) 40px;max-width:1240px;margin:0 auto}
 .day h3{font-size:18px;margin:6px 0 8px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:10px}
 .card{display:flex;gap:12px;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;align-items:flex-start}
-.card .time{font:700 17px Archivo;min-width:52px;white-space:nowrap}
-.card .time.dt{font-size:14px;min-width:82px}
-.card .time.pr{font-size:13px;line-height:1.25;width:82px;min-width:82px;white-space:normal}
+.card .time{font:700 17px Archivo;width:82px;min-width:82px;flex:none;white-space:normal;line-height:1.2} /* stessa larghezza per ora, data, periodo e foto: titoli sempre allineati */
+.card .time.dt{font-size:14px}
+.card .time.pr{font-size:13px;line-height:1.25}
 .card .time.ph{position:relative;width:82px;min-width:82px;height:82px;border-radius:10px;overflow:hidden;background:#cfd8dc center/cover no-repeat;color:#fff;display:flex;align-items:flex-end;padding:0;white-space:normal}
 .card .time.ph i{display:block;width:100%;font-style:normal;font-size:12.5px;line-height:1.2;padding:16px 6px 5px;background:linear-gradient(transparent,rgba(0,0,0,.72));text-shadow:0 1px 2px rgba(0,0,0,.6)}
-@media(max-width:380px){.card .time.ph{width:72px;min-width:72px;height:72px}}
+@media(max-width:380px){.card .time{width:72px;min-width:72px}.card .time.ph{height:72px}}
 .card b{display:block;font-size:16px;line-height:1.3}
 .card .meta{font-size:13px;color:var(--mut);margin-top:3px}
 .off{opacity:.6}.off .when,.strike{text-decoration:line-through;text-decoration-color:var(--acc)}
