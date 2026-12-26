@@ -5843,6 +5843,30 @@
     "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-28554F7AC14E45008FA85FDDF8EF5AA3-party-con-vin-brule-a-lutago.html?date=2026-12-29"
    },
    "site": "ahrntal.com"
+  },
+  "3654E469CFA04EC3B67642D6DC48C8F3": {
+   "loc": {
+    "it": "https://www.antholzertal.com/it/eventi/corso-di-prova-di-sci-di-fondo-con-la-scuola-di-sci-anterselva-skating_192868",
+    "de": "https://www.antholzertal.com/de/event/langlauf-schnupperkurs-mit-der-skischule-antholzertal-skating_192868",
+    "en": "https://www.antholzertal.com/en/events/cross-country-ski-taster-course-with-the-ski-school-antholz-valley-skating_192868"
+   },
+   "site": "antholzertal.com"
+  },
+  "A2462843C75D4E328474FB187A08C24A": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A2462843C75D4E328474FB187A08C24A-e-goldy-s-house-little-angel.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-A2462843C75D4E328474FB187A08C24A-e-goldy-s-house-little-angel.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-A2462843C75D4E328474FB187A08C24A-e-goldy-s-house-little-angel.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "DF459AE9AE6B4930B6D922EF2FFC4DD6": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-DF459AE9AE6B4930B6D922EF2FFC4DD6-e-exklusive-fuehrung-durch-das-kurhaus.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-DF459AE9AE6B4930B6D922EF2FFC4DD6-e-exklusive-fuehrung-durch-das-kurhaus.html",
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-DF459AE9AE6B4930B6D922EF2FFC4DD6-e-exklusive-fuehrung-durch-das-kurhaus.html"
+   },
+   "site": "merano-suedtirol.it"
   }
  },
  "odh-EC82D387": {

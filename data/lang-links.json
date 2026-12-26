@@ -6918,5 +6918,37 @@
   "f": "2026-12-26",
   "alt": {},
   "ok": false
+ },
+ "https://www.antholzertal.com/it/eventi/corso-di-prova-di-sci-di-fondo-con-la-scuola-di-sci-anterselva-skating_192868": {
+  "f": "2026-12-26",
+  "alt": {
+   "de": "https://www.antholzertal.com/de/event/langlauf-schnupperkurs-mit-der-skischule-antholzertal-skating_192868",
+   "it": "https://www.antholzertal.com/it/eventi/corso-di-prova-di-sci-di-fondo-con-la-scuola-di-sci-anterselva-skating_192868",
+   "en": "https://www.antholzertal.com/en/events/cross-country-ski-taster-course-with-the-ski-school-antholz-valley-skating_192868"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A2462843C75D4E328474FB187A08C24A-e-goldy-s-house-little-angel.html": {
+  "f": "2026-12-26",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-A2462843C75D4E328474FB187A08C24A-e-goldy-s-house-little-angel.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-A2462843C75D4E328474FB187A08C24A-e-goldy-s-house-little-angel.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A2462843C75D4E328474FB187A08C24A-e-goldy-s-house-little-angel.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/antonio-doriguzzi-rossin-sonetti-inediti": {
+  "f": "2026-12-26",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-DF459AE9AE6B4930B6D922EF2FFC4DD6-e-exklusive-fuehrung-durch-das-kurhaus.html": {
+  "f": "2026-12-26",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-DF459AE9AE6B4930B6D922EF2FFC4DD6-e-exklusive-fuehrung-durch-das-kurhaus.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-DF459AE9AE6B4930B6D922EF2FFC4DD6-e-exklusive-fuehrung-durch-das-kurhaus.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-DF459AE9AE6B4930B6D922EF2FFC4DD6-e-exklusive-fuehrung-durch-das-kurhaus.html"
+  },
+  "ok": true
  }
 }

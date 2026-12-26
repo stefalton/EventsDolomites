@@ -137,25 +137,25 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 29,
-   "trovate": 250,
-   "conCodice": 226,
+   "pagine": 17,
+   "trovate": 191,
+   "conCodice": 176,
    "perTitolo": 0,
    "incerti": 1,
    "bloccato": false,
-   "errori": 6
+   "errori": 1
   },
   "storico": [
    {
     "d": "2026-12-26",
     "collegatiOggi": 4,
-    "pagine": 29,
-    "trovate": 250,
-    "conCodice": 226,
+    "pagine": 17,
+    "trovate": 191,
+    "conCodice": 176,
     "perTitolo": 0,
     "incerti": 1,
     "bloccato": false,
-    "errori": 6
+    "errori": 1
    },
    {
     "d": "2026-12-25",
@@ -314,8 +314,8 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 33,
-   "trovate": 77,
+   "pagine": 35,
+   "trovate": 87,
    "conCodice": 60,
    "perTitolo": 0,
    "incerti": 0,
@@ -326,8 +326,8 @@
    {
     "d": "2026-12-26",
     "collegatiOggi": 1,
-    "pagine": 33,
-    "trovate": 77,
+    "pagine": 35,
+    "trovate": 87,
     "conCodice": 60,
     "perTitolo": 0,
     "incerti": 0,
@@ -1112,9 +1112,9 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 33,
-   "trovate": 135,
-   "conCodice": 135,
+   "pagine": 24,
+   "trovate": 109,
+   "conCodice": 109,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1124,9 +1124,9 @@
    {
     "d": "2026-12-26",
     "collegatiOggi": 0,
-    "pagine": 33,
-    "trovate": 135,
-    "conCodice": 135,
+    "pagine": 24,
+    "trovate": 109,
+    "conCodice": 109,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1663,8 +1663,8 @@
   "ultima": {
    "d": "2026-12-26",
    "pagine": 35,
-   "trovate": 230,
-   "conCodice": 229,
+   "trovate": 236,
+   "conCodice": 235,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1675,8 +1675,8 @@
     "d": "2026-12-26",
     "collegatiOggi": 0,
     "pagine": 35,
-    "trovate": 230,
-    "conCodice": 229,
+    "trovate": 236,
+    "conCodice": 235,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1883,9 +1883,9 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 14,
-   "trovate": 47,
-   "conCodice": 22,
+   "pagine": 13,
+   "trovate": 48,
+   "conCodice": 24,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1895,9 +1895,9 @@
    {
     "d": "2026-12-26",
     "collegatiOggi": 0,
-    "pagine": 14,
-    "trovate": 47,
-    "conCodice": 22,
+    "pagine": 13,
+    "trovate": 48,
+    "conCodice": 24,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -2051,6 +2051,13 @@
  "antholzertal.com": {
   "nuovi": [
    {
+    "d": "2026-12-26",
+    "id": "odh-3654E469",
+    "t": "Corso di prova di sci di fondo con la scuola di sci Anterselva (skating)",
+    "u": "https://www.antholzertal.com/it/eventi/corso-di-prova-di-sci-di-fondo-con-la-scuola-di-sci-anterselva-skating_192868",
+    "quando": "2026-12-28"
+   },
+   {
     "d": "2026-12-25",
     "id": "odh-9E4E048F",
     "t": "Corso di prova di sci di fondo con la scuola di sci Anterselva (stile classico)",
@@ -2123,9 +2130,9 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 19,
-   "trovate": 39,
-   "conCodice": 28,
+   "pagine": 18,
+   "trovate": 37,
+   "conCodice": 26,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -2134,10 +2141,10 @@
   "storico": [
    {
     "d": "2026-12-26",
-    "collegatiOggi": 0,
-    "pagine": 19,
-    "trovate": 39,
-    "conCodice": 28,
+    "collegatiOggi": 1,
+    "pagine": 18,
+    "trovate": 37,
+    "conCodice": 26,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -2391,9 +2398,9 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 19,
-   "trovate": 28,
-   "conCodice": 27,
+   "pagine": 18,
+   "trovate": 21,
+   "conCodice": 21,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -2403,9 +2410,9 @@
    {
     "d": "2026-12-26",
     "collegatiOggi": 0,
-    "pagine": 19,
-    "trovate": 28,
-    "conCodice": 27,
+    "pagine": 18,
+    "trovate": 21,
+    "conCodice": 21,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -2575,25 +2582,25 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 22,
+   "pagine": 24,
    "trovate": 3,
    "conCodice": 3,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 1
+   "errori": 2
   },
   "storico": [
    {
     "d": "2026-12-26",
     "collegatiOggi": 0,
-    "pagine": 22,
+    "pagine": 24,
     "trovate": 3,
     "conCodice": 3,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 1
+    "errori": 2
    },
    {
     "d": "2026-12-25",
@@ -3090,6 +3097,20 @@
   "nuovi": [
    {
     "d": "2026-12-26",
+    "id": "odh-DF459AE9",
+    "t": "Exklusive Führung durch das Kurhaus",
+    "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-DF459AE9AE6B4930B6D922EF2FFC4DD6-e-exklusive-fuehrung-durch-das-kurhaus.html",
+    "quando": "2026-12-29"
+   },
+   {
+    "d": "2026-12-26",
+    "id": "odh-A2462843",
+    "t": "Casetta di Goldy -  Angioletto",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A2462843C75D4E328474FB187A08C24A-e-goldy-s-house-little-angel.html",
+    "quando": "2026-12-29"
+   },
+   {
+    "d": "2026-12-26",
     "id": "odh-C1ECD548",
     "t": "Schwemmalm Brass",
     "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-C1ECD54803B14F7BAB9BD676E95B12A2-e-schwemmalm-brass.html",
@@ -3493,27 +3514,13 @@
     "t": "Stand di Vino bruleè",
     "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-81D07EBD552741CA892CCF8509DF698F-e-stand-of-mulled-wine.html",
     "quando": "2026-12-18"
-   },
-   {
-    "d": "2026-12-17",
-    "id": "odh-F068BC3B",
-    "t": "Corso di sci di fondo per principianti (classico)",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-F068BC3BC0E746D095184A56AA69581E-e-cross-country-skiing-course-for-beginners-classic.html",
-    "quando": "2026-12-18"
-   },
-   {
-    "d": "2026-12-17",
-    "id": "odh-3DD362A1",
-    "t": "Cinema: Fjord",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-3DD362A1F8A641C19D7315B63AD6102A-e-movie-in-italian-language-fjord.html",
-    "quando": "2026-12-18"
    }
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 29,
-   "trovate": 109,
-   "conCodice": 109,
+   "pagine": 34,
+   "trovate": 140,
+   "conCodice": 140,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -3522,10 +3529,10 @@
   "storico": [
    {
     "d": "2026-12-26",
-    "collegatiOggi": 5,
-    "pagine": 29,
-    "trovate": 109,
-    "conCodice": 109,
+    "collegatiOggi": 7,
+    "pagine": 34,
+    "trovate": 140,
+    "conCodice": 140,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -4139,8 +4146,8 @@
   "ultima": {
    "d": "2026-12-26",
    "pagine": 35,
-   "trovate": 62,
-   "conCodice": 62,
+   "trovate": 58,
+   "conCodice": 58,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -4151,8 +4158,8 @@
     "d": "2026-12-26",
     "collegatiOggi": 0,
     "pagine": 35,
-    "trovate": 62,
-    "conCodice": 62,
+    "trovate": 58,
+    "conCodice": 58,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -5997,7 +6004,7 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 13,
+   "pagine": 6,
    "trovate": 111,
    "conCodice": 0,
    "perTitolo": 0,
@@ -6009,7 +6016,7 @@
    {
     "d": "2026-12-26",
     "collegatiOggi": 0,
-    "pagine": 13,
+    "pagine": 6,
     "trovate": 111,
     "conCodice": 0,
     "perTitolo": 0,
