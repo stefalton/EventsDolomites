@@ -3,6 +3,13 @@
   "nuovi": [
    {
     "d": "2026-12-26",
+    "id": "odh-28554F7A",
+    "t": "Party con vin brulé a Lutago",
+    "u": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-28554F7AC14E45008FA85FDDF8EF5AA3-party-con-vin-brule-a-lutago.html?date=2026-12-29",
+    "quando": "2026-12-29"
+   },
+   {
+    "d": "2026-12-26",
     "id": "odh-9F1920A4",
     "t": "Toul Yoga - Breath. Body. Beat.",
     "u": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-9F1920A4B7504396839651A6CC6C2673-toul-yoga-breath-body-beat.html?date=2027-01-16",
@@ -131,8 +138,8 @@
   "ultima": {
    "d": "2026-12-26",
    "pagine": 29,
-   "trovate": 249,
-   "conCodice": 225,
+   "trovate": 250,
+   "conCodice": 226,
    "perTitolo": 0,
    "incerti": 1,
    "bloccato": false,
@@ -141,10 +148,10 @@
   "storico": [
    {
     "d": "2026-12-26",
-    "collegatiOggi": 3,
+    "collegatiOggi": 4,
     "pagine": 29,
-    "trovate": 249,
-    "conCodice": 225,
+    "trovate": 250,
+    "conCodice": 226,
     "perTitolo": 0,
     "incerti": 1,
     "bloccato": false,
@@ -307,8 +314,8 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 35,
-   "trovate": 87,
+   "pagine": 33,
+   "trovate": 77,
    "conCodice": 60,
    "perTitolo": 0,
    "incerti": 0,
@@ -319,8 +326,8 @@
    {
     "d": "2026-12-26",
     "collegatiOggi": 1,
-    "pagine": 35,
-    "trovate": 87,
+    "pagine": 33,
+    "trovate": 77,
     "conCodice": 60,
     "perTitolo": 0,
     "incerti": 0,
@@ -921,9 +928,9 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 1,
-   "trovate": 16,
-   "conCodice": 10,
+   "pagine": 35,
+   "trovate": 255,
+   "conCodice": 232,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -933,9 +940,9 @@
    {
     "d": "2026-12-26",
     "collegatiOggi": 0,
-    "pagine": 1,
-    "trovate": 16,
-    "conCodice": 10,
+    "pagine": 35,
+    "trovate": 255,
+    "conCodice": 232,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1105,9 +1112,9 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 35,
-   "trovate": 146,
-   "conCodice": 146,
+   "pagine": 33,
+   "trovate": 135,
+   "conCodice": 135,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1117,9 +1124,9 @@
    {
     "d": "2026-12-26",
     "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 146,
-    "conCodice": 146,
+    "pagine": 33,
+    "trovate": 135,
+    "conCodice": 135,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1876,8 +1883,8 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 12,
-   "trovate": 45,
+   "pagine": 14,
+   "trovate": 47,
    "conCodice": 22,
    "perTitolo": 0,
    "incerti": 0,
@@ -1888,8 +1895,8 @@
    {
     "d": "2026-12-26",
     "collegatiOggi": 0,
-    "pagine": 12,
-    "trovate": 45,
+    "pagine": 14,
+    "trovate": 47,
     "conCodice": 22,
     "perTitolo": 0,
     "incerti": 0,
@@ -2116,7 +2123,7 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 18,
+   "pagine": 19,
    "trovate": 39,
    "conCodice": 28,
    "perTitolo": 0,
@@ -2128,7 +2135,7 @@
    {
     "d": "2026-12-26",
     "collegatiOggi": 0,
-    "pagine": 18,
+    "pagine": 19,
     "trovate": 39,
     "conCodice": 28,
     "perTitolo": 0,
@@ -2384,8 +2391,8 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 18,
-   "trovate": 27,
+   "pagine": 19,
+   "trovate": 28,
    "conCodice": 27,
    "perTitolo": 0,
    "incerti": 0,
@@ -2396,8 +2403,8 @@
    {
     "d": "2026-12-26",
     "collegatiOggi": 0,
-    "pagine": 18,
-    "trovate": 27,
+    "pagine": 19,
+    "trovate": 28,
     "conCodice": 27,
     "perTitolo": 0,
     "incerti": 0,
@@ -2568,25 +2575,25 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 27,
+   "pagine": 22,
    "trovate": 3,
    "conCodice": 3,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 2
+   "errori": 1
   },
   "storico": [
    {
     "d": "2026-12-26",
     "collegatiOggi": 0,
-    "pagine": 27,
+    "pagine": 22,
     "trovate": 3,
     "conCodice": 3,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 2
+    "errori": 1
    },
    {
     "d": "2026-12-25",
@@ -2914,7 +2921,7 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 21,
+   "pagine": 22,
    "trovate": 7,
    "conCodice": 7,
    "perTitolo": 0,
@@ -2926,7 +2933,7 @@
    {
     "d": "2026-12-26",
     "collegatiOggi": 0,
-    "pagine": 21,
+    "pagine": 22,
     "trovate": 7,
     "conCodice": 7,
     "perTitolo": 0,
@@ -3504,9 +3511,9 @@
   ],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 35,
-   "trovate": 140,
-   "conCodice": 140,
+   "pagine": 29,
+   "trovate": 109,
+   "conCodice": 109,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -3516,9 +3523,9 @@
    {
     "d": "2026-12-26",
     "collegatiOggi": 5,
-    "pagine": 35,
-    "trovate": 140,
-    "conCodice": 140,
+    "pagine": 29,
+    "trovate": 109,
+    "conCodice": 109,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -5990,7 +5997,7 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-26",
-   "pagine": 3,
+   "pagine": 13,
    "trovate": 111,
    "conCodice": 0,
    "perTitolo": 0,
@@ -6002,7 +6009,7 @@
    {
     "d": "2026-12-26",
     "collegatiOggi": 0,
-    "pagine": 3,
+    "pagine": 13,
     "trovate": 111,
     "conCodice": 0,
     "perTitolo": 0,
@@ -7295,7 +7302,7 @@
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 1
+   "errori": 0
   },
   "storico": [
    {
@@ -7307,7 +7314,7 @@
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 1
+    "errori": 0
    },
    {
     "d": "2026-12-25",

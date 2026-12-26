@@ -911,5 +911,17 @@
   "lat": 46.430252,
   "lon": 11.686734,
   "a": "Piaza de Comun, 1 - 38036 San Giovanni di Fassa-Sèn Jan (TN)"
+ },
+ "https://www.comune.cavalese.tn.it/api/openapi/vivere-il-comune/luoghi/ufficio%3A1341%3Aplace#Sede-Biblioteca": {
+  "n": "Sede Biblioteca",
+  "lat": 46.288971,
+  "lon": 11.462088,
+  "a": "Via Marconi n. 10 - 38033 Cavalese (TN)"
+ },
+ "https://www.comune.lavarone.tn.it/api/openapi/vivere-il-comune/luoghi/servizio%3A1795%3Aplace#Sede-Biblioteca-Comunale-Sigmund-Freud": {
+  "n": "Sede Biblioteca Comunale Sigmund Freud",
+  "lat": 45.940719,
+  "lon": 11.270519,
+  "a": "Fraz. Gionghi, 67 - 38046 Lavarone (TN)"
  }
 }
