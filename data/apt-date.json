@@ -329,21 +329,6 @@
    },
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
-  "https://www.fassa.com/it/eventi/arriva-babbo-natale": {
-   "f": "2026-12-21",
-   "d": [
-    "2026-12-26"
-   ],
-   "times": {
-    "2026-12-26": "16:30"
-   },
-   "name": {
-    "it": "Arriva Babbo Natale",
-    "de": "Der Weihnachtsmann kommt ins Dorf",
-    "en": "Santa Claus comes to town"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/vich-freestyle-show": {
    "f": "2026-12-21",
    "d": [
@@ -388,21 +373,6 @@
     "en": "Shepherd's songs"
    },
    "luogo": "Campitello di Fassa"
-  },
-  "https://www.fassa.com/it/eventi/babbo-natale-arriva-a-pozza": {
-   "f": "2026-12-21",
-   "d": [
-    "2026-12-26"
-   ],
-   "times": {
-    "2026-12-26": "18:00"
-   },
-   "name": {
-    "it": "Babbo Natale arriva a Pozza",
-    "de": "Der Weinachtsmann kommt nach Pozza",
-    "en": "Santa Claus comeskommt to Pozza"
-   },
-   "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/visita-guidata-al-museo-ladino-di-fassa": {
    "f": "2026-12-22",
@@ -626,21 +596,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/piu-pericoloso": {
-   "f": "2026-12-22",
-   "d": [
-    "2026-12-26"
-   ],
-   "times": {
-    "2026-12-26": "17:00"
-   },
-   "name": {
-    "it": "Più Pericoloso!",
-    "de": "Più Pericoloso!",
-    "en": "Più Pericoloso!"
-   },
-   "luogo": "Moena"
-  },
   "https://www.fassa.com/it/eventi/il-volo-dei-kerubini": {
    "f": "2026-12-22",
    "d": [
@@ -731,21 +686,6 @@
    },
    "luogo": "Campitello di Fassa"
   },
-  "https://www.fassa.com/it/eventi/concerto-itinerante-della-lake-funk-street-band-1": {
-   "f": "2026-12-24",
-   "d": [
-    "2026-12-26"
-   ],
-   "times": {
-    "2026-12-26": "17:30"
-   },
-   "name": {
-    "it": "Concerto itinerante della Lake Funk Street Band",
-    "de": "Wanderkonzert der Lake Funk Street Band",
-    "en": "Roaming concert with the Lake Funk Street Band"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
   "https://www.fassa.com/it/eventi/musica-in-movimento-con-banda-storta-1": {
    "f": "2026-12-24",
    "d": [
@@ -792,7 +732,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/val-di-fassa-ski-world-cup-premiazione-ed-estrazione-dei-pettorali": {
-   "f": "2026-12-19",
+   "f": "2026-12-27",
    "d": [
     "2027-01-09"
    ],

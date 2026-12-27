@@ -4505,7 +4505,7 @@
   "ok": false
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/le-donaze-in-pista": {
-  "f": "2026-12-12",
+  "f": "2026-12-27",
   "alt": {},
   "ok": false
  },
@@ -4524,7 +4524,7 @@
   "ok": true
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/sulle-antiche-vie-del-ferro-con-le-ciaspole": {
-  "f": "2026-12-12",
+  "f": "2026-12-27",
   "alt": {},
   "ok": false
  },
@@ -4617,7 +4617,7 @@
   "ok": true
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/ciaspolata-tra-i-casoni-della-valfreda": {
-  "f": "2026-12-12",
+  "f": "2026-12-27",
   "alt": {},
   "ok": false
  },
@@ -4631,7 +4631,7 @@
   "ok": true
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/ciaspolata-tra-le-luci-del-tramonto": {
-  "f": "2026-12-12",
+  "f": "2026-12-27",
   "alt": {},
   "ok": false
  },
@@ -4645,7 +4645,7 @@
   "ok": true
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/ciaspolata-brule-e-pavarui-della-befana": {
-  "f": "2026-12-12",
+  "f": "2026-12-27",
   "alt": {},
   "ok": false
  },
@@ -6948,6 +6948,15 @@
    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-DF459AE9AE6B4930B6D922EF2FFC4DD6-e-exklusive-fuehrung-durch-das-kurhaus.html",
    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-DF459AE9AE6B4930B6D922EF2FFC4DD6-e-exklusive-fuehrung-durch-das-kurhaus.html",
    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-DF459AE9AE6B4930B6D922EF2FFC4DD6-e-exklusive-fuehrung-durch-das-kurhaus.html"
+  },
+  "ok": true
+ },
+ "https://www.bruneck.com/it/eventi/fiaccolata-a-riscone_12566": {
+  "f": "2026-12-27",
+  "alt": {
+   "de": "https://www.bruneck.com/de/event/fackelwanderung-in-reischach_12566",
+   "it": "https://www.bruneck.com/it/eventi/fiaccolata-a-riscone_12566",
+   "en": "https://www.bruneck.com/en/events/torchlight-hike-in-reischach_12566"
   },
   "ok": true
  }

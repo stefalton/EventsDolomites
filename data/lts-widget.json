@@ -3432,11 +3432,11 @@
   "links": []
  },
  "HOME:https://www.heimatbuehne.it/": {
-  "f": "2026-12-19",
+  "f": "2026-12-27",
   "links": []
  },
  "HOME:https://fossilia-moelten.it/": {
-  "f": "2026-12-19",
+  "f": "2026-12-27",
   "links": []
  },
  "HOME:https://www.weihnachtsradio.it/": {
@@ -3905,13 +3905,13 @@
   "url": "https://www.instagram.com/p/DSkWw63igh7/"
  },
  "HOME:https://www.snow-festival.com/": {
-  "f": "2026-12-19",
+  "f": "2026-12-27",
   "links": [
    "https://www.snow-festival.com/programm.html"
   ]
  },
  "https://www.snow-festival.com/programm.html": {
-  "f": "2026-12-19",
+  "f": "2026-12-27",
   "w": false,
   "alt": {},
   "url": "https://www.snow-festival.com/programm"
@@ -4271,5 +4271,31 @@
    "en": "https://www.merano-suedtirol.it/en/christmas-in-lana/advent-experiences/family-activities.html"
   },
   "url": "https://www.merano-suedtirol.it/de/weihnachten-in-lana/adventserlebnisse/familien-und-kinderprogramm.html"
+ },
+ "HOME:https://www.alpenhotelpanorama.it/": {
+  "f": "2026-12-27",
+  "links": [
+   "https://www.alpenhotelpanorama.it/en/the-hotel/events/17-0.html"
+  ]
+ },
+ "https://www.alpenhotelpanorama.it/de/hotel-seiser-alm/1-0.html": {
+  "f": "2026-12-27",
+  "w": false,
+  "alt": {
+   "de": "https://www.alpenhotelpanorama.it/de/hotel-seiser-alm/1-0.html",
+   "it": "https://www.alpenhotelpanorama.it/it/hotel-alpe-di-siusi/1-0.html",
+   "en": "https://www.alpenhotelpanorama.it/en/hotel-dolomites/1-0.html"
+  },
+  "url": "https://www.alpenhotelpanorama.it/de/hotel-seiser-alm/1-0.html"
+ },
+ "https://www.alpenhotelpanorama.it/en/the-hotel/events/17-0.html": {
+  "f": "2026-12-27",
+  "w": false,
+  "alt": {
+   "de": "https://www.alpenhotelpanorama.it/de/das-hotel/events-seiser-alm/17-0.html",
+   "it": "https://www.alpenhotelpanorama.it/it/l-albergo/eventi-alpe-di-siusi/17-0.html",
+   "en": "https://www.alpenhotelpanorama.it/en/the-hotel/events/17-0.html"
+  },
+  "url": "https://www.alpenhotelpanorama.it/en/the-hotel/events/17-0.html"
  }
 }
