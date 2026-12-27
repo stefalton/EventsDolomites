@@ -2,6 +2,20 @@
  "ahrntal.com": {
   "nuovi": [
    {
+    "d": "2026-12-27",
+    "id": "odh-60762A71",
+    "t": "KLAUSBERG  ICE  GAMES - Festival internazionale delle sculture di Neve",
+    "u": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-60762A7141584E7CA3EC89045CF24BA6-klausberg-ice-games-festival-internazionale-delle-sculture-di-neve.html?date=2027-01-18",
+    "quando": "2027-01-18"
+   },
+   {
+    "d": "2026-12-27",
+    "id": "odh-5064A70B",
+    "t": "Toul Yoga - Frozen Flow",
+    "u": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-5064A70BF5BE4F5C941F0F145A37DD0F-toul-yoga-frozen-flow.html?date=2027-01-17",
+    "quando": "2027-01-17"
+   },
+   {
     "d": "2026-12-26",
     "id": "odh-28554F7A",
     "t": "Party con vin brulé a Lutago",
@@ -137,23 +151,23 @@
   ],
   "ultima": {
    "d": "2026-12-27",
-   "pagine": 17,
-   "trovate": 191,
-   "conCodice": 176,
+   "pagine": 19,
+   "trovate": 224,
+   "conCodice": 209,
    "perTitolo": 0,
-   "incerti": 1,
+   "incerti": 0,
    "bloccato": false,
    "errori": 1
   },
   "storico": [
    {
     "d": "2026-12-27",
-    "collegatiOggi": 0,
-    "pagine": 17,
-    "trovate": 191,
-    "conCodice": 176,
+    "collegatiOggi": 2,
+    "pagine": 19,
+    "trovate": 224,
+    "conCodice": 209,
     "perTitolo": 0,
-    "incerti": 1,
+    "incerti": 0,
     "bloccato": false,
     "errori": 1
    },
@@ -314,9 +328,9 @@
   ],
   "ultima": {
    "d": "2026-12-27",
-   "pagine": 29,
-   "trovate": 71,
-   "conCodice": 54,
+   "pagine": 31,
+   "trovate": 74,
+   "conCodice": 57,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -326,9 +340,9 @@
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
-    "pagine": 29,
-    "trovate": 71,
-    "conCodice": 54,
+    "pagine": 31,
+    "trovate": 74,
+    "conCodice": 57,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -548,8 +562,8 @@
   "ultima": {
    "d": "2026-12-27",
    "pagine": 35,
-   "trovate": 42,
-   "conCodice": 28,
+   "trovate": 41,
+   "conCodice": 27,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -560,8 +574,8 @@
     "d": "2026-12-27",
     "collegatiOggi": 0,
     "pagine": 35,
-    "trovate": 42,
-    "conCodice": 28,
+    "trovate": 41,
+    "conCodice": 27,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -716,8 +730,8 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-27",
-   "pagine": 30,
-   "trovate": 18,
+   "pagine": 35,
+   "trovate": 19,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -728,8 +742,8 @@
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
-    "pagine": 30,
-    "trovate": 18,
+    "pagine": 35,
+    "trovate": 19,
     "conCodice": 0,
     "perTitolo": 0,
     "incerti": 0,
@@ -929,8 +943,8 @@
   "ultima": {
    "d": "2026-12-27",
    "pagine": 35,
-   "trovate": 275,
-   "conCodice": 252,
+   "trovate": 269,
+   "conCodice": 246,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -941,8 +955,8 @@
     "d": "2026-12-27",
     "collegatiOggi": 0,
     "pagine": 35,
-    "trovate": 275,
-    "conCodice": 252,
+    "trovate": 269,
+    "conCodice": 246,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1112,9 +1126,9 @@
   ],
   "ultima": {
    "d": "2026-12-27",
-   "pagine": 27,
-   "trovate": 120,
-   "conCodice": 120,
+   "pagine": 24,
+   "trovate": 121,
+   "conCodice": 121,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1124,9 +1138,9 @@
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
-    "pagine": 27,
-    "trovate": 120,
-    "conCodice": 120,
+    "pagine": 24,
+    "trovate": 121,
+    "conCodice": 121,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1663,8 +1677,8 @@
   "ultima": {
    "d": "2026-12-27",
    "pagine": 35,
-   "trovate": 231,
-   "conCodice": 230,
+   "trovate": 230,
+   "conCodice": 229,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1675,8 +1689,8 @@
     "d": "2026-12-27",
     "collegatiOggi": 0,
     "pagine": 35,
-    "trovate": 231,
-    "conCodice": 230,
+    "trovate": 230,
+    "conCodice": 229,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1883,9 +1897,9 @@
   ],
   "ultima": {
    "d": "2026-12-27",
-   "pagine": 12,
-   "trovate": 46,
-   "conCodice": 24,
+   "pagine": 14,
+   "trovate": 49,
+   "conCodice": 26,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1895,9 +1909,9 @@
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
-    "pagine": 12,
-    "trovate": 46,
-    "conCodice": 24,
+    "pagine": 14,
+    "trovate": 49,
+    "conCodice": 26,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -2130,9 +2144,9 @@
   ],
   "ultima": {
    "d": "2026-12-27",
-   "pagine": 18,
-   "trovate": 36,
-   "conCodice": 25,
+   "pagine": 22,
+   "trovate": 32,
+   "conCodice": 21,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -2142,9 +2156,9 @@
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
-    "pagine": 18,
-    "trovate": 36,
-    "conCodice": 25,
+    "pagine": 22,
+    "trovate": 32,
+    "conCodice": 21,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -2384,9 +2398,9 @@
   ],
   "ultima": {
    "d": "2026-12-27",
-   "pagine": 20,
-   "trovate": 26,
-   "conCodice": 25,
+   "pagine": 23,
+   "trovate": 28,
+   "conCodice": 27,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -2396,9 +2410,9 @@
    {
     "d": "2026-12-27",
     "collegatiOggi": 1,
-    "pagine": 20,
-    "trovate": 26,
-    "conCodice": 25,
+    "pagine": 23,
+    "trovate": 28,
+    "conCodice": 27,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -2552,6 +2566,13 @@
  "kiens.bz": {
   "nuovi": [
    {
+    "d": "2026-12-27",
+    "id": "odh-488738C3",
+    "t": "Alla scoperta di Chienes",
+    "u": "https://www.kiens.bz/it/eventi/alla-scoperta-di-chienes_237582",
+    "quando": "2026-12-29"
+   },
+   {
     "d": "2026-12-24",
     "id": "odh-1BA35446",
     "t": "Escursione guidata ad anello con panorama dolomitico",
@@ -2569,8 +2590,8 @@
   "ultima": {
    "d": "2026-12-27",
    "pagine": 22,
-   "trovate": 3,
-   "conCodice": 3,
+   "trovate": 6,
+   "conCodice": 6,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -2579,10 +2600,10 @@
   "storico": [
    {
     "d": "2026-12-27",
-    "collegatiOggi": 0,
+    "collegatiOggi": 1,
     "pagine": 22,
-    "trovate": 3,
-    "conCodice": 3,
+    "trovate": 6,
+    "conCodice": 6,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -3082,6 +3103,34 @@
  "merano-suedtirol.it": {
   "nuovi": [
    {
+    "d": "2026-12-27",
+    "id": "odh-0B332751",
+    "t": "Ciaspolata con guida alpina | Val d'Ultimo",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-0B332751678F48879864D9821F0F59CC-e-snowshoe-tour-with-a-mountain-guide-ulten-valley.html",
+    "quando": "2026-12-30"
+   },
+   {
+    "d": "2026-12-27",
+    "id": "odh-465A8CC3",
+    "t": "Escursione invernale con osservazione della fauna selvatica",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-465A8CC39DAB4AAF820983762EF98194-e-winter-hike-with-wildlife-observation.html",
+    "quando": "2026-12-30"
+   },
+   {
+    "d": "2026-12-27",
+    "id": "odh-30EACA62",
+    "t": "Esclusiva visita guidata del Kurhaus",
+    "u": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-30EACA6227C84897A3BD2052D8D3F9E0-e-esclusiva-visita-guidata-del-kurhaus.html",
+    "quando": "2026-12-29"
+   },
+   {
+    "d": "2026-12-27",
+    "id": "odh-6126BBB2",
+    "t": "Casetta di Goldy - Pietre portafortuna",
+    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-6126BBB2070B4C558A76F064EEE30BE4-e-goldy-s-house-lucky-stones.html",
+    "quando": "2026-12-30"
+   },
+   {
     "d": "2026-12-26",
     "id": "odh-DF459AE9",
     "t": "Exklusive Führung durch das Kurhaus",
@@ -3472,41 +3521,13 @@
     "t": "Merano Vitae: disciplina Rio Abierto",
     "u": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-51E38275FE694A4596F47A7B7E7957D9-e-merano-vitae-disziplin-rio-abierto.html",
     "quando": "2026-12-19"
-   },
-   {
-    "d": "2026-12-18",
-    "id": "odh-6AE7CA62",
-    "t": "Concerto d'avvento",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-6AE7CA6288C54D0195EB8E15E186AF87-e-advent-concert.html",
-    "quando": "2026-12-19"
-   },
-   {
-    "d": "2026-12-18",
-    "id": "odh-2F33B755",
-    "t": "Cinema in lingua tedesca: Atmoshere",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-2F33B75510E74676A6B5C21D2EEE5176-e-movie-in-german-language-atmoshere.html",
-    "quando": "2026-12-18"
-   },
-   {
-    "d": "2026-12-17",
-    "id": "odh-18DF2D0C",
-    "t": "Stand di vin brulè",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-18DF2D0C261A4414B845370356036A6F-e-mulled-wine-stand.html",
-    "quando": "2026-12-18"
-   },
-   {
-    "d": "2026-12-17",
-    "id": "odh-81D07EBD",
-    "t": "Stand di Vino bruleè",
-    "u": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-81D07EBD552741CA892CCF8509DF698F-e-stand-of-mulled-wine.html",
-    "quando": "2026-12-18"
    }
   ],
   "ultima": {
    "d": "2026-12-27",
-   "pagine": 28,
-   "trovate": 112,
-   "conCodice": 112,
+   "pagine": 35,
+   "trovate": 147,
+   "conCodice": 147,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -3515,10 +3536,10 @@
   "storico": [
    {
     "d": "2026-12-27",
-    "collegatiOggi": 0,
-    "pagine": 28,
-    "trovate": 112,
-    "conCodice": 112,
+    "collegatiOggi": 4,
+    "pagine": 35,
+    "trovate": 147,
+    "conCodice": 147,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -4132,8 +4153,8 @@
   "ultima": {
    "d": "2026-12-27",
    "pagine": 35,
-   "trovate": 58,
-   "conCodice": 58,
+   "trovate": 57,
+   "conCodice": 57,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -4144,8 +4165,8 @@
     "d": "2026-12-27",
     "collegatiOggi": 0,
     "pagine": 35,
-    "trovate": 58,
-    "conCodice": 58,
+    "trovate": 57,
+    "conCodice": 57,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -6541,8 +6562,8 @@
   "ultima": {
    "d": "2026-12-27",
    "pagine": 8,
-   "trovate": 44,
-   "conCodice": 26,
+   "trovate": 46,
+   "conCodice": 28,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -6553,8 +6574,8 @@
     "d": "2026-12-27",
     "collegatiOggi": 0,
     "pagine": 8,
-    "trovate": 44,
-    "conCodice": 26,
+    "trovate": 46,
+    "conCodice": 28,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -7099,25 +7120,25 @@
   ],
   "ultima": {
    "d": "2026-12-27",
-   "pagine": 14,
-   "trovate": 64,
+   "pagine": 1,
+   "trovate": 0,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 7
+   "errori": 1
   },
   "storico": [
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
-    "pagine": 14,
-    "trovate": 64,
+    "pagine": 1,
+    "trovate": 0,
     "conCodice": 0,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 7
+    "errori": 1
    },
    {
     "d": "2026-12-26",
