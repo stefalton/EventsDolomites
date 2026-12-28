@@ -7032,5 +7032,32 @@
    "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-60762A7141584E7CA3EC89045CF24BA6-klausberg-ice-games-festival-internazionale-delle-sculture-di-neve.html?date=2027-01-18"
   },
   "ok": true
+ },
+ "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-40806F3F34934D4E9F7B7C6C93E6E868-guest-pass-highlight-la-cucina-scaldacuore-di-tina-marcelli-sapori-d-inverno.html": {
+  "f": "2026-12-28",
+  "alt": {
+   "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-40806F3F34934D4E9F7B7C6C93E6E868-guest-pass-highlight-la-cucina-scaldacuore-di-tina-marcelli-sapori-d-inverno.html",
+   "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-40806F3F34934D4E9F7B7C6C93E6E868-guest-pass-highlight-la-cucina-scaldacuore-di-tina-marcelli-sapori-d-inverno.html",
+   "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-40806F3F34934D4E9F7B7C6C93E6E868-guest-pass-highlight-la-cucina-scaldacuore-di-tina-marcelli-sapori-d-inverno.html"
+  },
+  "ok": true
+ },
+ "https://www.suedtirols-sueden.info/en/info/highlights/events/FC2A5052D4304A4F9069E1CE2081B413-torchlight-hike-in-altrei.html?date=2026-12-30": {
+  "f": "2026-12-28",
+  "alt": {
+   "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/FC2A5052D4304A4F9069E1CE2081B413-fackelwanderung-in-altrei.html",
+   "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/FC2A5052D4304A4F9069E1CE2081B413-fiaccolata-ad-anterivo.html",
+   "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/FC2A5052D4304A4F9069E1CE2081B413-torchlight-hike-in-altrei.html"
+  },
+  "ok": true
+ },
+ "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/5E40550D02BC453F89B28F4F7381637F-festa-di-capodanno-a-racines.html?date=2027-01-01": {
+  "f": "2026-12-28",
+  "alt": {
+   "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/5E40550D02BC453F89B28F4F7381637F-festa-di-capodanno-a-racines.html",
+   "de": "https://www.vipiteno.com/de/events/alle-veranstaltungen/veranstaltungskalender.html",
+   "en": "https://www.vipiteno.com/en/events/all-events/event-calendar.html"
+  },
+  "ok": true
  }
 }

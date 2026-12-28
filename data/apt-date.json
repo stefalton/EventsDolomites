@@ -1,20 +1,5 @@
 {
  "fassa.com": {
-  "https://www.fassa.com/it/eventi/hockey-su-ghiaccio-fassa-falcons-vs-alleghe-hockey": {
-   "f": "2026-12-21",
-   "d": [
-    "2026-12-27"
-   ],
-   "times": {
-    "2026-12-27": "20:45"
-   },
-   "name": {
-    "it": "Hockey su ghiaccio: Fassa Falcons vs. Alleghe Hockey",
-    "de": "Eishockeyspiel: Fassa Falcons vs Alleghe Hockey",
-    "en": "Ice hockey: Fassa Falcons vs Alleghe Hockey"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
   "https://www.fassa.com/it/eventi/hockey-su-ghiaccio-fassa-falcons-vs-hc-valpellice-bulldogs": {
    "f": "2026-12-21",
    "d": [
@@ -42,38 +27,6 @@
     "it": "Carnevale Ladino",
     "de": "Ladinischer Fasching",
     "en": "Ladin Carnival"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
-  "https://www.fassa.com/it/eventi/queen-the-great-show": {
-   "f": "2026-12-21",
-   "d": [
-    "2026-12-27"
-   ],
-   "times": {
-    "2026-12-27": "21:00"
-   },
-   "name": {
-    "it": "Queen - The Great Show",
-    "de": "Queen - The Great Show",
-    "en": "Queen - The Great Show"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
-  "https://www.fassa.com/it/eventi/maitin-il-mercatino-di-natale-a-canazei": {
-   "f": "2026-12-21",
-   "d": [
-    "2026-12-21",
-    "2026-12-23",
-    "2026-12-26"
-   ],
-   "times": {
-    "2026-12-21": "11:00"
-   },
-   "name": {
-    "it": "Maitin: Il Mercatino di Natale a Canazei",
-    "de": "Maitin: Der Weihnachtsmarkt in Canazei",
-    "en": "Maitin: The Christmas Market in Canazei"
    },
    "luogo": "Canazei (Alba - Penia)"
   },
@@ -419,21 +372,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/musica-in-movimento-con-banda-storta": {
-   "f": "2026-12-22",
-   "d": [
-    "2026-12-27"
-   ],
-   "times": {
-    "2026-12-27": "17:00"
-   },
-   "name": {
-    "it": "Musica in movimento con Banda Storta",
-    "de": "Musik in Bewegung mit der Banda Storta",
-    "en": "Music on the move with Banda Storta"
-   },
-   "luogo": "Moena"
-  },
   "https://www.fassa.com/it/eventi/concerto-natalizio-di-corni-alpini": {
    "f": "2026-12-22",
    "d": [
@@ -671,21 +609,6 @@
    },
    "luogo": "Campitello di Fassa"
   },
-  "https://www.fassa.com/it/eventi/the-cart-of-dreams-1": {
-   "f": "2026-12-22",
-   "d": [
-    "2026-12-27"
-   ],
-   "times": {
-    "2026-12-27": "17:00"
-   },
-   "name": {
-    "it": "The Cart of Dreams",
-    "de": "The Cart of Dreams",
-    "en": "The Cart of Dreams"
-   },
-   "luogo": "Campitello di Fassa"
-  },
   "https://www.fassa.com/it/eventi/musica-in-movimento-con-banda-storta-1": {
    "f": "2026-12-24",
    "d": [
@@ -716,21 +639,6 @@
    },
    "luogo": "Canazei (Alba - Penia)"
   },
-  "https://www.fassa.com/it/eventi/concerto-della-corale-santi-pietro-e-paolo-di-soraga": {
-   "f": "2026-12-24",
-   "d": [
-    "2026-12-27"
-   ],
-   "times": {
-    "2026-12-27": "16:30"
-   },
-   "name": {
-    "it": "Concerto della Corale Santi Pietro e Paolo di Soraga",
-    "de": "Konzert des Chors \"Santi Pietro e Paolo\" aus Soraga",
-    "en": "Concert by the Santi Pietro e Paolo Choir from Soraga"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/val-di-fassa-ski-world-cup-premiazione-ed-estrazione-dei-pettorali": {
    "f": "2026-12-27",
    "d": [
@@ -747,7 +655,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/the-rising-gospel-choir": {
-   "f": "2026-12-20",
+   "f": "2026-12-28",
    "d": [
     "2027-01-03"
    ],
@@ -762,12 +670,12 @@
    "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/caccia-alle-tradizioni": {
-   "f": "2026-12-20",
+   "f": "2026-12-28",
    "d": [
-    "2026-12-20"
+    "2026-12-28"
    ],
    "times": {
-    "2026-12-20": "10:00"
+    "2026-12-28": "10:00"
    },
    "name": {
     "it": "Caccia alle tradizioni",
@@ -807,7 +715,7 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/la-volata-velvet-sunrise": {
-   "f": "2026-12-20",
+   "f": "2026-12-28",
    "d": [
     "2027-01-16",
     "2027-02-09"
@@ -866,6 +774,21 @@
     "en": "Federica Brignone meets her fans in Moena"
    },
    "luogo": "Moena"
+  },
+  "https://www.fassa.com/it/eventi/andar-per-presepi": {
+   "f": "2026-12-28",
+   "d": [
+    "2026-12-29"
+   ],
+   "times": {
+    "2026-12-29": "10:00"
+   },
+   "name": {
+    "it": "Andar per Presepi",
+    "de": "Auf dem Krippenweg",
+    "en": "Around the Nativity Scenes"
+   },
+   "luogo": "Canazei (Alba - Penia)"
   }
  }
 }

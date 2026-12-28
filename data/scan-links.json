@@ -4338,7 +4338,9 @@
   },
   "40806F3F34934D4E9F7B7C6C93E6E868": {
    "loc": {
-    "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-40806F3F34934D4E9F7B7C6C93E6E868-guest-pass-highlight-la-cucina-scaldacuore-di-tina-marcelli-sapori-d-inverno.html"
+    "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-40806F3F34934D4E9F7B7C6C93E6E868-guest-pass-highlight-la-cucina-scaldacuore-di-tina-marcelli-sapori-d-inverno.html",
+    "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-40806F3F34934D4E9F7B7C6C93E6E868-guest-pass-highlight-la-cucina-scaldacuore-di-tina-marcelli-sapori-d-inverno.html",
+    "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-40806F3F34934D4E9F7B7C6C93E6E868-guest-pass-highlight-la-cucina-scaldacuore-di-tina-marcelli-sapori-d-inverno.html"
    },
    "site": "ahrntal.com"
   },
@@ -5931,6 +5933,34 @@
     "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-30EACA6227C84897A3BD2052D8D3F9E0-e-esclusiva-visita-guidata-del-kurhaus.html"
    },
    "site": "merano-suedtirol.it"
+  },
+  "5E40550D02BC453F89B28F4F7381637F": {
+   "loc": {
+    "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/5E40550D02BC453F89B28F4F7381637F-festa-di-capodanno-a-racines.html?date=2027-01-01",
+    "de": "https://www.vipiteno.com/de/events/alle-veranstaltungen/veranstaltungskalender.html",
+    "en": "https://www.vipiteno.com/en/events/all-events/event-calendar.html"
+   },
+   "site": "sterzing.com"
+  },
+  "6B6605B9A53F4A088A9ED7DE111D3248": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-6B6605B9A53F4A088A9ED7DE111D3248-e-cross-country-skiing-course.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "FC2A5052D4304A4F9069E1CE2081B413": {
+   "loc": {
+    "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/FC2A5052D4304A4F9069E1CE2081B413-torchlight-hike-in-altrei.html?date=2026-12-30",
+    "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/FC2A5052D4304A4F9069E1CE2081B413-fiaccolata-ad-anterivo.html",
+    "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/FC2A5052D4304A4F9069E1CE2081B413-fackelwanderung-in-altrei.html"
+   },
+   "site": "suedtirols-sueden.info"
+  },
+  "5B0D8503DCCC4497A41446EC9BAAFCE7": {
+   "loc": {
+    "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/5B0D8503DCCC4497A41446EC9BAAFCE7-torchlight-hike-at-trodena.html?date=2026-12-30"
+   },
+   "site": "suedtirols-sueden.info"
   }
  },
  "odh-EC82D387": {
@@ -5942,30 +5972,30 @@
   "d": "2026-12-04"
  },
  "_ultimaScansione": {
-  "natalealana.it": "2026-12-27",
-  "dreizinnen.com": "2026-12-27",
-  "klausen.it": "2026-12-27",
-  "sterzing.com": "2026-12-27",
-  "ratschings.info": "2026-12-27",
-  "gossensass.org": "2026-12-27",
-  "caldaro.info": "2026-12-27",
-  "gsieser-tal.com": "2026-12-27",
+  "natalealana.it": "2026-12-28",
+  "dreizinnen.com": "2026-12-28",
+  "klausen.it": "2026-12-28",
+  "sterzing.com": "2026-12-28",
+  "ratschings.info": "2026-12-28",
+  "gossensass.org": "2026-12-28",
+  "caldaro.info": "2026-12-28",
+  "gsieser-tal.com": "2026-12-28",
   "kastelruth.com": "2026-12-05",
-  "olang.com": "2026-12-27",
-  "antholzertal.com": "2026-12-27",
-  "bruneck.com": "2026-12-27",
-  "kiens.bz": "2026-12-27",
-  "ahrntal.com": "2026-12-27",
-  "gitschberg-jochtal.com": "2026-12-27",
-  "merano-suedtirol.it": "2026-12-27",
-  "suedtirols-sueden.info": "2026-12-27",
+  "olang.com": "2026-12-28",
+  "antholzertal.com": "2026-12-28",
+  "bruneck.com": "2026-12-28",
+  "kiens.bz": "2026-12-28",
+  "ahrntal.com": "2026-12-28",
+  "gitschberg-jochtal.com": "2026-12-28",
+  "merano-suedtirol.it": "2026-12-28",
+  "suedtirols-sueden.info": "2026-12-28",
   "lanaregion.it": "2026-12-24",
-  "brixen.org": "2026-12-27",
-  "ritten.com": "2026-12-27",
-  "christmasvalley.it": "2026-12-27",
-  "odlesdolomites.com": "2026-12-27",
-  "kloster-neustift.it": "2026-12-27",
-  "hcpustertal.com": "2026-12-27",
+  "brixen.org": "2026-12-28",
+  "ritten.com": "2026-12-28",
+  "christmasvalley.it": "2026-12-28",
+  "odlesdolomites.com": "2026-12-28",
+  "kloster-neustift.it": "2026-12-28",
+  "hcpustertal.com": "2026-12-28",
   "christbahnl.it": "2026-12-24",
   "sanvigilio.com": "2026-12-27",
   "hofburg.it": "2026-12-27",
@@ -6003,7 +6033,7 @@
   "natz-schabs.info": "2026-12-27",
   "meran2000.com": "2026-12-27",
   "fassa.com": "2026-12-27",
-  "trenatale.it": "2026-12-27"
+  "trenatale.it": "2026-12-28"
  },
  "odh-377152C8": {
   "loc": {

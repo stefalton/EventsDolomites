@@ -4297,5 +4297,36 @@
    "en": "https://www.alpenhotelpanorama.it/en/the-hotel/events/17-0.html"
   },
   "url": "https://www.alpenhotelpanorama.it/en/the-hotel/events/17-0.html"
+ },
+ "HOME:https://www.fierabolzano.it/": {
+  "f": "2026-12-28",
+  "links": [
+   "https://www.fierabolzano.it/it/le-nostre-fiere-eventi"
+  ]
+ },
+ "https://www.fierabolzano.it/it/klimahouse": {
+  "f": "2026-12-28",
+  "w": false,
+  "alt": {
+   "de": "https://www.fierabolzano.it/de/klimahouse"
+  },
+  "url": "https://www.fierabolzano.it/it/klimahouse"
+ },
+ "https://www.fierabolzano.it/it/le-nostre-fiere-eventi": {
+  "f": "2026-12-28",
+  "w": false,
+  "alt": {
+   "en": "https://www.fierabolzano.it/en/our-trade-shows-and-events",
+   "de": "https://www.fierabolzano.it/de/unsere-messen-events"
+  },
+  "url": "https://www.fierabolzano.it/it/le-nostre-fiere-eventi"
+ },
+ "https://www.fierabolzano.it/de/klimahouse": {
+  "f": "2026-12-28",
+  "w": false,
+  "alt": {
+   "it": "https://www.fierabolzano.it/it/klimahouse"
+  },
+  "url": "https://www.fierabolzano.it/de/klimahouse"
  }
 }

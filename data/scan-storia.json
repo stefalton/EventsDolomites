@@ -2,6 +2,13 @@
  "ahrntal.com": {
   "nuovi": [
    {
+    "d": "2026-12-28",
+    "id": "odh-40806F3F",
+    "t": "GUEST PASS HIGHLIGHT | La cucina scaldacuore di Tina Marcelli: sapori d’inverno",
+    "u": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-40806F3F34934D4E9F7B7C6C93E6E868-guest-pass-highlight-la-cucina-scaldacuore-di-tina-marcelli-sapori-d-inverno.html",
+    "quando": "2027-01-27"
+   },
+   {
     "d": "2026-12-27",
     "id": "odh-60762A71",
     "t": "KLAUSBERG  ICE  GAMES - Festival internazionale delle sculture di Neve",
@@ -150,16 +157,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-27",
-   "pagine": 19,
-   "trovate": 224,
-   "conCodice": 209,
+   "d": "2026-12-28",
+   "pagine": 25,
+   "trovate": 221,
+   "conCodice": 206,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 1
+   "errori": 6
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 1,
+    "pagine": 25,
+    "trovate": 221,
+    "conCodice": 206,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 6
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 2,
@@ -302,17 +320,6 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 1
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 17,
-    "trovate": 184,
-    "conCodice": 169,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 1
    }
   ]
  },
@@ -327,16 +334,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-27",
-   "pagine": 31,
-   "trovate": 74,
-   "conCodice": 57,
+   "d": "2026-12-28",
+   "pagine": 34,
+   "trovate": 76,
+   "conCodice": 59,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 34,
+    "trovate": 76,
+    "conCodice": 59,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -479,17 +497,6 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 0
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 97,
-    "conCodice": 97,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
@@ -560,7 +567,7 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "pagine": 35,
    "trovate": 41,
    "conCodice": 27,
@@ -571,6 +578,17 @@
   },
   "storico": [
    {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 41,
+    "conCodice": 27,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 4
+   },
+   {
     "d": "2026-12-27",
     "collegatiOggi": 0,
     "pagine": 35,
@@ -712,24 +730,13 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 4
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 6,
-    "trovate": 19,
-    "conCodice": 8,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
  "klausen.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "pagine": 35,
    "trovate": 19,
    "conCodice": 0,
@@ -740,6 +747,17 @@
   },
   "storico": [
    {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 19,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
+   {
     "d": "2026-12-27",
     "collegatiOggi": 0,
     "pagine": 35,
@@ -881,22 +899,18 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 3
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 33,
-    "trovate": 17,
-    "conCodice": 0,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 2
    }
   ]
  },
  "sterzing.com": {
   "nuovi": [
+   {
+    "d": "2026-12-28",
+    "id": "odh-5E40550D",
+    "t": "Festa di Capodanno a Racines",
+    "u": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/5E40550D02BC453F89B28F4F7381637F-festa-di-capodanno-a-racines.html?date=2027-01-01",
+    "quando": "2027-01-01"
+   },
    {
     "d": "2026-12-23",
     "id": "odh-8287C919",
@@ -931,26 +945,30 @@
     "t": "Divertimento nei rifugi nel comprensorio sciistico Racines-Giovo",
     "u": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/B9B56C08B62B4FD19D40A2D34A3B98A2-divertimento-nei-rifugi-nel-comprensorio-sciistico-racines-giovo.html?date=2027-01-15",
     "quando": "2027-01-15"
-   },
-   {
-    "d": "2026-12-13",
-    "id": "odh-40DBC9E0",
-    "t": "Baciati dalla natura invernale - Escursione con le ciaspole al Passo Giovo",
-    "u": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/40DBC9E09E3647EF9E13DC7FB82C227E-baciati-dalla-natura-invernale-escursione-con-le-ciaspole-al-passo-giovo.html?date=2027-01-12",
-    "quando": "2027-01-12"
    }
   ],
   "ultima": {
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "pagine": 35,
-   "trovate": 269,
-   "conCodice": 246,
+   "trovate": 271,
+   "conCodice": 248,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 1,
+    "pagine": 35,
+    "trovate": 271,
+    "conCodice": 248,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -1093,17 +1111,6 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 0
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 275,
-    "conCodice": 254,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
@@ -1125,16 +1132,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-27",
-   "pagine": 24,
-   "trovate": 121,
-   "conCodice": 121,
+   "d": "2026-12-28",
+   "pagine": 25,
+   "trovate": 125,
+   "conCodice": 125,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 25,
+    "trovate": 125,
+    "conCodice": 125,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -1277,25 +1295,14 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 0
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 29,
-    "trovate": 131,
-    "conCodice": 131,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
  "gossensass.org": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-27",
-   "pagine": 29,
+   "d": "2026-12-28",
+   "pagine": 20,
    "trovate": 13,
    "conCodice": 0,
    "perTitolo": 0,
@@ -1304,6 +1311,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 20,
+    "trovate": 13,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -1446,33 +1464,33 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 0
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 29,
-    "trovate": 19,
-    "conCodice": 0,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
  "caldaro.info": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-27",
-   "pagine": 11,
-   "trovate": 13,
+   "d": "2026-12-28",
+   "pagine": 1,
+   "trovate": 0,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 0
+   "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -1615,17 +1633,6 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 0
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 14,
-    "trovate": 14,
-    "conCodice": 0,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
@@ -1675,7 +1682,7 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "pagine": 35,
    "trovate": 230,
    "conCodice": 229,
@@ -1685,6 +1692,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 230,
+    "conCodice": 229,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -1827,17 +1845,6 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 0
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 2,
-    "pagine": 35,
-    "trovate": 228,
-    "conCodice": 227,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
@@ -1896,8 +1903,8 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-27",
-   "pagine": 14,
+   "d": "2026-12-28",
+   "pagine": 13,
    "trovate": 49,
    "conCodice": 26,
    "perTitolo": 0,
@@ -1906,6 +1913,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 13,
+    "trovate": 49,
+    "conCodice": 26,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -2048,17 +2066,6 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 0
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 11,
-    "trovate": 40,
-    "conCodice": 27,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
@@ -2143,16 +2150,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-27",
-   "pagine": 22,
-   "trovate": 32,
-   "conCodice": 21,
+   "d": "2026-12-28",
+   "pagine": 20,
+   "trovate": 25,
+   "conCodice": 14,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 20,
+    "trovate": 25,
+    "conCodice": 14,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -2295,17 +2313,6 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 3
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 16,
-    "trovate": 46,
-    "conCodice": 35,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 3
    }
   ]
  },
@@ -2380,33 +2387,30 @@
     "t": "500° anniversario della tradizionale \"Trinkstube\"",
     "u": "https://www.bruneck.com/it/eventi/500-anniversario-della-tradizionale-trinkstube_226130",
     "quando": "2026-12-16"
-   },
-   {
-    "d": "2026-12-13",
-    "id": "odh-04233287",
-    "t": "Avvento a lume di candela - Vila di Sopra",
-    "u": "https://www.bruneck.com/it/eventi/avvento-a-lume-di-candela-vila-di-sopra_241314",
-    "quando": "2026-12-13"
-   },
-   {
-    "d": "2026-12-13",
-    "id": "odh-9F4FBBA3",
-    "t": "Avvento a lume di candela - Perca",
-    "u": "https://www.bruneck.com/it/eventi/avvento-a-lume-di-candela-perca_241316",
-    "quando": "2026-12-13"
    }
   ],
   "ultima": {
-   "d": "2026-12-27",
-   "pagine": 23,
-   "trovate": 28,
-   "conCodice": 27,
+   "d": "2026-12-28",
+   "pagine": 21,
+   "trovate": 26,
+   "conCodice": 25,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 21,
+    "trovate": 26,
+    "conCodice": 25,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 1,
@@ -2549,17 +2553,6 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 0
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 3,
-    "pagine": 18,
-    "trovate": 21,
-    "conCodice": 21,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
@@ -2588,16 +2581,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-27",
-   "pagine": 22,
+   "d": "2026-12-28",
+   "pagine": 23,
    "trovate": 6,
    "conCodice": 6,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 1
+   "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 23,
+    "trovate": 6,
+    "conCodice": 6,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 1,
@@ -2740,24 +2744,13 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 1
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 21,
-    "trovate": 0,
-    "conCodice": 0,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 1
    }
   ]
  },
  "gitschberg-jochtal.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -2767,6 +2760,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -2909,30 +2913,11 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 1
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 1,
-    "trovate": 0,
-    "conCodice": 0,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 1
    }
   ]
  },
  "sanvigilio.com": {
-  "nuovi": [
-   {
-    "d": "2026-12-13",
-    "id": "odh-90A184A4",
-    "t": "Passeggiata con le fiaccole nella Valle di Marebbe",
-    "u": "https://www.sanvigilio.com/it/eventi/passeggiata-con-le-fiaccole-nella-valle-di-marebbe_12863",
-    "quando": "2026-12-15"
-   }
-  ],
+  "nuovi": [],
   "ultima": {
    "d": "2026-12-27",
    "pagine": 22,
@@ -3524,16 +3509,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-27",
-   "pagine": 35,
-   "trovate": 147,
-   "conCodice": 147,
+   "d": "2026-12-28",
+   "pagine": 29,
+   "trovate": 117,
+   "conCodice": 117,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 29,
+    "trovate": 117,
+    "conCodice": 117,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 4,
@@ -3676,17 +3672,6 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 2
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 7,
-    "pagine": 31,
-    "trovate": 115,
-    "conCodice": 115,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 3
    }
   ]
  },
@@ -3712,13 +3697,6 @@
     "t": "Mercatino contadino Lana di Mezzo",
     "u": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/rid-82E42BDB817A454B898F65011FE101C3-e-farmer-s-market-mitterlana.html",
     "quando": "2027-01-02"
-   },
-   {
-    "d": "2026-12-13",
-    "id": "odh-DFA4931E",
-    "t": "Invito all'aperto canto - Cafè Plankensteiner (in lingua tedesca)",
-    "u": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/rid-DFA4931E4C4B44E99F986C13316A631F-e-einladung-zum-offenen-singen-cafe-plankensteiner.html",
-    "quando": "2026-12-22"
    }
   ],
   "ultima": {
@@ -3890,6 +3868,13 @@
  },
  "suedtirols-sueden.info": {
   "nuovi": [
+   {
+    "d": "2026-12-28",
+    "id": "odh-FC2A5052",
+    "t": "Fiaccolata ad Anterivo",
+    "u": "https://www.suedtirols-sueden.info/en/info/highlights/events/FC2A5052D4304A4F9069E1CE2081B413-torchlight-hike-in-altrei.html?date=2026-12-30",
+    "quando": "2026-12-30"
+   },
    {
     "d": "2026-12-24",
     "id": "odh-D44D955A",
@@ -4151,16 +4136,27 @@
    }
   ],
   "ultima": {
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "pagine": 35,
-   "trovate": 57,
-   "conCodice": 57,
+   "trovate": 63,
+   "conCodice": 63,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
    "errori": 3
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 1,
+    "pagine": 35,
+    "trovate": 63,
+    "conCodice": 63,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 3
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -4303,24 +4299,13 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 0
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 50,
-    "conCodice": 6,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
  "brixen.org": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "pagine": 35,
    "trovate": 3,
    "conCodice": 0,
@@ -4330,6 +4315,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -4472,24 +4468,13 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 0
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 3,
-    "conCodice": 0,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
  "ritten.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "pagine": 35,
    "trovate": 23,
    "conCodice": 0,
@@ -4499,6 +4484,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 35,
+    "trovate": 23,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -4641,24 +4637,13 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 0
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 23,
-    "conCodice": 0,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
  "christmasvalley.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "pagine": 33,
    "trovate": 69,
    "conCodice": 3,
@@ -4668,6 +4653,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 33,
+    "trovate": 69,
+    "conCodice": 3,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 1
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -4810,24 +4806,13 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 1
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 33,
-    "trovate": 66,
-    "conCodice": 3,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 1
    }
   ]
  },
  "odlesdolomites.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "pagine": 1,
    "trovate": 0,
    "conCodice": 0,
@@ -4837,6 +4822,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 1,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -4979,24 +4975,13 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 0
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 1,
-    "trovate": 0,
-    "conCodice": 0,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 0
    }
   ]
  },
  "kloster-neustift.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "pagine": 11,
    "trovate": 3,
    "conCodice": 0,
@@ -5006,6 +4991,17 @@
    "errori": 2
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 11,
+    "trovate": 3,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 2
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -5148,24 +5144,13 @@
     "incerti": 0,
     "bloccato": false,
     "errori": 1
-   },
-   {
-    "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 11,
-    "trovate": 3,
-    "conCodice": 0,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": false,
-    "errori": 2
    }
   ]
  },
  "hcpustertal.com": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-27",
+   "d": "2026-12-28",
    "pagine": 8,
    "trovate": 0,
    "conCodice": 0,
@@ -5175,6 +5160,17 @@
    "errori": 1
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 8,
+    "trovate": 0,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": true,
+    "errori": 1
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
@@ -5309,17 +5305,6 @@
    },
    {
     "d": "2026-12-14",
-    "collegatiOggi": 0,
-    "pagine": 8,
-    "trovate": 0,
-    "conCodice": 0,
-    "perTitolo": 0,
-    "incerti": 0,
-    "bloccato": true,
-    "errori": 1
-   },
-   {
-    "d": "2026-12-13",
     "collegatiOggi": 0,
     "pagine": 8,
     "trovate": 0,
@@ -7109,15 +7094,7 @@
   ]
  },
  "filmclub.it": {
-  "nuovi": [
-   {
-    "d": "2026-12-13",
-    "id": "odh-759CC63B",
-    "t": "Cinema: Il Re dei Re. La più grande storia mai raccontata",
-    "u": "https://www.filmclub.it/it/programma/film/il-re-dei-re-la-piu-grande-storia-mai-raccontata/d545789b-9b99-4353-b8d9-471af5b5fbcc",
-    "quando": "2026-12-19"
-   }
-  ],
+  "nuovi": [],
   "ultima": {
    "d": "2026-12-27",
    "pagine": 1,
@@ -11392,9 +11369,9 @@
  "trenatale.it": {
   "nuovi": [],
   "ultima": {
-   "d": "2026-12-27",
-   "pagine": 35,
-   "trovate": 23,
+   "d": "2026-12-28",
+   "pagine": 19,
+   "trovate": 9,
    "conCodice": 0,
    "perTitolo": 0,
    "incerti": 0,
@@ -11402,6 +11379,17 @@
    "errori": 0
   },
   "storico": [
+   {
+    "d": "2026-12-28",
+    "collegatiOggi": 0,
+    "pagine": 19,
+    "trovate": 9,
+    "conCodice": 0,
+    "perTitolo": 0,
+    "incerti": 0,
+    "bloccato": false,
+    "errori": 0
+   },
    {
     "d": "2026-12-27",
     "collegatiOggi": 0,
