@@ -4907,7 +4907,7 @@
   "ok": true
  },
  "https://www.fassa.com/it/eventi/l-aquila-regina-dei-cieli": {
-  "f": "2026-12-14",
+  "f": "2026-12-29",
   "alt": {},
   "ok": false
  },
@@ -7057,6 +7057,20 @@
    "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/5E40550D02BC453F89B28F4F7381637F-festa-di-capodanno-a-racines.html",
    "de": "https://www.vipiteno.com/de/events/alle-veranstaltungen/veranstaltungskalender.html",
    "en": "https://www.vipiteno.com/en/events/all-events/event-calendar.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/viva-viva-la-befana-in-marmolada": {
+  "f": "2026-12-29",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-6B6605B9A53F4A088A9ED7DE111D3248-e-cross-country-skiing-course.html": {
+  "f": "2026-12-29",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-6B6605B9A53F4A088A9ED7DE111D3248-e-cross-country-skiing-course.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-6B6605B9A53F4A088A9ED7DE111D3248-e-cross-country-skiing-course.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-6B6605B9A53F4A088A9ED7DE111D3248-e-cross-country-skiing-course.html"
   },
   "ok": true
  }

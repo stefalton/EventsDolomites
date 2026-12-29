@@ -1,7 +1,7 @@
 {
  "fassa.com": {
   "https://www.fassa.com/it/eventi/hockey-su-ghiaccio-fassa-falcons-vs-hc-valpellice-bulldogs": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
     "2027-01-02"
    ],
@@ -16,7 +16,7 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/carnevale-ladino": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
     "2027-01-17"
    ],
@@ -31,16 +31,14 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/mercatini-di-natale-a-campitello": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
-    "2026-12-21",
-    "2026-12-24",
-    "2026-12-28",
+    "2026-12-29",
     "2026-12-31",
     "2027-01-04"
    ],
    "times": {
-    "2026-12-21": "15:00"
+    "2026-12-29": "15:00"
    },
    "name": {
     "it": "Mercatini di Natale a Campitello",
@@ -50,7 +48,7 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/capodanno-in-piazza-a-campitello": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
     "2026-12-31"
    ],
@@ -65,12 +63,12 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/presepi-sulle-fontane": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
-    "2026-12-26"
+    "2027-01-02"
    ],
    "times": {
-    "2026-12-26": "08:00"
+    "2027-01-02": "08:00"
    },
    "name": {
     "it": "Presepi sulle fontane",
@@ -80,7 +78,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/moena-vintage-ski-revival": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
     "2027-03-19",
     "2027-03-21"
@@ -121,7 +119,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/marcialonga-di-fiemme-e-fassa": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
     "2027-01-29",
     "2027-01-30",
@@ -138,7 +136,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/scufoneda": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
     "2027-03-10",
     "2027-03-14"
@@ -154,7 +152,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/skilv-cup-val-di-fassa": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
     "2027-01-11"
    ],
@@ -169,7 +167,7 @@
    "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/sellaronda-skimarathon": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
     "2027-03-19"
    ],
@@ -184,21 +182,15 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/mercatini-di-natale-a-vigo": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
     "2026-12-29",
     "2026-12-30",
+    "2027-01-02",
     "2027-01-04"
    ],
    "times": {
-    "2026-12-21": "15:30"
+    "2026-12-29": "15:30"
    },
    "name": {
     "it": "Mercatini di Natale a Vigo",
@@ -208,12 +200,12 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/la-via-dei-presepi": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
-    "2026-12-25"
+    "2027-01-01"
    ],
    "times": {
-    "2026-12-25": "16:00"
+    "2027-01-01": "16:00"
    },
    "name": {
     "it": "La via dei presepi",
@@ -223,7 +215,7 @@
    "luogo": "Soraga di Fassa"
   },
   "https://www.fassa.com/it/eventi/arriva-la-befana": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
     "2027-01-05"
    ],
@@ -238,7 +230,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/grande-festa-di-capodanno-a-moena": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
     "2026-12-31"
    ],
@@ -252,23 +244,8 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/concerto-di-natale-dell-ensemble-canticum-novum": {
-   "f": "2026-12-21",
-   "d": [
-    "2026-12-28"
-   ],
-   "times": {
-    "2026-12-28": "21:00"
-   },
-   "name": {
-    "it": "Concerto di Natale dell'Ensemble Canticum Novum",
-    "de": "Weihnachtskonzert des Ensemble Canticum Novum",
-    "en": "Christmas concert by the Ensemble Canticum Novum"
-   },
-   "luogo": "Moena"
-  },
   "https://www.fassa.com/it/eventi/presepe-vivente-itinerante": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
     "2026-12-29"
    ],
@@ -283,7 +260,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/vich-freestyle-show": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
     "2027-01-04"
    ],
@@ -298,7 +275,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/i-canti-della-stella": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
     "2027-01-04"
    ],
@@ -309,21 +286,6 @@
     "it": "I canti della stella",
     "de": "Die Heiligen Drei Könige",
     "en": "The Three Kings"
-   },
-   "luogo": "Campitello di Fassa"
-  },
-  "https://www.fassa.com/it/eventi/nenie-bucoliche-1": {
-   "f": "2026-12-21",
-   "d": [
-    "2026-12-28"
-   ],
-   "times": {
-    "2026-12-28": "17:00"
-   },
-   "name": {
-    "it": "Nenie bucoliche",
-    "de": "Hirtengesänge",
-    "en": "Shepherd's songs"
    },
    "luogo": "Campitello di Fassa"
   },
@@ -461,36 +423,6 @@
    },
    "luogo": "Canazei (Alba - Penia)"
   },
-  "https://www.fassa.com/it/eventi/seguendo-la-stella": {
-   "f": "2026-12-22",
-   "d": [
-    "2026-12-28"
-   ],
-   "times": {
-    "2026-12-28": "21:00"
-   },
-   "name": {
-    "it": "Seguendo la stella",
-    "de": "Dem Kometenstern folgend",
-    "en": "Following the comet"
-   },
-   "luogo": "Soraga di Fassa"
-  },
-  "https://www.fassa.com/it/eventi/musica-natalizia-in-compagnia-della-gnuco-alpen-sgnapa-band": {
-   "f": "2026-12-22",
-   "d": [
-    "2026-12-28"
-   ],
-   "times": {
-    "2026-12-28": "16:30"
-   },
-   "name": {
-    "it": "Musica natalizia in compagnia della Gnuco Alpen Sgnapa Band",
-    "de": "Weihnachtsmusik in Begleitung der Gnuco Alpen Sgnapa Band",
-    "en": "Christmas music in the company of the Gnuco Alpen Sgnapa Band"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/rusty-bucks-in-concerto": {
    "f": "2026-12-22",
    "d": [
@@ -579,51 +511,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/the-cart-of-dreams": {
-   "f": "2026-12-22",
-   "d": [
-    "2026-12-28"
-   ],
-   "times": {
-    "2026-12-28": "17:00"
-   },
-   "name": {
-    "it": "The Cart of Dreams",
-    "de": "The Cart of Dreams",
-    "en": "The Cart of Dreams"
-   },
-   "luogo": "Moena"
-  },
-  "https://www.fassa.com/it/eventi/sulle-ali-della-meraviglia-1": {
-   "f": "2026-12-22",
-   "d": [
-    "2026-12-29"
-   ],
-   "times": {
-    "2026-12-29": "17:00"
-   },
-   "name": {
-    "it": "Sulle ali della meraviglia",
-    "de": "Auf den Flügeln des Staunens",
-    "en": "On the Wings of Wonder"
-   },
-   "luogo": "Campitello di Fassa"
-  },
-  "https://www.fassa.com/it/eventi/musica-in-movimento-con-banda-storta-1": {
-   "f": "2026-12-24",
-   "d": [
-    "2027-01-02"
-   ],
-   "times": {
-    "2027-01-02": "17:00"
-   },
-   "name": {
-    "it": "Musica in movimento con Banda Storta",
-    "de": "Musik in Bewegung mit der Banda Storta",
-    "en": "Music on the move with Banda Storta"
-   },
-   "luogo": "Campitello di Fassa"
-  },
   "https://www.fassa.com/it/eventi/gospel-voices-family": {
    "f": "2026-12-24",
    "d": [
@@ -699,21 +586,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/quattroquarti-1": {
-   "f": "2026-12-24",
-   "d": [
-    "2027-01-05"
-   ],
-   "times": {
-    "2027-01-05": "17:30"
-   },
-   "name": {
-    "it": "Quattroquarti",
-    "de": "Quattroquarti",
-    "en": "Quattroquarti"
-   },
-   "luogo": "Canazei (Alba - Penia)"
-  },
   "https://www.fassa.com/it/eventi/la-volata-velvet-sunrise": {
    "f": "2026-12-28",
    "d": [
@@ -731,7 +603,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/in-attesa-dell-epifania": {
-   "f": "2026-12-21",
+   "f": "2026-12-29",
    "d": [
     "2027-01-04"
    ],
@@ -787,6 +659,66 @@
     "it": "Andar per Presepi",
     "de": "Auf dem Krippenweg",
     "en": "Around the Nativity Scenes"
+   },
+   "luogo": "Canazei (Alba - Penia)"
+  },
+  "https://www.fassa.com/it/eventi/capodanno-sotto-le-stelle": {
+   "f": "2026-12-29",
+   "d": [
+    "2026-12-31"
+   ],
+   "times": {
+    "2026-12-31": "23:00"
+   },
+   "name": {
+    "it": "Capodanno sotto le stelle",
+    "de": "Silvester unter den Sternen",
+    "en": "New Year under the stars"
+   },
+   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
+  },
+  "https://www.fassa.com/it/eventi/sulle-ali-della-meraviglia": {
+   "f": "2026-12-29",
+   "d": [
+    "2026-12-29"
+   ],
+   "times": {
+    "2026-12-29": "17:00"
+   },
+   "name": {
+    "it": "Sulle ali della meraviglia",
+    "de": "Auf den Flügeln des Staunens",
+    "en": "On the Wings of Wonder"
+   },
+   "luogo": "Campitello di Fassa"
+  },
+  "https://www.fassa.com/it/eventi/musica-in-movimento-con-banda-storta": {
+   "f": "2026-12-29",
+   "d": [
+    "2027-01-02"
+   ],
+   "times": {
+    "2027-01-02": "17:00"
+   },
+   "name": {
+    "it": "Musica in movimento con Banda Storta",
+    "de": "Musik in Bewegung mit der Banda Storta",
+    "en": "Music on the move with Banda Storta"
+   },
+   "luogo": "Campitello di Fassa"
+  },
+  "https://www.fassa.com/it/eventi/quattroquarti": {
+   "f": "2026-12-29",
+   "d": [
+    "2027-01-05"
+   ],
+   "times": {
+    "2027-01-05": "17:30"
+   },
+   "name": {
+    "it": "Quattroquarti",
+    "de": "Quattroquarti",
+    "en": "Quattroquarti"
    },
    "luogo": "Canazei (Alba - Penia)"
   }

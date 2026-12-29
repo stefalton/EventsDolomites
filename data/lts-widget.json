@@ -1575,7 +1575,7 @@
   "links": []
  },
  "HOME:https://www.kulturinstitut.org/": {
-  "f": "2026-12-21",
+  "f": "2026-12-29",
   "links": [
    "https://www.kulturinstitut.org/de/alle-veranstaltungen/",
    "https://www.kulturinstitut.org/de/jukibuz/veranstaltungen/",
@@ -1583,7 +1583,7 @@
   ]
  },
  "https://www.kulturinstitut.org/de/alle-veranstaltungen/": {
-  "f": "2026-12-21",
+  "f": "2026-12-29",
   "w": false,
   "alt": {
    "de": "https://www.kulturinstitut.org/de/alle-veranstaltungen/"
@@ -1599,7 +1599,7 @@
   "links": []
  },
  "https://www.kulturinstitut.org/de/jukibuz/veranstaltungen/": {
-  "f": "2026-12-21",
+  "f": "2026-12-29",
   "w": false,
   "alt": {
    "de": "https://www.kulturinstitut.org/de/jukibuz/veranstaltungen/"
@@ -1607,7 +1607,7 @@
   "url": "https://www.kulturinstitut.org/de/jukibuz/veranstaltungen/"
  },
  "https://www.kulturinstitut.org/de/sprachstelle/veranstaltungen/": {
-  "f": "2026-12-21",
+  "f": "2026-12-29",
   "w": false,
   "alt": {
    "de": "https://www.kulturinstitut.org/de/sprachstelle/veranstaltungen/"
@@ -2490,10 +2490,11 @@
   ]
  },
  "HOME:https://weinakademie.it/": {
-  "f": "2026-12-06",
+  "f": "2026-12-29",
   "links": [
    "https://weinakademie.it/",
-   "https://weinakademie.it/wp-content/uploads/2025/12/swa_programmfolder_2026_fin-screen.pdf"
+   "https://weinakademie.it/wp-content/uploads/2026/12/swa_programmfolder_2027_fin_screen.pdf",
+   "https://weinakademie.it/wp-content/uploads/2026/12/swa_programm_2027_fin_screen.pdf"
   ]
  },
  "HOME:https://www.rittnerhorn.com/": {
@@ -2525,7 +2526,7 @@
   "url": "https://www.ritten.com/de/3600-veranstaltungen"
  },
  "https://weinakademie.it/": {
-  "f": "2026-12-06",
+  "f": "2026-12-29",
   "w": true,
   "alt": {},
   "url": "https://weinakademie.it/"
@@ -3252,13 +3253,13 @@
   "url": "https://www.nationalpark-stelvio.it/de/erleben/erlebnisse-fuer-schulen/schulprogramm-culturamartell.html"
  },
  "HOME:https://www.salzgrottebrixen.net/": {
-  "f": "2026-12-15",
+  "f": "2026-12-29",
   "links": [
    "https://www.salzgrottebrixen.net/eventi.html"
   ]
  },
  "https://www.salzgrottebrixen.net/eventi.html": {
-  "f": "2026-12-15",
+  "f": "2026-12-29",
   "w": false,
   "alt": {},
   "url": "https://www.salzgrottebrixen.net/eventi.html"
@@ -3478,17 +3479,17 @@
   "url": "https://www.alpinschule-dreizinnen.com/2024/04/04/neu-wochenprogramme-2024-25/"
  },
  "HOME:https://goldknopf.com/": {
-  "f": "2026-12-21",
+  "f": "2026-12-29",
   "links": []
  },
  "HOME:https://www.teatro-bolzano.it/": {
-  "f": "2026-12-21",
+  "f": "2026-12-29",
   "links": [
    "https://www.teatro-bolzano.it/calendario"
   ]
  },
  "https://www.teatro-bolzano.it/calendario": {
-  "f": "2026-12-21",
+  "f": "2026-12-29",
   "w": false,
   "alt": {},
   "url": "https://www.teatro-bolzano.it/calendario"
@@ -3917,7 +3918,7 @@
   "url": "https://www.snow-festival.com/programm"
  },
  "HOME:https://www.muestair.ch/": {
-  "f": "2026-12-21",
+  "f": "2026-12-29",
   "links": [
    "https://www.muestair.ch/agenda/veranstaltungen",
    "https://www.muestair.ch/agenda/kalender",
@@ -3925,7 +3926,7 @@
   ]
  },
  "HOME:https://muestair.ch/": {
-  "f": "2026-12-21",
+  "f": "2026-12-29",
   "links": [
    "https://www.muestair.ch/agenda/veranstaltungen",
    "https://www.muestair.ch/agenda/kalender",
@@ -3933,7 +3934,7 @@
   ]
  },
  "https://www.muestair.ch/agenda/veranstaltungen": {
-  "f": "2026-12-21",
+  "f": "2026-12-29",
   "w": false,
   "alt": {
    "de": "https://www.muestair.ch/agenda/veranstaltungen",
@@ -3943,7 +3944,7 @@
   "url": "https://www.muestair.ch/agenda/veranstaltungen"
  },
  "https://www.muestair.ch/agenda/kalender": {
-  "f": "2026-12-21",
+  "f": "2026-12-29",
   "w": false,
   "alt": {
    "de": "https://www.muestair.ch/agenda/kalender",
@@ -3953,7 +3954,7 @@
   "url": "https://www.muestair.ch/agenda/kalender"
  },
  "https://www.muestair.ch/agenda/kalender/": {
-  "f": "2026-12-21",
+  "f": "2026-12-29",
   "w": false,
   "alt": {
    "de": "https://www.muestair.ch/agenda/kalender",
@@ -3979,7 +3980,7 @@
   "url": "https://www.apsmontipallidi.it/manifestazioni/le-cinquanta-primavere-del-coro-monti-pallidi/"
  },
  "HOME:https://www.gatscher.it/": {
-  "f": "2026-12-21",
+  "f": "2026-12-29",
   "links": []
  },
  "HOME:https://www.jaeger-ski-wm.com/": {
@@ -4328,5 +4329,40 @@
    "it": "https://www.fierabolzano.it/it/klimahouse"
   },
   "url": "https://www.fierabolzano.it/de/klimahouse"
+ },
+ "https://weinakademie.it/wp-content/uploads/2026/12/swa_programmfolder_2027_fin_screen.pdf": {
+  "f": "2026-12-29",
+  "w": false,
+  "alt": {},
+  "url": "https://weinakademie.it/wp-content/uploads/2026/12/swa_programmfolder_2027_fin_screen.pdf"
+ },
+ "https://weinakademie.it/wp-content/uploads/2026/12/swa_programm_2027_fin_screen.pdf": {
+  "f": "2026-12-29",
+  "w": false,
+  "alt": {},
+  "url": "https://weinakademie.it/wp-content/uploads/2026/12/swa_programm_2027_fin_screen.pdf"
+ },
+ "HOME:https://www.sowikunstgymbruneck.it/": {
+  "f": "2026-12-29",
+  "links": [
+   "https://www.sowikunstgymbruneck.it/v/veranstaltungen/",
+   "https://www.sowikunstgymbruneck.it/projekte/veranstaltungsprogramm/"
+  ]
+ },
+ "https://www.sowikunstgymbruneck.it/v/veranstaltungen/": {
+  "f": "2026-12-29",
+  "w": false,
+  "alt": {
+   "de": "https://www.sowikunstgymbruneck.it/v/veranstaltungen/?lang=de"
+  },
+  "url": "https://www.sowikunstgymbruneck.it/v/veranstaltungen/"
+ },
+ "https://www.sowikunstgymbruneck.it/projekte/veranstaltungsprogramm/": {
+  "f": "2026-12-29",
+  "w": false,
+  "alt": {
+   "de": "https://www.sowikunstgymbruneck.it/projekte/veranstaltungsprogramm/?lang=de"
+  },
+  "url": "https://www.sowikunstgymbruneck.it/projekte/veranstaltungsprogramm/"
  }
 }
