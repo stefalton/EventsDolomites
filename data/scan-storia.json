@@ -200,25 +200,25 @@
   ],
   "ultima": {
    "d": "2026-12-29",
-   "pagine": 23,
+   "pagine": 26,
    "trovate": 230,
    "conCodice": 215,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 4
+   "errori": 6
   },
   "storico": [
    {
     "d": "2026-12-29",
     "collegatiOggi": 6,
-    "pagine": 23,
+    "pagine": 26,
     "trovate": 230,
     "conCodice": 215,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 4
+    "errori": 6
    },
    {
     "d": "2026-12-28",
@@ -998,25 +998,25 @@
   ],
   "ultima": {
    "d": "2026-12-29",
-   "pagine": 4,
-   "trovate": 18,
-   "conCodice": 11,
+   "pagine": 35,
+   "trovate": 262,
+   "conCodice": 237,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 2
+   "errori": 0
   },
   "storico": [
    {
     "d": "2026-12-29",
     "collegatiOggi": 0,
-    "pagine": 4,
-    "trovate": 18,
-    "conCodice": 11,
+    "pagine": 35,
+    "trovate": 262,
+    "conCodice": 237,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 2
+    "errori": 0
    },
    {
     "d": "2026-12-28",
@@ -1182,9 +1182,9 @@
   ],
   "ultima": {
    "d": "2026-12-29",
-   "pagine": 35,
-   "trovate": 156,
-   "conCodice": 156,
+   "pagine": 26,
+   "trovate": 126,
+   "conCodice": 126,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1194,9 +1194,9 @@
    {
     "d": "2026-12-29",
     "collegatiOggi": 0,
-    "pagine": 35,
-    "trovate": 156,
-    "conCodice": 156,
+    "pagine": 26,
+    "trovate": 126,
+    "conCodice": 126,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1351,7 +1351,7 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-29",
-   "pagine": 29,
+   "pagine": 27,
    "trovate": 13,
    "conCodice": 0,
    "perTitolo": 0,
@@ -1363,7 +1363,7 @@
    {
     "d": "2026-12-29",
     "collegatiOggi": 0,
-    "pagine": 29,
+    "pagine": 27,
     "trovate": 13,
     "conCodice": 0,
     "perTitolo": 0,
@@ -1689,6 +1689,13 @@
   "nuovi": [
    {
     "d": "2026-12-29",
+    "id": "odh-DB8532F7",
+    "t": "Natale dei pastori a S. Martino/Val Casies con presepe vivente",
+    "u": "https://www.gsieser-tal.com/it/eventi/DB8532F73FDD4B099C8771D8436637A8-natale-dei-pastori-a-s-martino-val-casies-con-presepe-vivente.html?date=2026-12-24",
+    "quando": "2027-01-03"
+   },
+   {
+    "d": "2026-12-29",
     "id": "odh-665C26E3",
     "t": "Sci notturno allo skilift \"Berglift Gsies\" in Val Casies",
     "u": "https://www.gsieser-tal.com/it/eventi/665C26E3EF7B4C8C9AD5DAA8E252D0E3-sci-notturno-allo-skilift-berglift-gsies-in-val-casies.html?date=2026-12-29",
@@ -1726,8 +1733,8 @@
   "ultima": {
    "d": "2026-12-29",
    "pagine": 35,
-   "trovate": 233,
-   "conCodice": 232,
+   "trovate": 234,
+   "conCodice": 233,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1736,10 +1743,10 @@
   "storico": [
    {
     "d": "2026-12-29",
-    "collegatiOggi": 1,
+    "collegatiOggi": 2,
     "pagine": 35,
-    "trovate": 233,
-    "conCodice": 232,
+    "trovate": 234,
+    "conCodice": 233,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -1946,9 +1953,9 @@
   ],
   "ultima": {
    "d": "2026-12-29",
-   "pagine": 13,
-   "trovate": 48,
-   "conCodice": 24,
+   "pagine": 14,
+   "trovate": 49,
+   "conCodice": 26,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -1958,9 +1965,9 @@
    {
     "d": "2026-12-29",
     "collegatiOggi": 0,
-    "pagine": 13,
-    "trovate": 48,
-    "conCodice": 24,
+    "pagine": 14,
+    "trovate": 49,
+    "conCodice": 26,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -2193,9 +2200,9 @@
   ],
   "ultima": {
    "d": "2026-12-29",
-   "pagine": 16,
-   "trovate": 34,
-   "conCodice": 23,
+   "pagine": 17,
+   "trovate": 31,
+   "conCodice": 20,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -2205,9 +2212,9 @@
    {
     "d": "2026-12-29",
     "collegatiOggi": 0,
-    "pagine": 16,
-    "trovate": 34,
-    "conCodice": 23,
+    "pagine": 17,
+    "trovate": 31,
+    "conCodice": 20,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -2617,25 +2624,25 @@
   ],
   "ultima": {
    "d": "2026-12-29",
-   "pagine": 24,
+   "pagine": 22,
    "trovate": 3,
    "conCodice": 3,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
-   "errori": 2
+   "errori": 1
   },
   "storico": [
    {
     "d": "2026-12-29",
     "collegatiOggi": 0,
-    "pagine": 24,
+    "pagine": 22,
     "trovate": 3,
     "conCodice": 3,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
-    "errori": 2
+    "errori": 1
    },
    {
     "d": "2026-12-28",
@@ -2955,9 +2962,9 @@
   "nuovi": [],
   "ultima": {
    "d": "2026-12-29",
-   "pagine": 12,
-   "trovate": 10,
-   "conCodice": 10,
+   "pagine": 5,
+   "trovate": 7,
+   "conCodice": 7,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -2967,9 +2974,9 @@
    {
     "d": "2026-12-29",
     "collegatiOggi": 0,
-    "pagine": 12,
-    "trovate": 10,
-    "conCodice": 10,
+    "pagine": 5,
+    "trovate": 7,
+    "conCodice": 7,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -3546,8 +3553,8 @@
   "ultima": {
    "d": "2026-12-29",
    "pagine": 28,
-   "trovate": 119,
-   "conCodice": 119,
+   "trovate": 123,
+   "conCodice": 123,
    "perTitolo": 0,
    "incerti": 0,
    "bloccato": false,
@@ -3558,8 +3565,8 @@
     "d": "2026-12-29",
     "collegatiOggi": 2,
     "pagine": 28,
-    "trovate": 119,
-    "conCodice": 119,
+    "trovate": 123,
+    "conCodice": 123,
     "perTitolo": 0,
     "incerti": 0,
     "bloccato": false,
@@ -5690,7 +5697,15 @@
   ]
  },
  "jukas.net": {
-  "nuovi": [],
+  "nuovi": [
+   {
+    "d": "2026-12-29",
+    "id": "odh-7412FAC6",
+    "t": "Punto di scrittura",
+    "u": "https://www.jukas.net/veranstaltungen/detail/schreibtreff-1839/?back=16",
+    "quando": "2027-01-18"
+   }
+  ],
   "ultima": {
    "d": "2026-12-29",
    "pagine": 32,

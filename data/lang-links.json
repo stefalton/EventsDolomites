@@ -2698,7 +2698,7 @@
   "ok": true
  },
  "https://www.jukas.net/veranstaltungen/detail/schreibtreff-1839/?back=16": {
-  "f": "2026-12-06",
+  "f": "2026-12-29",
   "alt": {},
   "ok": false
  },
@@ -7176,5 +7176,10 @@
    "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-685A8FCC2B0145308FAB3A79E3D165F3-slow-flow-yoga.html?date=2026-12-29"
   },
   "ok": true
+ },
+ "https://www.jukas.net/veranstaltungen/detail/mobbing-und-cybermobbing-1812/": {
+  "f": "2026-12-29",
+  "alt": {},
+  "ok": false
  }
 }

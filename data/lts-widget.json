@@ -4368,5 +4368,19 @@
  "HOME:https://www.muehlenerhof.com/": {
   "f": "2026-12-29",
   "links": []
+ },
+ "https://www.ski-marathon.com/it/programma/": {
+  "f": "2026-12-29",
+  "w": false,
+  "alt": {}
+ },
+ "https://www.ski-marathon.com/en/programme/": {
+  "f": "2026-12-29",
+  "w": false,
+  "alt": {}
+ },
+ "HOME:https://www.juze.it/": {
+  "f": "2026-12-29",
+  "links": []
  }
 }
