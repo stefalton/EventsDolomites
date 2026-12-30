@@ -656,6 +656,21 @@
     "en": "Quattroquarti"
    },
    "luogo": "Canazei (Alba - Penia)"
+  },
+  "https://www.fassa.com/it/eventi/fiaccolata-freestyle-show": {
+   "f": "2026-12-30",
+   "d": [
+    "2027-01-03"
+   ],
+   "times": {
+    "2027-01-03": "17:30"
+   },
+   "name": {
+    "it": "Fiaccolata & Freestyle Show",
+    "de": "Fackelumzug & Freestyle Show",
+    "en": "Torchlight Parade & Freestyle Show"
+   },
+   "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   }
  }
 }

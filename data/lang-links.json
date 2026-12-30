@@ -7304,5 +7304,82 @@
    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1AD14C3EAB3347C4AE92C1FFC47D68B5-e-live-musik-the-clocks.html"
   },
   "ok": true
+ },
+ "https://www.jukas.net/veranstaltungen/detail/collage-upcycling-leicht-gemacht-1739/?back=16": {
+  "f": "2026-12-30",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.cusanus.bz.it/bildungsprogramm/gesundheit/geburtsvorbereitung-kompakt-1001342/": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.cusanus.bz.it/bildungsprogramm/gesundheit/geburtsvorbereitung-kompakt-1001342/",
+   "it": "https://www.cusanus.bz.it/it/formazione/gesundheit/geburtsvorbereitung-kompakt-1001342/",
+   "en": "https://www.cusanus.bz.it/en/kurs/gesundheit/geburtsvorbereitung-kompakt-1001342/"
+  },
+  "ok": true
+ },
+ "https://www.hofburg.it/event-details/finissage-der-sonderausstellung-zwischenraume-fuhrung-mit-dem-kunstler-hermann-josef-runggaldier": {
+  "f": "2026-12-30",
+  "alt": {
+   "en": "https://www.hofburg.it/event-details/finissage-der-sonderausstellung-zwischenraume-fuhrung-mit-dem-kunstler-hermann-josef-runggaldier?lang=en",
+   "it": "https://www.hofburg.it/event-details/finissage-der-sonderausstellung-zwischenraume-fuhrung-mit-dem-kunstler-hermann-josef-runggaldier?lang=it",
+   "de": "https://www.hofburg.it/event-details/finissage-der-sonderausstellung-zwischenraume-fuhrung-mit-dem-kunstler-hermann-josef-runggaldier"
+  },
+  "ok": true
+ },
+ "https://www.sterzing.com/de/events/alle-veranstaltungen/veranstaltungskalender/AB2842CBEFA3479C8949B4984179B1CD-sportrodel-europameisterschaft-im-jaufental.html": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.sterzing.com/de/events/alle-veranstaltungen/veranstaltungskalender/AB2842CBEFA3479C8949B4984179B1CD-sportrodel-europameisterschaft-im-jaufental.html",
+   "en": "https://www.sterzing.com/en/events/all-events/event-calendar/AB2842CBEFA3479C8949B4984179B1CD-european-sport-luge-championships-in-jaufental-valley.html"
+  },
+  "ok": true
+ },
+ "https://www.jukas.net/veranstaltungen/detail/hereinspaziert-1775/?back=16": {
+  "f": "2026-12-30",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.cusanus.bz.it/bildungsprogramm/beruf/haltung-wirkt-1002085/": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.cusanus.bz.it/bildungsprogramm/beruf/haltung-wirkt-1002085/",
+   "it": "https://www.cusanus.bz.it/it/formazione/beruf/haltung-wirkt-1002085/",
+   "en": "https://www.cusanus.bz.it/en/kurs/beruf/haltung-wirkt-1002085/"
+  },
+  "ok": true
+ },
+ "https://www.cusanus.bz.it/bildungsprogramm/mehr-ruhe-mehr-kraft-koerperorientierte-stressregulation-fuer-frauen-1001860/": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.cusanus.bz.it/bildungsprogramm/mehr-ruhe-mehr-kraft-koerperorientierte-stressregulation-fuer-frauen-1001860/",
+   "it": "https://www.cusanus.bz.it/it/formazione/mehr-ruhe-mehr-kraft-koerperorientierte-stressregulation-fuer-frauen-1001860/",
+   "en": "https://www.cusanus.bz.it/en/kurs/mehr-ruhe-mehr-kraft-koerperorientierte-stressregulation-fuer-frauen-1001860/"
+  },
+  "ok": true
+ },
+ "https://www.jukas.net/veranstaltungen/detail/mit-nadel-faden-schere-auf-zum-flicktreff-1868/?back=16": {
+  "f": "2026-12-30",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.cusanus.bz.it/bildungsprogramm/moderne-orientalische-taenze-1001882/": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.cusanus.bz.it/bildungsprogramm/moderne-orientalische-taenze-1001882/",
+   "it": "https://www.cusanus.bz.it/it/formazione/moderne-orientalische-taenze-1001882/",
+   "en": "https://www.cusanus.bz.it/en/kurs/moderne-orientalische-taenze-1001882/"
+  },
+  "ok": true
+ },
+ "https://www.cusanus.bz.it/bildungsprogramm/beruf/selbstfuehrung-und-konfliktmanagement-im-arbeitsalltag-1001942/": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.cusanus.bz.it/bildungsprogramm/beruf/selbstfuehrung-und-konfliktmanagement-im-arbeitsalltag-1001942/",
+   "it": "https://www.cusanus.bz.it/it/formazione/beruf/selbstfuehrung-und-konfliktmanagement-im-arbeitsalltag-1001942/",
+   "en": "https://www.cusanus.bz.it/en/kurs/beruf/selbstfuehrung-und-konfliktmanagement-im-arbeitsalltag-1001942/"
+  },
+  "ok": true
  }
 }
