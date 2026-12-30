@@ -671,6 +671,21 @@
     "en": "Torchlight Parade & Freestyle Show"
    },
    "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
+  },
+  "https://www.fassa.com/it/eventi/snow-splash-carezza": {
+   "f": "2026-12-30",
+   "d": [
+    "2027-03-07"
+   ],
+   "times": {
+    "2027-03-07": "11:00"
+   },
+   "name": {
+    "it": "Snow Splash Carezza",
+    "de": "Snow Splash Carezza",
+    "en": "Snow Splash Carezza"
+   },
+   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   }
  }
 }

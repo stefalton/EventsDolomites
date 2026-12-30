@@ -923,5 +923,11 @@
   "lat": 45.940719,
   "lon": 11.270519,
   "a": "Fraz. Gionghi, 67 - 38046 Lavarone (TN)"
+ },
+ "https://www.comune.cles.tn.it/api/openapi/vivere-il-comune/luoghi/6ab87417cecc65e9b6e16787243e342a#Sala-polifunzionale-Cassa-Rurale": {
+  "n": "Sala polifunzionale Cassa Rurale",
+  "lat": 46.367076,
+  "lon": 11.035847,
+  "a": "Cassa Rurale Val di Non,  Via Guglielmo Marconi 38023 Cles"
  }
 }

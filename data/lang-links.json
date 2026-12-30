@@ -7381,5 +7381,43 @@
    "en": "https://www.cusanus.bz.it/en/kurs/beruf/selbstfuehrung-und-konfliktmanagement-im-arbeitsalltag-1001942/"
   },
   "ok": true
+ },
+ "https://www.dreizinnen.com/de/skifahren/wochenprogramm-events/events/you-me": {
+  "f": "2026-12-30",
+  "alt": {
+   "en": "https://www.dreizinnen.com/en/skiing/weekly-programm-events/events/you-me",
+   "de": "https://www.dreizinnen.com/de/skifahren/wochenprogramm-events/events/you-me",
+   "it": "https://www.dreizinnen.com/it/sci-alpino/programm-settimanale-eventi/events/you-me"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/hollywood-in-concerto": {
+  "f": "2026-12-30",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-E16824E5A1824B19AF762087D1A2DFF6-concerto-di-musica-alpina-tradizionale.html?date=2027-01-06": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.ahrntal.com/de/urlaub-im-ahrntal/veranstaltungen/rid-E16824E5A1824B19AF762087D1A2DFF6-concerto-di-musica-alpina-tradizionale.html?date=2027-01-06",
+   "it": "https://www.ahrntal.com/it/vacanza-in-valle-aurina/manifestazioni/rid-E16824E5A1824B19AF762087D1A2DFF6-concerto-di-musica-alpina-tradizionale.html?date=2027-01-06",
+   "en": "https://www.ahrntal.com/en/holidays-in-valle-aurina/events/rid-E16824E5A1824B19AF762087D1A2DFF6-concerto-di-musica-alpina-tradizionale.html?date=2027-01-06"
+  },
+  "ok": true
+ },
+ "https://www.venosta.net/it/prato-allo-stelvio/informazioni-servizi/attualita/tutti-gli-eventi.html#ltseventsdetail=7805CC3707BB48DBB0BC3110B85DA022": {
+  "f": "2026-12-30",
+  "alt": {
+   "it": "https://www.venosta.net/it/prato-allo-stelvio/informazioni-servizi/attualita/tutti-gli-eventi.html"
+  },
+  "ok": false
+ },
+ "https://www.camcom.bz.it/it/servizi/museo-mercantile/mostra-temporanea": {
+  "f": "2026-12-30",
+  "alt": {
+   "it": "https://www.camcom.bz.it/it/servizi/museo-mercantile/mostra-temporanea",
+   "de": "https://www.camcom.bz.it/de/dienstleistungen/merkantilmuseum/sonderausstellung"
+  },
+  "ok": true
  }
 }
