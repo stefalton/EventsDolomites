@@ -238,21 +238,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/presepe-vivente-itinerante": {
-   "f": "2026-12-29",
-   "d": [
-    "2026-12-29"
-   ],
-   "times": {
-    "2026-12-29": "21:00"
-   },
-   "name": {
-    "it": "Presepe vivente itinerante",
-    "de": "Wandernde lebende Krippe",
-    "en": "Travelling Live Nativity Scene"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/vich-freestyle-show": {
    "f": "2026-12-29",
    "d": [
@@ -284,12 +269,12 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/visita-guidata-al-museo-ladino-di-fassa": {
-   "f": "2026-12-22",
+   "f": "2026-12-30",
    "d": [
-    "2026-12-23"
+    "2026-12-30"
    ],
    "times": {
-    "2026-12-23": "10:30"
+    "2026-12-30": "10:30"
    },
    "name": {
     "it": "Visita guidata al Museo Ladino di Fassa",
@@ -299,12 +284,12 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/giramuseo": {
-   "f": "2026-12-22",
+   "f": "2026-12-30",
    "d": [
-    "2026-12-22"
+    "2026-12-30"
    ],
    "times": {
-    "2026-12-22": "16:00"
+    "2026-12-30": "16:00"
    },
    "name": {
     "it": "Giramuseo",
@@ -314,7 +299,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/concerto-di-capodanno": {
-   "f": "2026-12-22",
+   "f": "2026-12-30",
    "d": [
     "2027-01-02"
    ],
@@ -328,23 +313,8 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/concerto-natalizio-di-corni-alpini": {
-   "f": "2026-12-22",
-   "d": [
-    "2026-12-29"
-   ],
-   "times": {
-    "2026-12-29": "16:30"
-   },
-   "name": {
-    "it": "Concerto natalizio di corni alpini",
-    "de": "Weihnachtskonzert der Alphörner",
-    "en": "Alpine horn Christmas concert"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/fiaccolata-di-fine-anno-al-passo-san-pellegrino": {
-   "f": "2026-12-22",
+   "f": "2026-12-30",
    "d": [
     "2026-12-31"
    ],
@@ -358,28 +328,13 @@
    },
    "luogo": "Passo San Pellegrino"
   },
-  "https://www.fassa.com/it/eventi/nenie-bucoliche": {
-   "f": "2026-12-22",
-   "d": [
-    "2026-12-29"
-   ],
-   "times": {
-    "2026-12-29": "17:00"
-   },
-   "name": {
-    "it": "Nenie bucoliche",
-    "de": "Hirtengesänge",
-    "en": "Shepherd's songs"
-   },
-   "luogo": "Moena"
-  },
   "https://www.fassa.com/it/eventi/carezza-snow-night": {
-   "f": "2026-12-22",
+   "f": "2026-12-30",
    "d": [
-    "2026-12-29"
+    "2027-01-27"
    ],
    "times": {
-    "2026-12-29": "21:30"
+    "2027-01-27": "21:30"
    },
    "name": {
     "it": "Carezza Snow Night",
@@ -389,7 +344,7 @@
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/fis-coppa-del-mondo-telemark": {
-   "f": "2026-12-22",
+   "f": "2026-12-30",
    "d": [
     "2027-01-14"
    ],
@@ -398,12 +353,13 @@
    },
    "name": {
     "it": "FIS Coppa del Mondo Telemark",
-    "de": "FIS Telemark Weltcup"
+    "de": "FIS Telemark Weltcup",
+    "en": "FIS Telemark World Cup"
    },
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/capodanno-a-canazei": {
-   "f": "2026-12-22",
+   "f": "2026-12-30",
    "d": [
     "2026-12-31"
    ],
@@ -418,7 +374,7 @@
    "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/rusty-bucks-in-concerto": {
-   "f": "2026-12-22",
+   "f": "2026-12-30",
    "d": [
     "2026-12-30"
    ],
@@ -448,7 +404,7 @@
    "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/l-aquila-regina-dei-cieli": {
-   "f": "2026-12-22",
+   "f": "2026-12-30",
    "d": [
     "2027-01-13"
    ],
@@ -461,7 +417,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/il-volo-dei-kerubini": {
-   "f": "2026-12-22",
+   "f": "2026-12-30",
    "d": [
     "2026-12-30"
    ],
@@ -476,7 +432,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/armonie-di-cornamuse": {
-   "f": "2026-12-22",
+   "f": "2026-12-30",
    "d": [
     "2027-01-02"
    ],
@@ -491,7 +447,7 @@
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/emozioni-in-musica": {
-   "f": "2026-12-22",
+   "f": "2026-12-30",
    "d": [
     "2027-01-03"
    ],
@@ -670,21 +626,6 @@
     "en": "New Year under the stars"
    },
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
-  "https://www.fassa.com/it/eventi/sulle-ali-della-meraviglia": {
-   "f": "2026-12-29",
-   "d": [
-    "2026-12-29"
-   ],
-   "times": {
-    "2026-12-29": "17:00"
-   },
-   "name": {
-    "it": "Sulle ali della meraviglia",
-    "de": "Auf den Flügeln des Staunens",
-    "en": "On the Wings of Wonder"
-   },
-   "luogo": "Campitello di Fassa"
   },
   "https://www.fassa.com/it/eventi/musica-in-movimento-con-banda-storta": {
    "f": "2026-12-29",

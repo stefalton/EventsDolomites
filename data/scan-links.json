@@ -682,7 +682,8 @@
   },
   "AB2842CBEFA3479C8949B4984179B1CD": {
    "loc": {
-    "en": "https://www.sterzing.com/en/events/all-events/event-calendar/AB2842CBEFA3479C8949B4984179B1CD-european-sport-luge-championships-in-jaufental-valley.html?date=2027-01-29"
+    "en": "https://www.sterzing.com/en/events/all-events/event-calendar/AB2842CBEFA3479C8949B4984179B1CD-european-sport-luge-championships-in-jaufental-valley.html?date=2027-01-29",
+    "de": "https://www.sterzing.com/de/events/alle-veranstaltungen/veranstaltungskalender/AB2842CBEFA3479C8949B4984179B1CD-sportrodel-europameisterschaft-im-jaufental.html"
    },
    "site": "sterzing.com"
   },
@@ -6063,6 +6064,104 @@
     "it": "https://www.vipiteno.com/it/eventi/tutti-gli-eventi/calendario-eventi/6D9FF381A2A1463AA91F67CF597F2CEB-brass-band-wipptal-incontra-sunnseit-brass.html?date=2027-01-29"
    },
    "site": "sterzing.com"
+  },
+  "ACF2C68EA9644F3BA621C748E521A0CD": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/rid-ACF2C68EA9644F3BA621C748E521A0CD-e-weinwerkstatt-gastgeber-mit-stil-so-wird-wein-zu-hause-zum-erlebnis.html"
+   },
+   "site": "natalealana.it"
+  },
+  "D71DE501AD4A4483BA5A009C3A901EE2": {
+   "loc": {
+    "it": "https://www.antholzertal.com/it/eventi/fiaccolata-di-capodanno-presso-la-sciovia-riepen_154713",
+    "de": "https://www.antholzertal.com/de/event/silvester-fackelabfahrt-beim-skilift-riepen_154713",
+    "en": "https://www.antholzertal.com/en/events/new-years-eve-torchlight-descent-at-the-riepen-ski-lift_154713"
+   },
+   "site": "antholzertal.com"
+  },
+  "6E737FB225004EBC9639994D965A041A": {
+   "loc": {
+    "it": "https://www.kiens.bz/it/eventi/escursione-con-le-ciaspole-a-costaces-magia-invernale-nelle-dolomiti-lontano-d_238796",
+    "de": "https://www.kiens.bz/de/event/schneeschuhwanderung-costaces-winterzauber-in-den-dolomiten-abseits-der-massen_238796",
+    "en": "https://www.kiens.bz/en/events/snowshoe-hike-to-costaces-winter-magic-in-the-dolomites-away-from-the-crowds_238796"
+   },
+   "site": "kiens.bz"
+  },
+  "8503B60527124EE090AA00D34804D754": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-8503B60527124EE090AA00D34804D754-e-band-skanka-nancy.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-8503B60527124EE090AA00D34804D754-e-band-skanka-nancy.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-8503B60527124EE090AA00D34804D754-e-band-skanka-nancy.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "1AD14C3EAB3347C4AE92C1FFC47D68B5": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1AD14C3EAB3347C4AE92C1FFC47D68B5-e-live-musik-the-clocks.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-1AD14C3EAB3347C4AE92C1FFC47D68B5-e-live-musik-the-clocks.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-1AD14C3EAB3347C4AE92C1FFC47D68B5-e-live-musik-the-clocks.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "1DA10F6AC6A24B3BBE3AE02E2719D504": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1DA10F6AC6A24B3BBE3AE02E2719D504-e-live-band-the-jamson-s-duo.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-1DA10F6AC6A24B3BBE3AE02E2719D504-e-live-band-the-jamson-s-duo.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-1DA10F6AC6A24B3BBE3AE02E2719D504-e-live-band-the-jamson-s-duo.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "A16B22CE27DC47DE992B47F0F5B3BF0F": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A16B22CE27DC47DE992B47F0F5B3BF0F-e-dj-nia-dj-allensave-aperitivo-dj-set-timeless-hits.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-A16B22CE27DC47DE992B47F0F5B3BF0F-e-dj-nia-dj-allensave-aperitivo-dj-set-timeless-hits.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-A16B22CE27DC47DE992B47F0F5B3BF0F-e-dj-nia-dj-allensave-aperitivo-dj-set-timeless-hits.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "478E211856E34724A632F042F755E437": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-478E211856E34724A632F042F755E437-e-goldie-s-house-new-year-s-eve-party.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-478E211856E34724A632F042F755E437-e-goldie-s-house-new-year-s-eve-party.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-478E211856E34724A632F042F755E437-e-goldie-s-house-new-year-s-eve-party.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "D14D711A9CB34E8A8CDBE79A9CCBC73E": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-D14D711A9CB34E8A8CDBE79A9CCBC73E-e-band-creedence-song.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-D14D711A9CB34E8A8CDBE79A9CCBC73E-e-band-creedence-song.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-D14D711A9CB34E8A8CDBE79A9CCBC73E-e-band-creedence-song.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "88FAC6BC54374B57BCE36BE89A776932": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-88FAC6BC54374B57BCE36BE89A776932-e-live-band-the-straight-flash.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-88FAC6BC54374B57BCE36BE89A776932-e-live-band-the-straight-flash.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-88FAC6BC54374B57BCE36BE89A776932-e-live-band-the-straight-flash.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "2BD9DFDFE39B466696D53CCE736B770E": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-2BD9DFDFE39B466696D53CCE736B770E-e-capodanno-stadtsilvester-2027.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "BA21A12DC7824353B84AEFAF2ADA4CCD": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-BA21A12DC7824353B84AEFAF2ADA4CCD-e-dj-luca-venus-new-year-s-eve-at-piazza-terme.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "B08B3AC4403E4C68A05FC917B22DC7CF": {
+   "loc": {
+    "it": "https://www.sanvigilio.com/it/eventi/dolomiti-ranger-alla-ricerca-di-tracce-nella-neve_12570",
+    "de": "https://www.sanvigilio.com/de/event/dolomiti-ranger-spurensuche-im-schnee_12570",
+    "en": "https://www.sanvigilio.com/en/events/dolomiti-ranger-searching-for-traces-in-the-snow_12570"
+   },
+   "site": "sanvigilio.com"
   }
  },
  "odh-EC82D387": {
@@ -6074,32 +6173,32 @@
   "d": "2026-12-04"
  },
  "_ultimaScansione": {
-  "natalealana.it": "2026-12-29",
-  "dreizinnen.com": "2026-12-29",
-  "klausen.it": "2026-12-29",
-  "sterzing.com": "2026-12-29",
-  "ratschings.info": "2026-12-29",
-  "gossensass.org": "2026-12-29",
-  "caldaro.info": "2026-12-29",
-  "gsieser-tal.com": "2026-12-29",
+  "natalealana.it": "2026-12-30",
+  "dreizinnen.com": "2026-12-30",
+  "klausen.it": "2026-12-30",
+  "sterzing.com": "2026-12-30",
+  "ratschings.info": "2026-12-30",
+  "gossensass.org": "2026-12-30",
+  "caldaro.info": "2026-12-30",
+  "gsieser-tal.com": "2026-12-30",
   "kastelruth.com": "2026-12-05",
-  "olang.com": "2026-12-29",
-  "antholzertal.com": "2026-12-29",
-  "bruneck.com": "2026-12-29",
-  "kiens.bz": "2026-12-29",
-  "ahrntal.com": "2026-12-29",
-  "gitschberg-jochtal.com": "2026-12-29",
-  "merano-suedtirol.it": "2026-12-29",
-  "suedtirols-sueden.info": "2026-12-29",
+  "olang.com": "2026-12-30",
+  "antholzertal.com": "2026-12-30",
+  "bruneck.com": "2026-12-30",
+  "kiens.bz": "2026-12-30",
+  "ahrntal.com": "2026-12-30",
+  "gitschberg-jochtal.com": "2026-12-30",
+  "merano-suedtirol.it": "2026-12-30",
+  "suedtirols-sueden.info": "2026-12-30",
   "lanaregion.it": "2026-12-24",
-  "brixen.org": "2026-12-29",
-  "ritten.com": "2026-12-29",
-  "christmasvalley.it": "2026-12-29",
-  "odlesdolomites.com": "2026-12-29",
-  "kloster-neustift.it": "2026-12-29",
-  "hcpustertal.com": "2026-12-29",
+  "brixen.org": "2026-12-30",
+  "ritten.com": "2026-12-30",
+  "christmasvalley.it": "2026-12-30",
+  "odlesdolomites.com": "2026-12-30",
+  "kloster-neustift.it": "2026-12-30",
+  "hcpustertal.com": "2026-12-30",
   "christbahnl.it": "2026-12-24",
-  "sanvigilio.com": "2026-12-29",
+  "sanvigilio.com": "2026-12-30",
   "hofburg.it": "2026-12-29",
   "filmclub.it": "2026-12-29",
   "reschensee.com": "2026-12-29",
@@ -6135,7 +6234,7 @@
   "natz-schabs.info": "2026-12-29",
   "meran2000.com": "2026-12-29",
   "fassa.com": "2026-12-29",
-  "trenatale.it": "2026-12-29"
+  "trenatale.it": "2026-12-30"
  },
  "odh-377152C8": {
   "loc": {

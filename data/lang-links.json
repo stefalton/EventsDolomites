@@ -5047,7 +5047,7 @@
   "ok": true
  },
  "https://www.racines.info/it/attivita-nella-natura/eventi/rid-AC80F3671F9E4CC3A739D80B5429D3A2-e-early-bird-al-monte-cavallo.html": {
-  "f": "2026-12-15",
+  "f": "2026-12-30",
   "alt": {
    "it": "https://www.racines.info/it/attivita-nella-natura/eventi/rid-AC80F3671F9E4CC3A739D80B5429D3A2-e-early-bird-al-monte-cavallo.html"
   },
@@ -5063,7 +5063,7 @@
   "ok": true
  },
  "https://www.racines.info/it/attivita-nella-natura/eventi/rid-9B30EB9C02CF4DBCB756139E1E88EDDB-e-early-bird-al-monte-cavallo.html": {
-  "f": "2026-12-15",
+  "f": "2026-12-30",
   "alt": {
    "it": "https://www.racines.info/it/attivita-nella-natura/eventi/rid-9b30eb9c02cf4dbcb756139e1e88eddb-e-early-bird-al-monte-cavallo.html"
   },
@@ -7181,5 +7181,128 @@
   "f": "2026-12-29",
   "alt": {},
   "ok": false
+ },
+ "https://luisapp.net/events/01a29ed1-5971-7148-b7cb-40f71b4679bf": {
+  "f": "2026-12-30",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.sanvigilio.com/it/eventi/dolomiti-ranger-alla-ricerca-di-tracce-nella-neve_12570": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.sanvigilio.com/de/event/dolomiti-ranger-spurensuche-im-schnee_12570",
+   "it": "https://www.sanvigilio.com/it/eventi/dolomiti-ranger-alla-ricerca-di-tracce-nella-neve_12570",
+   "en": "https://www.sanvigilio.com/en/events/dolomiti-ranger-searching-for-traces-in-the-snow_12570"
+  },
+  "ok": true
+ },
+ "https://www.sterzing.com/en/events/all-events/event-calendar/AB2842CBEFA3479C8949B4984179B1CD-european-sport-luge-championships-in-jaufental-valley.html?date=2027-01-29": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.sterzing.com/de/events/alle-veranstaltungen/veranstaltungskalender/AB2842CBEFA3479C8949B4984179B1CD-sportrodel-europameisterschaft-im-jaufental.html",
+   "en": "https://www.sterzing.com/en/events/all-events/event-calendar/AB2842CBEFA3479C8949B4984179B1CD-european-sport-luge-championships-in-jaufental-valley.html"
+  },
+  "ok": true
+ },
+ "https://www.kiens.bz/it/eventi/escursione-con-le-ciaspole-a-costaces-magia-invernale-nelle-dolomiti-lontano-d_238796": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.kiens.bz/de/event/schneeschuhwanderung-costaces-winterzauber-in-den-dolomiten-abseits-der-massen_238796",
+   "it": "https://www.kiens.bz/it/eventi/escursione-con-le-ciaspole-a-costaces-magia-invernale-nelle-dolomiti-lontano-d_238796",
+   "en": "https://www.kiens.bz/en/events/snowshoe-hike-to-costaces-winter-magic-in-the-dolomites-away-from-the-crowds_238796"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1DA10F6AC6A24B3BBE3AE02E2719D504-e-live-band-the-jamson-s-duo.html": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-1DA10F6AC6A24B3BBE3AE02E2719D504-e-live-band-the-jamson-s-duo.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-1DA10F6AC6A24B3BBE3AE02E2719D504-e-live-band-the-jamson-s-duo.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1DA10F6AC6A24B3BBE3AE02E2719D504-e-live-band-the-jamson-s-duo.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/la-geografia-della-memoria": {
+  "f": "2026-12-30",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-88FAC6BC54374B57BCE36BE89A776932-e-live-band-the-straight-flash.html": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-88FAC6BC54374B57BCE36BE89A776932-e-live-band-the-straight-flash.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-88FAC6BC54374B57BCE36BE89A776932-e-live-band-the-straight-flash.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-88FAC6BC54374B57BCE36BE89A776932-e-live-band-the-straight-flash.html"
+  },
+  "ok": true
+ },
+ "https://www.antholzertal.com/it/eventi/fiaccolata-di-capodanno-presso-la-sciovia-riepen_154713": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.antholzertal.com/de/event/silvester-fackelabfahrt-beim-skilift-riepen_154713",
+   "it": "https://www.antholzertal.com/it/eventi/fiaccolata-di-capodanno-presso-la-sciovia-riepen_154713",
+   "en": "https://www.antholzertal.com/en/events/new-years-eve-torchlight-descent-at-the-riepen-ski-lift_154713"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/a-che-prezzo-il-successo": {
+  "f": "2026-12-30",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-478E211856E34724A632F042F755E437-e-goldie-s-house-new-year-s-eve-party.html": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-478E211856E34724A632F042F755E437-e-goldie-s-house-new-year-s-eve-party.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-478E211856E34724A632F042F755E437-e-goldie-s-house-new-year-s-eve-party.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-478E211856E34724A632F042F755E437-e-goldie-s-house-new-year-s-eve-party.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/l-italia-ha-dipinto-la-sua-grandezza": {
+  "f": "2026-12-30",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-D14D711A9CB34E8A8CDBE79A9CCBC73E-e-band-creedence-song.html": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-D14D711A9CB34E8A8CDBE79A9CCBC73E-e-band-creedence-song.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-D14D711A9CB34E8A8CDBE79A9CCBC73E-e-band-creedence-song.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-D14D711A9CB34E8A8CDBE79A9CCBC73E-e-band-creedence-song.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-8503B60527124EE090AA00D34804D754-e-band-skanka-nancy.html": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-8503B60527124EE090AA00D34804D754-e-band-skanka-nancy.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-8503B60527124EE090AA00D34804D754-e-band-skanka-nancy.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-8503B60527124EE090AA00D34804D754-e-band-skanka-nancy.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/fiocchi-di-fantasia": {
+  "f": "2026-12-30",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A16B22CE27DC47DE992B47F0F5B3BF0F-e-dj-nia-dj-allensave-aperitivo-dj-set-timeless-hits.html": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-A16B22CE27DC47DE992B47F0F5B3BF0F-e-dj-nia-dj-allensave-aperitivo-dj-set-timeless-hits.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-A16B22CE27DC47DE992B47F0F5B3BF0F-e-dj-nia-dj-allensave-aperitivo-dj-set-timeless-hits.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-A16B22CE27DC47DE992B47F0F5B3BF0F-e-dj-nia-dj-allensave-aperitivo-dj-set-timeless-hits.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1AD14C3EAB3347C4AE92C1FFC47D68B5-e-live-musik-the-clocks.html": {
+  "f": "2026-12-30",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-1AD14C3EAB3347C4AE92C1FFC47D68B5-e-live-musik-the-clocks.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-1AD14C3EAB3347C4AE92C1FFC47D68B5-e-live-musik-the-clocks.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1AD14C3EAB3347C4AE92C1FFC47D68B5-e-live-musik-the-clocks.html"
+  },
+  "ok": true
  }
 }
