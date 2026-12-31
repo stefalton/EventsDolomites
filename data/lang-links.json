@@ -4044,7 +4044,7 @@
   "ok": true
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/don-t-just-hit-the-slopes-hit-the-party": {
-  "f": "2026-12-09",
+  "f": "2026-12-31",
   "alt": {},
   "ok": false
  },
@@ -7417,6 +7417,124 @@
   "alt": {
    "it": "https://www.camcom.bz.it/it/servizi/museo-mercantile/mostra-temporanea",
    "de": "https://www.camcom.bz.it/de/dienstleistungen/merkantilmuseum/sonderausstellung"
+  },
+  "ok": true
+ },
+ "https://www.sterzing.com/en/events/all-events/event-calendar/EEB1A2B2A66F4DC3876AF61A0F1A8C01-fis-snowboard-world-cup.html?date=2027-01-30": {
+  "f": "2026-12-31",
+  "alt": {
+   "de": "https://www.sterzing.com/de/events/alle-veranstaltungen/veranstaltungskalender/EEB1A2B2A66F4DC3876AF61A0F1A8C01-fis-snowboard-weltcup.html",
+   "en": "https://www.sterzing.com/en/events/all-events/event-calendar/EEB1A2B2A66F4DC3876AF61A0F1A8C01-fis-snowboard-world-cup.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-191D00F3428D4E52BAABE6778DDC2DDF-e-evening-of-songs.html": {
+  "f": "2026-12-31",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-191D00F3428D4E52BAABE6778DDC2DDF-e-evening-of-songs.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-191D00F3428D4E52BAABE6778DDC2DDF-e-evening-of-songs.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-191D00F3428D4E52BAABE6778DDC2DDF-e-evening-of-songs.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/mascorada-da-laste": {
+  "f": "2026-12-31",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1083D6DF5E64431D8687087DFE78835B-e-goldy-s-house-good-luck-bracelets.html": {
+  "f": "2026-12-31",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-1083D6DF5E64431D8687087DFE78835B-e-goldy-s-house-good-luck-bracelets.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-1083D6DF5E64431D8687087DFE78835B-e-goldy-s-house-good-luck-bracelets.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1083D6DF5E64431D8687087DFE78835B-e-goldy-s-house-good-luck-bracelets.html"
+  },
+  "ok": true
+ },
+ "https://www.sanvigilio.com/it/eventi/le-rgn-de-fanes-dalla-leggenda-alla-sfilata_239248": {
+  "f": "2026-12-31",
+  "alt": {
+   "de": "https://www.sanvigilio.com/de/event/le-rgn-de-fanes-von-der-legende-zum-festumzug_239248",
+   "it": "https://www.sanvigilio.com/it/eventi/le-rgn-de-fanes-dalla-leggenda-alla-sfilata_239248",
+   "en": "https://www.sanvigilio.com/en/events/le-rgn-de-fanes-from-legend-to-parade_239248"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/pavarui-e-vin-brule-al-rifugio-capanna-passo-valles": {
+  "f": "2026-12-31",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4A8D4E41418B4A85A1C8BC53A3552BA2-e-concert-musik-meran-herbert-schuch-mirijam-contzen-natalie-clein.html": {
+  "f": "2026-12-31",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-4A8D4E41418B4A85A1C8BC53A3552BA2-e-concert-musik-meran-herbert-schuch-mirijam-contzen-natalie-clein.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-4A8D4E41418B4A85A1C8BC53A3552BA2-e-concert-musik-meran-herbert-schuch-mirijam-contzen-natalie-clein.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4A8D4E41418B4A85A1C8BC53A3552BA2-e-concert-musik-meran-herbert-schuch-mirijam-contzen-natalie-clein.html"
+  },
+  "ok": true
+ },
+ "https://www.bruneck.com/it/eventi/partita-di-hockey-hc-falkensteiner-pustertal-hcb-sdtirol-alperia_143702": {
+  "f": "2026-12-31",
+  "alt": {
+   "de": "https://www.bruneck.com/de/event/eishockeyspiel-hc-falkensteiner-pustertal-hcb-sdtirol-alperia_143702",
+   "it": "https://www.bruneck.com/it/eventi/partita-di-hockey-hc-falkensteiner-pustertal-hcb-sdtirol-alperia_143702",
+   "en": "https://www.bruneck.com/en/events/ice-hockey-match-hc-falkensteiner-pustertal-hcb-sdtirol-alperia_143702"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/escursione-invernale-verso-confine-passo-della-digola-con-visita-a-cima-sappada": {
+  "f": "2026-12-31",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-7C271A6EB038471DA2DCD0B6EEC4F572-e-hush-puppies-live-at-piazza-terme.html": {
+  "f": "2026-12-31",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-7C271A6EB038471DA2DCD0B6EEC4F572-e-hush-puppies-live-at-piazza-terme.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-7C271A6EB038471DA2DCD0B6EEC4F572-e-hush-puppies-live-at-piazza-terme.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-7C271A6EB038471DA2DCD0B6EEC4F572-e-hush-puppies-live-at-piazza-terme.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/gran-concerto-dell-epifania": {
+  "f": "2026-12-31",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-788E0C69596B407E9D629F194A98FFD3-e-theatre-frida-viva-la-vida-in-german-language.html": {
+  "f": "2026-12-31",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-788E0C69596B407E9D629F194A98FFD3-e-theatre-frida-viva-la-vida-in-german-language.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-788E0C69596B407E9D629F194A98FFD3-e-theatre-frida-viva-la-vida-in-german-language.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-788E0C69596B407E9D629F194A98FFD3-e-theatre-frida-viva-la-vida-in-german-language.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-0BBC681EF1DD4D45A68B5E5B1B970C6A-e-skiing-at-sunrise.html": {
+  "f": "2026-12-31",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-0BBC681EF1DD4D45A68B5E5B1B970C6A-e-skiing-at-sunrise.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-0BBC681EF1DD4D45A68B5E5B1B970C6A-e-skiing-at-sunrise.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-0BBC681EF1DD4D45A68B5E5B1B970C6A-e-skiing-at-sunrise.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-DF178894D2DF4A3B980571BE4929B049-e-back-to-1976-vintage-skiday-with-simon-mac-live.html": {
+  "f": "2026-12-31",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-DF178894D2DF4A3B980571BE4929B049-e-back-to-1976-vintage-skiday-with-simon-mac-live.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-DF178894D2DF4A3B980571BE4929B049-e-back-to-1976-vintage-skiday-with-simon-mac-live.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-DF178894D2DF4A3B980571BE4929B049-e-back-to-1976-vintage-skiday-with-simon-mac-live.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-ECBBFF46F317456FB6F05AD9F02C4664-e-tracy-merano-live.html": {
+  "f": "2026-12-31",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-ECBBFF46F317456FB6F05AD9F02C4664-e-tracy-merano-live.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-ECBBFF46F317456FB6F05AD9F02C4664-e-tracy-merano-live.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-ECBBFF46F317456FB6F05AD9F02C4664-e-tracy-merano-live.html"
   },
   "ok": true
  }

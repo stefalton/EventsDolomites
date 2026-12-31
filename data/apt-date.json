@@ -175,24 +175,6 @@
    },
    "luogo": "Canazei (Alba - Penia)"
   },
-  "https://www.fassa.com/it/eventi/mercatini-di-natale-a-vigo": {
-   "f": "2026-12-29",
-   "d": [
-    "2026-12-29",
-    "2026-12-30",
-    "2027-01-02",
-    "2027-01-04"
-   ],
-   "times": {
-    "2026-12-29": "15:30"
-   },
-   "name": {
-    "it": "Mercatini di Natale a Vigo",
-    "de": "Weihnachtsmarkt in Vigo",
-    "en": "Christmas market in Vigo"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
   "https://www.fassa.com/it/eventi/la-via-dei-presepi": {
    "f": "2026-12-29",
    "d": [
@@ -373,36 +355,6 @@
    },
    "luogo": "Canazei (Alba - Penia)"
   },
-  "https://www.fassa.com/it/eventi/rusty-bucks-in-concerto": {
-   "f": "2026-12-30",
-   "d": [
-    "2026-12-30"
-   ],
-   "times": {
-    "2026-12-30": "16:30"
-   },
-   "name": {
-    "it": "Rusty Bucks in concerto",
-    "de": "Konzert der Gruppe Rusty Bucks",
-    "en": "Rusty Bucks's concert"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
-  "https://www.fassa.com/it/eventi/concerto-itinerante-della-lake-funk-street-band": {
-   "f": "2026-12-24",
-   "d": [
-    "2026-12-30"
-   ],
-   "times": {
-    "2026-12-30": "17:00"
-   },
-   "name": {
-    "it": "Concerto itinerante della Lake Funk Street Band",
-    "de": "Wanderkonzert der Lake Funk Street Band",
-    "en": "Roaming concert with the Lake Funk Street Band"
-   },
-   "luogo": "Campitello di Fassa"
-  },
   "https://www.fassa.com/it/eventi/l-aquila-regina-dei-cieli": {
    "f": "2026-12-30",
    "d": [
@@ -413,21 +365,6 @@
    },
    "name": {
     "it": "L'aquila, regina dei cieli"
-   },
-   "luogo": "Moena"
-  },
-  "https://www.fassa.com/it/eventi/il-volo-dei-kerubini": {
-   "f": "2026-12-30",
-   "d": [
-    "2026-12-30"
-   ],
-   "times": {
-    "2026-12-30": "17:00"
-   },
-   "name": {
-    "it": "Il volo dei Kerubini",
-    "de": "Der Flug der Cherubim",
-    "en": "The Flight of the Cherubs"
    },
    "luogo": "Moena"
   },
@@ -460,21 +397,6 @@
     "en": "Emotions in music"
    },
    "luogo": "Moena"
-  },
-  "https://www.fassa.com/it/eventi/gospel-voices-family": {
-   "f": "2026-12-24",
-   "d": [
-    "2026-12-30"
-   ],
-   "times": {
-    "2026-12-30": "21:00"
-   },
-   "name": {
-    "it": "Gospel Voices Family",
-    "de": "Gospel Voices Family",
-    "en": "Gospel Voices Family"
-   },
-   "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/val-di-fassa-ski-world-cup-premiazione-ed-estrazione-dei-pettorali": {
    "f": "2026-12-27",
@@ -521,21 +443,6 @@
    },
    "luogo": "Pozza di Fassa - Pera (San Giovanni di Fassa)"
   },
-  "https://www.fassa.com/it/eventi/lanterne-d-inverno": {
-   "f": "2026-12-24",
-   "d": [
-    "2026-12-30"
-   ],
-   "times": {
-    "2026-12-30": "16:30"
-   },
-   "name": {
-    "it": "Lanterne d'inverno",
-    "de": "Lanterne d'inverno",
-    "en": "Lanterne d'inverno"
-   },
-   "luogo": "Moena"
-  },
   "https://www.fassa.com/it/eventi/la-volata-velvet-sunrise": {
    "f": "2026-12-28",
    "d": [
@@ -568,22 +475,20 @@
    "luogo": "Soraga di Fassa"
   },
   "https://www.fassa.com/it/eventi/letture-di-natale": {
-   "f": "2026-12-23",
+   "f": "2026-12-31",
    "d": [
-    "2026-12-28"
+    "2026-12-31"
    ],
    "times": {
-    "2026-12-28": "14:30"
+    "2026-12-31": "14:30"
    },
    "name": {
-    "it": "Letture di Natale",
-    "de": "Letture di Natale",
-    "en": "Letture di Natale"
+    "it": "Letture di Natale"
    },
    "luogo": "Moena"
   },
   "https://www.fassa.com/it/eventi/meet-greet-con-federica-brignone": {
-   "f": "2026-12-23",
+   "f": "2026-12-31",
    "d": [
     "2027-01-09"
    ],

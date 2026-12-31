@@ -695,7 +695,8 @@
   },
   "EEB1A2B2A66F4DC3876AF61A0F1A8C01": {
    "loc": {
-    "en": "https://www.sterzing.com/en/events/all-events/event-calendar/EEB1A2B2A66F4DC3876AF61A0F1A8C01-fis-snowboard-world-cup.html?date=2027-01-30"
+    "en": "https://www.sterzing.com/en/events/all-events/event-calendar/EEB1A2B2A66F4DC3876AF61A0F1A8C01-fis-snowboard-world-cup.html?date=2027-01-30",
+    "de": "https://www.sterzing.com/de/events/alle-veranstaltungen/veranstaltungskalender/EEB1A2B2A66F4DC3876AF61A0F1A8C01-fis-snowboard-weltcup.html"
    },
    "site": "sterzing.com"
   },
@@ -6176,6 +6177,98 @@
     "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-082CE4984E094B50960593A35B541314-e-the-minigolf-on-ice-experience.html"
    },
    "site": "merano-suedtirol.it"
+  },
+  "229EC954F8374275BEF2185515460B38": {
+   "loc": {
+    "it": "https://www.dreizinnen.com/it/eventi/red-bull-x-alps_5271"
+   },
+   "site": "dreizinnen.com"
+  },
+  "831355ABE7FC43438FC3938CB9666E42": {
+   "loc": {
+    "it": "https://www.bruneck.com/it/eventi/partita-di-hockey-hc-falkensteiner-pustertal-hcb-sdtirol-alperia_143702",
+    "de": "https://www.bruneck.com/de/event/eishockeyspiel-hc-falkensteiner-pustertal-hcb-sdtirol-alperia_143702",
+    "en": "https://www.bruneck.com/en/events/ice-hockey-match-hc-falkensteiner-pustertal-hcb-sdtirol-alperia_143702"
+   },
+   "site": "bruneck.com"
+  },
+  "ECBBFF46F317456FB6F05AD9F02C4664": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-ECBBFF46F317456FB6F05AD9F02C4664-e-tracy-merano-live.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-ECBBFF46F317456FB6F05AD9F02C4664-e-tracy-merano-live.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-ECBBFF46F317456FB6F05AD9F02C4664-e-tracy-merano-live.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "1083D6DF5E64431D8687087DFE78835B": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-1083D6DF5E64431D8687087DFE78835B-e-goldy-s-house-good-luck-bracelets.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-1083D6DF5E64431D8687087DFE78835B-e-goldy-s-house-good-luck-bracelets.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-1083D6DF5E64431D8687087DFE78835B-e-goldy-s-house-good-luck-bracelets.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "0BBC681EF1DD4D45A68B5E5B1B970C6A": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-0BBC681EF1DD4D45A68B5E5B1B970C6A-e-skiing-at-sunrise.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-0BBC681EF1DD4D45A68B5E5B1B970C6A-e-skiing-at-sunrise.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-0BBC681EF1DD4D45A68B5E5B1B970C6A-e-skiing-at-sunrise.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "7C271A6EB038471DA2DCD0B6EEC4F572": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-7C271A6EB038471DA2DCD0B6EEC4F572-e-hush-puppies-live-at-piazza-terme.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-7C271A6EB038471DA2DCD0B6EEC4F572-e-hush-puppies-live-at-piazza-terme.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-7C271A6EB038471DA2DCD0B6EEC4F572-e-hush-puppies-live-at-piazza-terme.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "DF178894D2DF4A3B980571BE4929B049": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-DF178894D2DF4A3B980571BE4929B049-e-back-to-1976-vintage-skiday-with-simon-mac-live.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-DF178894D2DF4A3B980571BE4929B049-e-back-to-1976-vintage-skiday-with-simon-mac-live.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-DF178894D2DF4A3B980571BE4929B049-e-back-to-1976-vintage-skiday-with-simon-mac-live.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "191D00F3428D4E52BAABE6778DDC2DDF": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-191D00F3428D4E52BAABE6778DDC2DDF-e-evening-of-songs.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-191D00F3428D4E52BAABE6778DDC2DDF-e-evening-of-songs.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-191D00F3428D4E52BAABE6778DDC2DDF-e-evening-of-songs.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "788E0C69596B407E9D629F194A98FFD3": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-788E0C69596B407E9D629F194A98FFD3-e-theatre-frida-viva-la-vida-in-german-language.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-788E0C69596B407E9D629F194A98FFD3-e-theatre-frida-viva-la-vida-in-german-language.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-788E0C69596B407E9D629F194A98FFD3-e-theatre-frida-viva-la-vida-in-german-language.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "4A8D4E41418B4A85A1C8BC53A3552BA2": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-4A8D4E41418B4A85A1C8BC53A3552BA2-e-concert-musik-meran-herbert-schuch-mirijam-contzen-natalie-clein.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-4A8D4E41418B4A85A1C8BC53A3552BA2-e-concert-musik-meran-herbert-schuch-mirijam-contzen-natalie-clein.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-4A8D4E41418B4A85A1C8BC53A3552BA2-e-concert-musik-meran-herbert-schuch-mirijam-contzen-natalie-clein.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "B4E0AB49D60F4BF6B2A6F5E1A44E20C7": {
+   "loc": {
+    "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/B4E0AB49D60F4BF6B2A6F5E1A44E20C7-carnival-parade-in-cortaccia.html?date=2027-01-31"
+   },
+   "site": "suedtirols-sueden.info"
+  },
+  "3951CA0D1F2A4C7E9CBF760E1755DBFC": {
+   "loc": {
+    "it": "https://www.sanvigilio.com/it/eventi/le-rgn-de-fanes-dalla-leggenda-alla-sfilata_239248",
+    "de": "https://www.sanvigilio.com/de/event/le-rgn-de-fanes-von-der-legende-zum-festumzug_239248",
+    "en": "https://www.sanvigilio.com/en/events/le-rgn-de-fanes-from-legend-to-parade_239248"
+   },
+   "site": "sanvigilio.com"
   }
  },
  "odh-EC82D387": {
@@ -6187,39 +6280,39 @@
   "d": "2026-12-04"
  },
  "_ultimaScansione": {
-  "natalealana.it": "2026-12-30",
-  "dreizinnen.com": "2026-12-30",
-  "klausen.it": "2026-12-30",
-  "sterzing.com": "2026-12-30",
-  "ratschings.info": "2026-12-30",
-  "gossensass.org": "2026-12-30",
-  "caldaro.info": "2026-12-30",
-  "gsieser-tal.com": "2026-12-30",
+  "natalealana.it": "2026-12-31",
+  "dreizinnen.com": "2026-12-31",
+  "klausen.it": "2026-12-31",
+  "sterzing.com": "2026-12-31",
+  "ratschings.info": "2026-12-31",
+  "gossensass.org": "2026-12-31",
+  "caldaro.info": "2026-12-31",
+  "gsieser-tal.com": "2026-12-31",
   "kastelruth.com": "2026-12-05",
-  "olang.com": "2026-12-30",
-  "antholzertal.com": "2026-12-30",
-  "bruneck.com": "2026-12-30",
-  "kiens.bz": "2026-12-30",
-  "ahrntal.com": "2026-12-30",
-  "gitschberg-jochtal.com": "2026-12-30",
-  "merano-suedtirol.it": "2026-12-30",
-  "suedtirols-sueden.info": "2026-12-30",
+  "olang.com": "2026-12-31",
+  "antholzertal.com": "2026-12-31",
+  "bruneck.com": "2026-12-31",
+  "kiens.bz": "2026-12-31",
+  "ahrntal.com": "2026-12-31",
+  "gitschberg-jochtal.com": "2026-12-31",
+  "merano-suedtirol.it": "2026-12-31",
+  "suedtirols-sueden.info": "2026-12-31",
   "lanaregion.it": "2026-12-24",
-  "brixen.org": "2026-12-30",
-  "ritten.com": "2026-12-30",
-  "christmasvalley.it": "2026-12-30",
-  "odlesdolomites.com": "2026-12-30",
-  "kloster-neustift.it": "2026-12-30",
-  "hcpustertal.com": "2026-12-30",
+  "brixen.org": "2026-12-31",
+  "ritten.com": "2026-12-31",
+  "christmasvalley.it": "2026-12-31",
+  "odlesdolomites.com": "2026-12-31",
+  "kloster-neustift.it": "2026-12-31",
+  "hcpustertal.com": "2026-12-31",
   "christbahnl.it": "2026-12-24",
-  "sanvigilio.com": "2026-12-30",
-  "hofburg.it": "2026-12-30",
-  "filmclub.it": "2026-12-30",
-  "reschensee.com": "2026-12-30",
-  "waltherpark.com": "2026-12-30",
-  "waaghaus.eu": "2026-12-30",
-  "schenna.com": "2026-12-30",
-  "valsenales.cc": "2026-12-30",
+  "sanvigilio.com": "2026-12-31",
+  "hofburg.it": "2026-12-31",
+  "filmclub.it": "2026-12-31",
+  "reschensee.com": "2026-12-31",
+  "waltherpark.com": "2026-12-31",
+  "waaghaus.eu": "2026-12-31",
+  "schenna.com": "2026-12-31",
+  "valsenales.cc": "2026-12-31",
   "vinschgau.net": "2026-12-30",
   "prad.info": "2026-12-30",
   "roterhahn.it": "2026-12-30",
@@ -6248,7 +6341,7 @@
   "natz-schabs.info": "2026-12-30",
   "meran2000.com": "2026-12-30",
   "fassa.com": "2026-12-30",
-  "trenatale.it": "2026-12-30"
+  "trenatale.it": "2026-12-31"
  },
  "odh-377152C8": {
   "loc": {
