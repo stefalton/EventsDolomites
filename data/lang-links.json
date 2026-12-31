@@ -7537,5 +7537,22 @@
    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-ECBBFF46F317456FB6F05AD9F02C4664-e-tracy-merano-live.html"
   },
   "ok": true
+ },
+ "https://www.sterzing.com/de/events/alle-veranstaltungen/veranstaltungskalender/EEB1A2B2A66F4DC3876AF61A0F1A8C01-fis-snowboard-weltcup.html": {
+  "f": "2026-12-31",
+  "alt": {
+   "de": "https://www.sterzing.com/de/events/alle-veranstaltungen/veranstaltungskalender/EEB1A2B2A66F4DC3876AF61A0F1A8C01-fis-snowboard-weltcup.html",
+   "en": "https://www.sterzing.com/en/events/all-events/event-calendar/EEB1A2B2A66F4DC3876AF61A0F1A8C01-fis-snowboard-world-cup.html"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/rid-38F1CB8B57B84438B5FDCC5666B6DB52-e-lananer-schuetzenball-raiffeisenhaus-lana.html": {
+  "f": "2026-12-31",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/rid-38F1CB8B57B84438B5FDCC5666B6DB52-e-lananer-schuetzenball-raiffeisenhaus-lana.html",
+   "it": "https://www.merano-suedtirol.it/it/lana-e-dintorni/natura-cultura/eventi/rid-38F1CB8B57B84438B5FDCC5666B6DB52-e-lananer-schuetzenball-raiffeisenhaus-lana.html",
+   "en": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/rid-38F1CB8B57B84438B5FDCC5666B6DB52-e-lananer-schuetzenball-raiffeisenhaus-lana.html"
+  },
+  "ok": true
  }
 }
