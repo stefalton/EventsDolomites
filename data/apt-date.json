@@ -47,21 +47,6 @@
    },
    "luogo": "Campitello di Fassa"
   },
-  "https://www.fassa.com/it/eventi/capodanno-in-piazza-a-campitello": {
-   "f": "2026-12-29",
-   "d": [
-    "2026-12-31"
-   ],
-   "times": {
-    "2026-12-31": "23:00"
-   },
-   "name": {
-    "it": "Capodanno in piazza a Campitello",
-    "de": "Silvesterparty auf dem Platz in Campitello",
-    "en": "New Year’s Eve Party in the square in Campitello"
-   },
-   "luogo": "Campitello di Fassa"
-  },
   "https://www.fassa.com/it/eventi/presepi-sulle-fontane": {
    "f": "2026-12-29",
    "d": [
@@ -205,21 +190,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/grande-festa-di-capodanno-a-moena": {
-   "f": "2026-12-29",
-   "d": [
-    "2026-12-31"
-   ],
-   "times": {
-    "2026-12-31": "23:00"
-   },
-   "name": {
-    "it": "Grande Festa di Capodanno a Moena",
-    "de": "Silvesterparty in Moena",
-    "en": "New Year’s Eve party in Moena"
-   },
-   "luogo": "Moena"
-  },
   "https://www.fassa.com/it/eventi/vich-freestyle-show": {
    "f": "2026-12-29",
    "d": [
@@ -295,21 +265,6 @@
    },
    "luogo": "Moena"
   },
-  "https://www.fassa.com/it/eventi/fiaccolata-di-fine-anno-al-passo-san-pellegrino": {
-   "f": "2026-12-30",
-   "d": [
-    "2026-12-31"
-   ],
-   "times": {
-    "2026-12-31": "17:30"
-   },
-   "name": {
-    "it": "Fiaccolata di fine anno al Passo San Pellegrino",
-    "de": "Silvester-Fackelzug am San Pellegrino Pass",
-    "en": "New Year’s Eve torchlight procession at San Pellegrino Pass"
-   },
-   "luogo": "Passo San Pellegrino"
-  },
   "https://www.fassa.com/it/eventi/carezza-snow-night": {
    "f": "2026-12-30",
    "d": [
@@ -339,21 +294,6 @@
     "en": "FIS Telemark World Cup"
    },
    "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
-  },
-  "https://www.fassa.com/it/eventi/capodanno-a-canazei": {
-   "f": "2026-12-30",
-   "d": [
-    "2026-12-31"
-   ],
-   "times": {
-    "2026-12-31": "23:00"
-   },
-   "name": {
-    "it": "Capodanno a Canazei",
-    "de": "Silvester in Canazei",
-    "en": "New Year's Eve in Canazei"
-   },
-   "luogo": "Canazei (Alba - Penia)"
   },
   "https://www.fassa.com/it/eventi/l-aquila-regina-dei-cieli": {
    "f": "2026-12-30",
@@ -516,21 +456,6 @@
     "en": "Around the Nativity Scenes"
    },
    "luogo": "Canazei (Alba - Penia)"
-  },
-  "https://www.fassa.com/it/eventi/capodanno-sotto-le-stelle": {
-   "f": "2026-12-29",
-   "d": [
-    "2026-12-31"
-   ],
-   "times": {
-    "2026-12-31": "23:00"
-   },
-   "name": {
-    "it": "Capodanno sotto le stelle",
-    "de": "Silvester unter den Sternen",
-    "en": "New Year under the stars"
-   },
-   "luogo": "Vigo di Fassa (San Giovanni di Fassa)"
   },
   "https://www.fassa.com/it/eventi/musica-in-movimento-con-banda-storta": {
    "f": "2026-12-29",

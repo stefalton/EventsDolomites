@@ -5548,7 +5548,7 @@
   "ok": true
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/muoiono-tutti": {
-  "f": "2026-12-17",
+  "f": "2027-01-01",
   "alt": {},
   "ok": false
  },
@@ -7584,5 +7584,69 @@
   "f": "2026-12-31",
   "alt": {},
   "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-98A583804134489B8544566CF1E75B34-e-conference-in-german-and-italian-the-paris-agreement-women-politics-autonomy.html": {
+  "f": "2027-01-01",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-98A583804134489B8544566CF1E75B34-e-conference-in-german-and-italian-the-paris-agreement-women-politics-autonomy.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-98A583804134489B8544566CF1E75B34-e-conference-in-german-and-italian-the-paris-agreement-women-politics-autonomy.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-98A583804134489B8544566CF1E75B34-e-conference-in-german-and-italian-the-paris-agreement-women-politics-autonomy.html"
+  },
+  "ok": true
+ },
+ "https://www.suedtirols-sueden.info/en/info/highlights/events/B4E0AB49D60F4BF6B2A6F5E1A44E20C7-carnival-parade-in-cortaccia.html?date=2027-01-31": {
+  "f": "2027-01-01",
+  "alt": {
+   "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/B4E0AB49D60F4BF6B2A6F5E1A44E20C7-maschgra-umzug-in-kurtatsch.html",
+   "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/B4E0AB49D60F4BF6B2A6F5E1A44E20C7-sfilata-di-carnevale-a-cortaccia.html",
+   "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/B4E0AB49D60F4BF6B2A6F5E1A44E20C7-carnival-parade-in-cortaccia.html"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/el-canton-del-nadal-mercatini-di-natale-a-falcade": {
+  "f": "2027-01-01",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-2013FDD63D2145568220E08F008C42BC-e-goldie-s-house-cork-elves.html": {
+  "f": "2027-01-01",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-2013FDD63D2145568220E08F008C42BC-e-goldie-s-house-cork-elves.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-2013FDD63D2145568220E08F008C42BC-e-goldie-s-house-cork-elves.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-2013FDD63D2145568220E08F008C42BC-e-goldie-s-house-cork-elves.html"
+  },
+  "ok": true
+ },
+ "https://www.sanvigilio.com/it/eventi/serada-ladina-audi-fis-skiworldcup-kronplatz_54147": {
+  "f": "2027-01-01",
+  "alt": {
+   "de": "https://www.sanvigilio.com/de/event/serada-ladina-audi-fis-skiworldcup-kronplatz_54147",
+   "it": "https://www.sanvigilio.com/it/eventi/serada-ladina-audi-fis-skiworldcup-kronplatz_54147",
+   "en": "https://www.sanvigilio.com/en/events/serada-ladina-audi-fis-skiworldcup-kronplatz_54147"
+  },
+  "ok": true
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/natale-a-belluno": {
+  "f": "2027-01-01",
+  "alt": {},
+  "ok": false
+ },
+ "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-30D520BA8173430CA9B1B60030450E93-e-lesung-zicki-und-mecki-lernen-lachen-meeehehe.html": {
+  "f": "2027-01-01",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-30D520BA8173430CA9B1B60030450E93-e-lesung-zicki-und-mecki-lernen-lachen-meeehehe.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-30D520BA8173430CA9B1B60030450E93-e-lesung-zicki-und-mecki-lernen-lachen-meeehehe.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-30D520BA8173430CA9B1B60030450E93-e-lesung-zicki-und-mecki-lernen-lachen-meeehehe.html"
+  },
+  "ok": true
+ },
+ "https://www.bruneck.com/it/eventi/concerto-bread-of-life_242098": {
+  "f": "2027-01-01",
+  "alt": {
+   "de": "https://www.bruneck.com/de/event/konzert-bread-of-life_242098",
+   "it": "https://www.bruneck.com/it/eventi/concerto-bread-of-life_242098",
+   "en": "https://www.bruneck.com/en/events/concert-bread-of-life_242098"
+  },
+  "ok": true
  }
 }

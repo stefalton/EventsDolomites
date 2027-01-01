@@ -6258,7 +6258,9 @@
   },
   "B4E0AB49D60F4BF6B2A6F5E1A44E20C7": {
    "loc": {
-    "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/B4E0AB49D60F4BF6B2A6F5E1A44E20C7-carnival-parade-in-cortaccia.html?date=2027-01-31"
+    "en": "https://www.suedtirols-sueden.info/en/info/highlights/events/B4E0AB49D60F4BF6B2A6F5E1A44E20C7-carnival-parade-in-cortaccia.html?date=2027-01-31",
+    "it": "https://www.suedtirols-sueden.info/it/info/highlights/eventi/B4E0AB49D60F4BF6B2A6F5E1A44E20C7-sfilata-di-carnevale-a-cortaccia.html",
+    "de": "https://www.suedtirols-sueden.info/de/info/highlights/alle-events/B4E0AB49D60F4BF6B2A6F5E1A44E20C7-maschgra-umzug-in-kurtatsch.html"
    },
    "site": "suedtirols-sueden.info"
   },
@@ -6277,6 +6279,52 @@
     "en": "https://www.merano-suedtirol.it/en/lana-and-environs/nature-culture/events/rid-38F1CB8B57B84438B5FDCC5666B6DB52-e-lananer-schuetzenball-raiffeisenhaus-lana.html"
    },
    "site": "natalealana.it"
+  },
+  "89FAB9AFCB914B17A2225DB3BD6456D4": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/region-lana/natur-kultur/veranstaltungen/rid-89FAB9AFCB914B17A2225DB3BD6456D4-e-weinwerkstatt-wein-schokolade-zwei-welten-ein-genuss.html"
+   },
+   "site": "lanaregion.it"
+  },
+  "28DE475F4BC846C1A8EA20FB41A43F9B": {
+   "loc": {
+    "it": "https://www.bruneck.com/it/eventi/concerto-bread-of-life_242098",
+    "de": "https://www.bruneck.com/de/event/konzert-bread-of-life_242098",
+    "en": "https://www.bruneck.com/en/events/concert-bread-of-life_242098"
+   },
+   "site": "bruneck.com"
+  },
+  "2013FDD63D2145568220E08F008C42BC": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-2013FDD63D2145568220E08F008C42BC-e-goldie-s-house-cork-elves.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-2013FDD63D2145568220E08F008C42BC-e-goldie-s-house-cork-elves.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-2013FDD63D2145568220E08F008C42BC-e-goldie-s-house-cork-elves.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "98A583804134489B8544566CF1E75B34": {
+   "loc": {
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-98A583804134489B8544566CF1E75B34-e-conference-in-german-and-italian-the-paris-agreement-women-politics-autonomy.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-98A583804134489B8544566CF1E75B34-e-conference-in-german-and-italian-the-paris-agreement-women-politics-autonomy.html",
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-98A583804134489B8544566CF1E75B34-e-conference-in-german-and-italian-the-paris-agreement-women-politics-autonomy.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "30D520BA8173430CA9B1B60030450E93": {
+   "loc": {
+    "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-30D520BA8173430CA9B1B60030450E93-e-lesung-zicki-und-mecki-lernen-lachen-meeehehe.html",
+    "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-30D520BA8173430CA9B1B60030450E93-e-lesung-zicki-und-mecki-lernen-lachen-meeehehe.html",
+    "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-30D520BA8173430CA9B1B60030450E93-e-lesung-zicki-und-mecki-lernen-lachen-meeehehe.html"
+   },
+   "site": "merano-suedtirol.it"
+  },
+  "72AB817E097E435FA9CD28D898E7D9E3": {
+   "loc": {
+    "it": "https://www.sanvigilio.com/it/eventi/serada-ladina-audi-fis-skiworldcup-kronplatz_54147",
+    "de": "https://www.sanvigilio.com/de/event/serada-ladina-audi-fis-skiworldcup-kronplatz_54147",
+    "en": "https://www.sanvigilio.com/en/events/serada-ladina-audi-fis-skiworldcup-kronplatz_54147"
+   },
+   "site": "sanvigilio.com"
   }
  },
  "odh-EC82D387": {
@@ -6288,32 +6336,32 @@
   "d": "2026-12-04"
  },
  "_ultimaScansione": {
-  "natalealana.it": "2026-12-31",
-  "dreizinnen.com": "2026-12-31",
-  "klausen.it": "2026-12-31",
-  "sterzing.com": "2026-12-31",
-  "ratschings.info": "2026-12-31",
-  "gossensass.org": "2026-12-31",
-  "caldaro.info": "2026-12-31",
-  "gsieser-tal.com": "2026-12-31",
+  "natalealana.it": "2027-01-01",
+  "dreizinnen.com": "2027-01-01",
+  "klausen.it": "2027-01-01",
+  "sterzing.com": "2027-01-01",
+  "ratschings.info": "2027-01-01",
+  "gossensass.org": "2027-01-01",
+  "caldaro.info": "2027-01-01",
+  "gsieser-tal.com": "2027-01-01",
   "kastelruth.com": "2026-12-05",
-  "olang.com": "2026-12-31",
-  "antholzertal.com": "2026-12-31",
-  "bruneck.com": "2026-12-31",
-  "kiens.bz": "2026-12-31",
-  "ahrntal.com": "2026-12-31",
-  "gitschberg-jochtal.com": "2026-12-31",
-  "merano-suedtirol.it": "2026-12-31",
-  "suedtirols-sueden.info": "2026-12-31",
-  "lanaregion.it": "2026-12-24",
-  "brixen.org": "2026-12-31",
-  "ritten.com": "2026-12-31",
-  "christmasvalley.it": "2026-12-31",
-  "odlesdolomites.com": "2026-12-31",
-  "kloster-neustift.it": "2026-12-31",
-  "hcpustertal.com": "2026-12-31",
+  "olang.com": "2027-01-01",
+  "antholzertal.com": "2027-01-01",
+  "bruneck.com": "2027-01-01",
+  "kiens.bz": "2027-01-01",
+  "ahrntal.com": "2027-01-01",
+  "gitschberg-jochtal.com": "2027-01-01",
+  "merano-suedtirol.it": "2027-01-01",
+  "suedtirols-sueden.info": "2027-01-01",
+  "lanaregion.it": "2027-01-01",
+  "brixen.org": "2027-01-01",
+  "ritten.com": "2027-01-01",
+  "christmasvalley.it": "2027-01-01",
+  "odlesdolomites.com": "2027-01-01",
+  "kloster-neustift.it": "2027-01-01",
+  "hcpustertal.com": "2027-01-01",
   "christbahnl.it": "2026-12-24",
-  "sanvigilio.com": "2026-12-31",
+  "sanvigilio.com": "2027-01-01",
   "hofburg.it": "2026-12-31",
   "filmclub.it": "2026-12-31",
   "reschensee.com": "2026-12-31",
@@ -6349,7 +6397,7 @@
   "natz-schabs.info": "2026-12-31",
   "meran2000.com": "2026-12-31",
   "fassa.com": "2026-12-31",
-  "trenatale.it": "2026-12-31"
+  "trenatale.it": "2027-01-01"
  },
  "odh-377152C8": {
   "loc": {
