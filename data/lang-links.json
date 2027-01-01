@@ -7648,5 +7648,14 @@
    "en": "https://www.bruneck.com/en/events/concert-bread-of-life_242098"
   },
   "ok": true
+ },
+ "https://www.tramin.com/de/event/konzert-zum-bauernsonntag/": {
+  "f": "2027-01-01",
+  "alt": {
+   "de": "https://www.tramin.com/de/event/konzert-zum-bauernsonntag/",
+   "it": "https://www.tramin.com/it/event/concerto-per-il-bauernsonntag/",
+   "en": "https://www.tramin.com/en/event/concert-for-bauernsonntag/"
+  },
+  "ok": true
  }
 }
