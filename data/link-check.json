@@ -5,7 +5,7 @@
  },
  "https://www.altabadia.org/it/eventi-alta-badia/dettaglio/event/passeggiata-culturale-colfosco-e-le-sue-persone": {
   "s": 200,
-  "d": "2026-12-02"
+  "d": "2027-01-02"
  },
  "https://hotel-tirler.com/seiser-alm-restaurant/": {
   "s": 200,
@@ -29,7 +29,7 @@
  },
  "https://www.valgardena.it/it/dettaglio/base/events/evento/FC2FBCDBDDE0497D998E040248D88E7F/": {
   "s": 200,
-  "d": "2026-12-02"
+  "d": "2027-01-02"
  },
  "https://www.kronplatzevents.com/it/events/nordica-dobermann-tour": {
   "s": 200,
@@ -5229,7 +5229,7 @@
  },
  "https://www.comune.campitellodifassa.tn.it/Vivere-il-comune/Eventi/Hero-Suedtirol-Dolomites": {
   "s": 200,
-  "d": "2026-12-04"
+  "d": "2027-01-02"
  },
  "https://www.comune.canazei.tn.it/Vivere-il-comune/Eventi/Hockey-su-ghiaccio-Fassa-Falcons-vs.-Alleghe-Hockey": {
   "s": 200,
@@ -7432,8 +7432,8 @@
   "d": "2026-12-05"
  },
  "https://www.comune.canazei.tn.it/Vivere-il-comune/Eventi/Festa-campestre-con-il-gruppo-ANA-Val-di-Fassa": {
-  "s": 0,
-  "d": "2026-12-05"
+  "s": 200,
+  "d": "2027-01-02"
  },
  "https://www.comune.pinzolo.tn.it/Vivere-il-comune/Eventi/Compiti-insieme": {
   "s": 200,
@@ -7777,7 +7777,7 @@
  },
  "https://www.fassa.com/it/eventi/hockey-su-ghiaccio-fassa-falcons-vs-hc-valpellice-bulldogs": {
   "s": 200,
-  "d": "2026-12-05"
+  "d": "2027-01-02"
  },
  "https://www.fassa.com/de/veranstaltungen/eishockeyspiel-fassa-falcons-vs-hc-valpellice-bulldogs": {
   "s": 200,
@@ -12362,5 +12362,13 @@
  "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-48FEF35C4AE1406BA6D0C62DC39A0B8D-e-visita-guidata-della-birreria-forst.html": {
   "s": 200,
   "d": "2026-12-06"
+ },
+ "https://www.visitdolomitibellunesi.com/it/eventi/ciaspolata-della-befana": {
+  "s": 200,
+  "d": "2027-01-02"
+ },
+ "https://www.visitdolomitibellunesi.com/de/eventi/ciaspolata-della-befana": {
+  "s": 200,
+  "d": "2027-01-02"
  }
 }

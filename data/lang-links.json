@@ -5757,7 +5757,7 @@
   "ok": false
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/in-scena-si-viaggia-belluno-speciale-epifania": {
-  "f": "2026-12-18",
+  "f": "2027-01-02",
   "alt": {},
   "ok": false
  },
@@ -5789,7 +5789,7 @@
   "ok": true
  },
  "https://www.visitdolomitibellunesi.com/it/eventi/echi-veneziani-da-vivaldi-a-rossini": {
-  "f": "2026-12-18",
+  "f": "2027-01-02",
   "alt": {},
   "ok": false
  },
@@ -7655,6 +7655,15 @@
    "de": "https://www.tramin.com/de/event/konzert-zum-bauernsonntag/",
    "it": "https://www.tramin.com/it/event/concerto-per-il-bauernsonntag/",
    "en": "https://www.tramin.com/en/event/concert-for-bauernsonntag/"
+  },
+  "ok": true
+ },
+ "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-9FA52FD358614A2A9EDAEB3884125D23-e-goldy-s-house-keyring.html": {
+  "f": "2027-01-02",
+  "alt": {
+   "de": "https://www.merano-suedtirol.it/de/urlaubsplanung/veranstaltungen/rid-9FA52FD358614A2A9EDAEB3884125D23-e-goldy-s-house-keyring.html",
+   "it": "https://www.merano-suedtirol.it/it/pianificare-le-vacanze/eventi/rid-9FA52FD358614A2A9EDAEB3884125D23-e-goldy-s-house-keyring.html",
+   "en": "https://www.merano-suedtirol.it/en/vacation-planning/events/rid-9FA52FD358614A2A9EDAEB3884125D23-e-goldy-s-house-keyring.html"
   },
   "ok": true
  }
